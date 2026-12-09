@@ -1,0 +1,1820 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light" />
+    <link rel="icon" href="data:," />
+    <title>ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos</title>
+    <meta name="description" content="ThiShop (thishop.com.br): todos os produtos de todos os perfis em um só lugar — lançamentos, colecionáveis e achadinhos com o link de compra de cada produto, para achar e comprar mais rápido." />
+    <link rel="canonical" href="https://thishop.com.br/" />
+    <meta property="og:title" content="ThiShop — Lançamentos, colecionáveis e achadinhos" />
+    <meta property="og:description" content="Lançamentos, colecionáveis e achadinhos de todos os perfis reunidos com o link de compra de cada produto." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://thishop.com.br/" />
+    <style>
+      button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+      * { box-sizing: border-box; }
+      :root{
+        --page:#E4E4D6;
+        --paper:#ffffff;
+        --ink:#142E1F;
+        --ink-soft:#47604E;
+        --ink-faint:#7C8B7F;
+        --line:#D5D5BF;
+        --line-soft:#E9E9D9;
+        --green:#FFAF00;
+        --green-dark:#142E1F;
+        --nav-top:#245C3C;
+        --nav-bottom:#0F2418;
+        --subnav:#EFEFE0;
+        --red:#e60023;
+        --tc-blue:#B97D00;
+        --tc-orange:#FF6A00;
+        --tc-pink:#E6007E;
+        --magenta:#E6007E;
+        --sun:#FFAF00;
+        --profile-gradient:linear-gradient(135deg, #E6007E 0%, #FF6A00 52%, #FFAF00 100%);
+        --shadow:0 2px 14px rgba(20,46,31,.22);
+      }
+      html{ scroll-behavior:smooth; }
+      body{
+        margin:0;
+        background:var(--page);
+        color:var(--ink);
+        font-family:"Helvetica Neue", Arial, sans-serif;
+        font-size:15px;
+        line-height:1.45;
+        -webkit-font-smoothing:antialiased;
+      }
+      a{ color:inherit; text-decoration:none; }
+      img{ display:block; max-width:100%; }
+      .site{
+        max-width:1020px; margin:0 auto; background:var(--paper);
+        box-shadow:var(--shadow); min-height:100vh;
+      }
+
+      /* ---------- Barra utilitária ---------- */
+      .topbar{
+        display:flex; justify-content:flex-end; gap:22px;
+        padding:7px 20px; font-size:12px; color:#555;
+        border-bottom:1px solid var(--line-soft);
+      }
+      .topbar a:hover{ color:var(--green-dark); text-decoration:underline; }
+
+      /* ---------- Cabeçalho ---------- */
+      .masthead{
+        display:flex; align-items:center; gap:28px; flex-wrap:wrap;
+        padding:20px 20px 16px;
+      }
+      .logo{ line-height:.95; background:#0F2418; padding:14px 18px 13px; }
+      .logo .name{
+        font-size:46px; font-weight:800; letter-spacing:-2.5px; color:#fff;
+      }
+      .logo .name .g{ color:var(--green); }
+      .logo .name .tld{
+        font-size:17px; font-weight:800; letter-spacing:-.5px; color:var(--green);
+        vertical-align:top; position:relative; top:6px; margin-left:2px;
+      }
+      .logo .tag{
+        display:block; margin-top:3px; font-size:10.5px; letter-spacing:3.2px;
+        color:#C9D4C6; text-transform:lowercase;
+      }
+      .search{ flex:1 1 300px; max-width:480px; margin-left:auto; }
+      .search form{ display:flex; }
+      .search input{
+        flex:1; min-width:0; font:inherit; font-size:14px; color:var(--ink);
+        border:1px solid #cfcfcf; border-right:none; padding:10px 12px; min-height:42px;
+        background:#fbfbfb; outline:none;
+      }
+      .search input:focus{ border-color:var(--green); background:#fff; }
+      .search button{
+        font:inherit; font-size:13.5px; font-weight:700; cursor:pointer;
+        background:var(--green); color:#142E1F; border:1px solid var(--green);
+        padding:0 18px; min-height:42px;
+      }
+      .search button:hover{ background:var(--green-dark); color:#fff; }
+
+      /* ---------- Navegação principal (faixa escura) ---------- */
+      .mainnav{
+        position:relative;
+        margin:0 -9px;
+        background:linear-gradient(to bottom, var(--nav-top), var(--nav-bottom));
+        box-shadow:0 2px 5px rgba(0,0,0,.3);
+      }
+      .mainnav::before, .mainnav::after{
+        content:""; position:absolute; bottom:-9px; border-style:solid;
+      }
+      .mainnav::before{ left:0; border-width:9px 9px 0 0; border-color:#0A1A10 transparent transparent transparent; }
+      .mainnav::after{ right:0; border-width:0 9px 9px 0; border-color:transparent #0A1A10 transparent transparent; }
+      .mainnav ul{
+        list-style:none; margin:0; padding:0 12px;
+        display:flex; flex-wrap:wrap; align-items:stretch;
+      }
+      .mainnav li{ display:flex; }
+      .mainnav a{
+        display:flex; align-items:center; gap:2px;
+        color:#fff; font-size:15.5px; font-weight:700; letter-spacing:-.2px;
+        padding:11px 13px; white-space:nowrap;
+      }
+      .mainnav a:hover{ background:rgba(255,255,255,.09); }
+      .mainnav a .c-lanc{ color:#FFAF00; }
+      .mainnav a .c-col{ color:#FF6FB5; }
+      .mainnav a .c-ach{ color:#FFE066; }
+      .mainnav a .c-cin{ color:#FF8A3D; }
+      .mainnav a .caret{ font-size:9px; opacity:.75; margin-left:3px; }
+      .mainnav a.home{ padding:11px 12px; }
+      .mainnav a.home svg{ width:17px; height:17px; }
+
+      /* ---------- Subnavegação ---------- */
+      .subnav{
+        display:flex; align-items:center; flex-wrap:wrap;
+        background:var(--subnav); border-bottom:1px solid var(--line);
+        font-size:13px; margin-top:9px;
+      }
+      .subnav .see{
+        color:#E6007E; font-weight:700; padding:8px 16px 8px 20px;
+        background:#fff; margin-right:8px;
+        clip-path:polygon(0 0, calc(100% - 10px) 0, 100% 50%, calc(100% - 10px) 100%, 0 100%);
+        padding-right:22px;
+      }
+      .subnav a{ padding:8px 11px; color:#555; }
+      .subnav a:hover{ color:var(--green-dark); text-decoration:underline; }
+
+      .inner{ padding:0 20px 8px; }
+
+      /* ---------- Destaque (carrossel) ---------- */
+      .hero{ margin-top:16px; }
+      .hero-frame{
+        position:relative; overflow:hidden; background:#111;
+        aspect-ratio:1020/430;
+      }
+      .slide{
+        position:absolute; inset:0; display:none;
+      }
+      .slide.on{ display:block; animation:heroFade .5s ease; }
+      @keyframes heroFade{ from{ opacity:0; } to{ opacity:1; } }
+      .slide img{ width:100%; height:100%; object-fit:cover; }
+      .slide .cap{
+        position:absolute; left:0; right:0; bottom:0;
+        padding:56px 26px 34px;
+        background:linear-gradient(to top, rgba(0,0,0,.82), rgba(0,0,0,0));
+        color:#fff;
+      }
+      .slide .kick{
+        display:inline-block; font-size:11px; font-weight:700; letter-spacing:.08em;
+        text-transform:uppercase; background:var(--magenta); color:#fff;
+        padding:4px 9px; margin-bottom:10px;
+      }
+      .slide h1, .slide h2{
+        margin:0; font-size:clamp(21px, 3.6vw, 36px); font-weight:700; line-height:1.18;
+        text-shadow:0 2px 8px rgba(0,0,0,.6); max-width:22ch;
+      }
+      .hero-dots{
+        position:absolute; bottom:12px; left:0; right:0; z-index:3;
+        display:flex; justify-content:center; gap:7px;
+      }
+      .hero-dots button{
+        width:11px; height:11px; min-height:11px; border-radius:50%;
+        border:2px solid rgba(255,255,255,.85); background:transparent;
+        padding:0; cursor:pointer;
+      }
+      .hero-dots button.on{ background:var(--green); border-color:var(--green); }
+
+      /* ---------- Layout principal ---------- */
+      .layout{
+        display:grid; grid-template-columns:minmax(0,1fr) 302px; gap:28px;
+        margin-top:22px; align-items:start;
+      }
+      .sec-label{
+        display:flex; align-items:center; gap:10px;
+        border-bottom:2px solid var(--green); padding-bottom:7px;
+      }
+      .sec-label .count{
+        background:var(--profile-gradient); color:#fff; font-weight:800; font-size:19px;
+        padding:3px 10px; line-height:1.15; text-align:center;
+      }
+      .sec-label .count small{ display:block; font-size:8.5px; letter-spacing:.06em; font-weight:700; }
+      .sec-label h2{ margin:0; font-size:21px; font-weight:800; letter-spacing:-.3px; }
+      .sec-label .domain{ margin-left:auto; font-size:12px; color:var(--ink-faint); }
+
+      /* Filtros (abas estilo portal) */
+      .tabs{ display:flex; flex-wrap:wrap; gap:0; margin-top:14px; border:1px solid var(--line); width:fit-content; max-width:100%; }
+      .tabs button{
+        font:inherit; font-size:13px; font-weight:700; cursor:pointer;
+        background:#f5f5f5; color:#555; border:none; border-right:1px solid var(--line);
+        padding:8px 14px; min-height:36px;
+      }
+      .tabs button:last-child{ border-right:none; }
+      .tabs button[aria-pressed="true"]{ background:#fff; color:var(--ink); box-shadow:inset 0 3px 0 var(--green); }
+
+      /* Lista de notícias */
+      .news{ list-style:none; margin:6px 0 0; padding:0; }
+      .news li{ border-bottom:1px solid var(--line); }
+      .news a.row{
+        display:grid; grid-template-columns:118px minmax(0,1fr); gap:14px;
+        padding:13px 2px;
+      }
+      .news a.row:hover h3{ color:var(--green-dark); }
+      .news .thumb{ width:118px; height:94px; overflow:hidden; background:#eee; }
+      .news .thumb img{ width:100%; height:100%; object-fit:cover; }
+      .news .thumb.txt{
+        display:flex; align-items:center; justify-content:center; text-align:center;
+        background:var(--profile-gradient); color:#fff; font-weight:800;
+        font-size:15px; padding:8px; line-height:1.2;
+      }
+      .news h3{ margin:0; font-size:16.5px; font-weight:700; line-height:1.3; color:var(--ink); }
+      .news .meta{ margin-top:5px; font-size:12px; color:var(--ink-faint); display:flex; flex-wrap:wrap; gap:5px; align-items:center; }
+      .news .meta .cat{ font-weight:700; }
+      .news .meta .cat.lanc{ color:var(--tc-orange); }
+      .news .meta .cat.col{ color:var(--tc-pink); }
+      .news .meta .cat.ach{ color:var(--green-dark); }
+      .news .meta .cat.bas{ color:var(--tc-blue); }
+      .news .meta .when{ font-style:italic; }
+      .news .meta .stat{
+        background:#f0f0f0; border:1px solid var(--line); color:#777;
+        font-size:11px; font-weight:700; padding:1px 7px; border-radius:2px;
+      }
+      .news .exc{ margin:5px 0 0; font-size:13px; color:#777; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; }
+      .news li[hidden]{ display:none; }
+      .empty{
+        display:none; margin-top:14px; font-size:13.5px; color:var(--ink-soft);
+        background:#fafafa; border:1px solid var(--line); padding:14px;
+      }
+      .empty.show{ display:block; }
+
+      /* ---------- Barra lateral ---------- */
+      aside{ display:flex; flex-direction:column; gap:26px; }
+      .side-box h3.side-title{
+        margin:0 0 12px; font-size:16px; font-weight:800; letter-spacing:-.2px;
+        border-bottom:2px solid var(--ink); padding-bottom:6px;
+      }
+      .side-box h3.side-title .g{ color:var(--magenta); }
+
+      .author{ border:1px solid var(--line); }
+      .author .ahead{
+        display:flex; gap:12px; align-items:center; padding:14px;
+        border-bottom:1px solid var(--line-soft);
+      }
+      .avatar{
+        width:56px; height:56px; border-radius:50%; flex:0 0 auto;
+        background:var(--profile-gradient); color:#fff;
+        display:flex; align-items:center; justify-content:center;
+        font-weight:800; font-size:19px; text-shadow:0 1px 4px rgba(0,0,0,.35);
+      }
+      .author .ahead b{ display:block; font-size:16px; }
+      .author .ahead span{ font-size:12.5px; color:var(--ink-soft); }
+      .author p{ margin:0; padding:12px 14px 4px; font-size:13px; color:#555; }
+      .author .nums{
+        display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line-soft);
+        border-top:1px solid var(--line-soft); margin-top:12px;
+      }
+      .author .nums div{ background:#fff; padding:9px 12px; }
+      .author .nums b{ display:block; font-size:16px; }
+      .author .nums span{ font-size:11px; color:var(--ink-soft); }
+      .author .alinks{ display:flex; gap:8px; padding:12px 14px 14px; }
+      .author .alinks a{
+        flex:1; text-align:center; font-size:13px; font-weight:700;
+        padding:9px 6px; border:1px solid var(--line); background:#fafafa;
+      }
+      .author .alinks a:hover{ border-color:var(--green); color:var(--green-dark); }
+
+      /* Fichas de produtos (estilo fichas técnicas) */
+      .ficha{ padding:13px 0 15px; border-bottom:1px solid var(--line); }
+      .ficha:last-child{ border-bottom:none; }
+      .ficha .fname{ font-size:14.5px; font-weight:700; color:#555; margin-bottom:9px; }
+      .ficha .frow{ display:flex; gap:10px; align-items:flex-start; }
+      .ficha .badge{
+        flex:0 0 auto; width:46px; text-align:center; color:#fff;
+        font-weight:800; font-size:14px; line-height:1.1; padding:7px 2px 6px;
+      }
+      .ficha .badge small{ display:block; font-size:8px; font-weight:700; letter-spacing:.03em; margin-top:2px; }
+      .ficha .badge.b1{ background:#FF6A00; }
+      .ficha .badge.b2{ background:#FFAF00; color:#4a3800; }
+      .ficha .badge.b3{ background:#245C3C; }
+      .ficha .fimg{ width:52px; height:64px; object-fit:cover; flex:0 0 auto; border:1px solid var(--line-soft); }
+      .ficha .spec{
+        flex:1; min-width:0; background:#fff; border:1px solid var(--line);
+        box-shadow:2px 2px 5px rgba(0,0,0,.08); padding:8px 10px;
+        font-size:12px; color:#666;
+      }
+      .ficha .spec div{ padding:2px 0; border-bottom:1px dotted #e5e5e5; }
+      .ficha .spec div:last-child{ border-bottom:none; }
+      .ficha .spec b{ color:#C2006B; font-weight:700; }
+      .ficha .buy{
+        display:inline-block; margin-top:10px; font-size:13px; font-weight:700;
+        background:var(--green); color:#142E1F; padding:8px 16px;
+      }
+      .ficha .buy:hover{ background:var(--green-dark); color:#fff; }
+
+      .ranked{ list-style:none; margin:0; padding:0; counter-reset:rk; }
+      .ranked li{ display:flex; gap:11px; padding:9px 0; border-bottom:1px solid var(--line-soft); align-items:baseline; }
+      .ranked li:last-child{ border-bottom:none; }
+      .ranked .n{ font-size:21px; font-weight:800; color:var(--magenta); line-height:1; min-width:22px; }
+      .ranked a{ font-size:13.5px; font-weight:700; line-height:1.3; }
+      .ranked a:hover{ color:var(--green-dark); }
+      .ranked small{ display:block; font-weight:400; color:var(--ink-faint); font-size:11.5px; margin-top:2px; }
+
+      /* ---------- Botões dos produtos: Instagram + Comprar ---------- */
+      .btn.insta{ background:var(--profile-gradient); color:#fff; }
+      .btn.insta:hover{ background:var(--green-dark); color:#fff; }
+      .btn.insta svg{ width:15px; height:15px; flex:0 0 auto; }
+      .prod-actions{ display:flex; gap:7px; flex-wrap:wrap; }
+      .news .prod-actions{ padding:2px 2px 13px 132px; }
+      .prod-actions .btn{ padding:8px 14px; min-height:36px; font-size:13px; }
+      .ficha .factions{ display:flex; gap:7px; margin-top:10px; }
+      .ficha .factions a{
+        flex:1; display:inline-flex; align-items:center; justify-content:center; gap:6px;
+        text-align:center; font-size:13px; font-weight:700; padding:8px 8px; min-height:38px;
+      }
+      .ficha .factions a svg{ width:14px; height:14px; flex:0 0 auto; }
+      .ficha .factions .insta{ background:var(--profile-gradient); color:#fff; }
+      .ficha .factions .insta:hover{ background:var(--green-dark); }
+      .ficha .factions .buy{ margin-top:0; }
+
+      @media (max-width:620px){
+        .news .prod-actions{ padding-left:0; }
+        .ficha .factions{ flex-direction:column; }
+      }
+
+      /* ---------- Vídeos ---------- */
+      .videos{ margin-top:34px; }
+      .vgrid{ display:grid; grid-template-columns:repeat(4,1fr); margin-top:14px; }
+      .vtile{ position:relative; aspect-ratio:4/2.9; overflow:hidden; display:block; }
+      .vtile img{ width:100%; height:100%; object-fit:cover; }
+      .vtile .tint{ position:absolute; inset:0; opacity:.55; }
+      .vtile .play{
+        position:absolute; top:50%; left:50%; transform:translate(-50%,-58%);
+        width:52px; height:52px; border-radius:50%;
+        background:rgba(255,255,255,.35); border:2px solid rgba(255,255,255,.7);
+        display:flex; align-items:center; justify-content:center;
+      }
+      .vtile .play::after{
+        content:""; border-style:solid; border-width:9px 0 9px 15px;
+        border-color:transparent transparent transparent #fff; margin-left:4px;
+      }
+      .vtile .vlabel{
+        position:absolute; left:10px; bottom:8px; right:10px; z-index:2;
+        color:#fff; font-size:13px; font-weight:700; text-shadow:0 1px 4px rgba(0,0,0,.55);
+      }
+      .vtile:hover .tint{ opacity:.38; }
+
+      /* ---------- Ofertas / achadinhos ---------- */
+      .offers{ margin-top:36px; }
+      .offer{
+        display:flex; gap:16px; align-items:center;
+        border-bottom:1px solid var(--line); padding:15px 2px;
+      }
+      .offer img{ width:86px; height:86px; object-fit:cover; flex:0 0 auto; border:1px solid var(--line-soft); }
+      .offer .info{ flex:1; min-width:0; }
+      .offer .store{ font-size:11px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:#C2006B; }
+      .offer h3{ margin:2px 0 0; font-size:16.5px; font-weight:700; }
+      .offer p{ margin:3px 0 0; font-size:13px; color:#777; }
+      .offer .price{ font-size:17px; font-weight:800; color:var(--green-dark); white-space:nowrap; }
+      .offer .price small{ display:block; font-size:10.5px; font-weight:700; color:var(--ink-faint); text-align:right; }
+      .offer .oactions{ flex:0 0 auto; display:flex; flex-direction:column; gap:7px; }
+      .btn{
+        display:inline-flex; align-items:center; justify-content:center; gap:6px;
+        font-size:13.5px; font-weight:700; padding:9px 18px; min-height:38px;
+        background:var(--green); color:#142E1F; border:none; cursor:pointer; text-align:center;
+      }
+      .btn:hover{ background:var(--green-dark); color:#fff; }
+      .btn.ghost{ background:#fff; color:#333; border:1px solid #bbb; }
+      .btn.ghost:hover{ border-color:var(--green); color:var(--green-dark); background:#fff; }
+      .note{ margin-top:12px; font-size:12.5px; color:#777; background:#fafafa; border:1px solid var(--line-soft); padding:11px 13px; }
+      .note b{ color:#333; }
+
+      /* ---------- Destaques ---------- */
+      .highlights{ margin-top:36px; }
+      .hgrid{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:14px; }
+      .hcard img{ width:100%; aspect-ratio:4/2.6; object-fit:cover; }
+      .hcard h3{ margin:8px 0 0; font-size:14px; font-weight:700; line-height:1.35; text-align:center; }
+      .hcard:hover h3{ color:var(--green-dark); }
+      .hcard .tag{
+        display:block; text-align:right; font-size:10px; font-weight:700; color:#142E1F;
+        background:var(--green); padding:2px 7px; margin-bottom:-22px; position:relative; z-index:1;
+        width:fit-content; margin-left:auto;
+      }
+
+      /* ---------- Marcas e Sobre ---------- */
+      .duo{ display:grid; grid-template-columns:1fr 1fr; gap:26px; margin-top:38px; }
+      .duo .box{ border:1px solid var(--line); padding:18px; }
+      .duo h2{ margin:0; font-size:19px; font-weight:800; }
+      .duo p{ font-size:13.5px; color:#555; margin:9px 0 0; }
+      .duo p b{ color:#222; }
+      .duo .actions{ display:flex; gap:9px; flex-wrap:wrap; margin-top:15px; }
+
+      /* ---------- Rodapé ---------- */
+      footer{
+        margin-top:42px; background:#0F2418; color:#C9D4C6;
+        padding:26px 20px 30px; font-size:12.5px;
+      }
+      .foot-in{ max-width:980px; margin:0 auto; }
+      footer .flogo{ font-size:26px; font-weight:800; letter-spacing:-1.5px; color:#fff; }
+      footer .flogo .g{ color:var(--green); }
+      footer .flogo .tld{ font-size:11px; color:var(--green); vertical-align:top; position:relative; top:4px; }
+      footer .cols{ display:flex; gap:34px; flex-wrap:wrap; margin-top:14px; }
+      footer .cols div{ min-width:150px; }
+      footer .cols b{ display:block; color:#fff; font-size:13px; margin-bottom:7px; }
+      footer .cols a{ display:block; padding:3px 0; }
+      footer .cols a:hover{ color:var(--green); }
+      footer .legal{ margin-top:20px; padding-top:14px; border-top:1px solid #2A4A36; color:#93A892; display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; }
+
+      /* ---------- Redes sociais ---------- */
+      .social-box{ border:1px solid var(--line); padding:14px; display:flex; flex-direction:column; gap:9px; background:#fff; }
+      .social-box a{
+        display:flex; align-items:center; justify-content:space-between; gap:8px;
+        font-size:14px; font-weight:700; padding:11px 13px; min-height:44px;
+        border:1px solid var(--line); background:#FBFBF4; color:var(--ink);
+      }
+      .social-box a:hover{ border-color:var(--magenta); }
+      .social-box a .handle{ font-size:12px; font-weight:400; color:var(--ink-soft); }
+      .social-box a.cta-insta{ background:var(--profile-gradient); color:#fff; border:none; }
+      .social-box a.cta-insta .handle{ color:rgba(255,255,255,.88); }
+      .social-strip{
+        margin-top:16px; background:linear-gradient(135deg, #0F2418, #245C3C);
+        color:#fff; padding:16px 18px;
+        display:flex; align-items:center; gap:16px; flex-wrap:wrap;
+      }
+      .social-strip b{ font-size:16.5px; }
+      .social-strip p{ margin:2px 0 0; font-size:13px; color:#D8E2D2; max-width:54ch; }
+      .social-strip .sbtns{ margin-left:auto; display:flex; gap:8px; flex-wrap:wrap; }
+      .social-strip .sbtns a{
+        font-size:13px; font-weight:700; padding:9px 15px; min-height:38px;
+        display:inline-flex; align-items:center;
+        background:var(--sun); color:#142E1F;
+      }
+      .social-strip .sbtns a.alt{ background:#fff; }
+      .social-strip .sbtns a:hover{ background:var(--magenta); color:#fff; }
+
+      /* ---------- Responsivo ---------- */
+      @media (max-width:900px){
+        .layout{ grid-template-columns:1fr; }
+        aside{ display:grid; grid-template-columns:1fr 1fr; align-items:start; }
+        .vgrid{ grid-template-columns:repeat(2,1fr); }
+        .hgrid{ grid-template-columns:repeat(2,1fr); }
+      }
+      @media (max-width:620px){
+        .masthead{ padding:16px 14px 12px; gap:14px; }
+        .logo .name{ font-size:38px; }
+        .search{ flex-basis:100%; max-width:none; margin-left:0; }
+        .inner{ padding:0 14px 8px; }
+        .mainnav{ margin:0; }
+        .mainnav::before, .mainnav::after{ display:none; }
+        .mainnav a{ font-size:14px; padding:10px 9px; }
+        .hero-frame{ aspect-ratio:4/3.4; }
+        .hero-dots{ bottom:auto; top:10px; }
+        aside{ grid-template-columns:1fr; }
+        .duo{ grid-template-columns:1fr; }
+        .offer{ flex-wrap:wrap; }
+        .offer .oactions{ width:100%; flex-direction:row; }
+        .offer .oactions .btn{ flex:1; }
+        .offer .price small{ text-align:left; }
+        .news a.row{ grid-template-columns:96px minmax(0,1fr); gap:11px; }
+        .news .thumb{ width:96px; height:80px; }
+        .news h3{ font-size:15px; }
+        .sec-label .domain{ display:none; }
+        .social-strip .sbtns{ margin-left:0; width:100%; }
+        .social-strip .sbtns a{ flex:1; justify-content:center; }
+      }
+      /* ---------- Página do produto ---------- */
+      .product-page{ padding:0 20px 90px; }
+      .pp-back{ display:inline-flex; align-items:center; gap:7px; margin:18px 0 6px; font-size:13.5px; font-weight:700; color:var(--ink-soft); background:none; border:none; cursor:pointer; padding:8px 0; font:inherit; }
+      .pp-back:hover{ color:var(--ink); text-decoration:underline; }
+      .pp-crumb{ font-size:12px; color:var(--ink-faint); margin-bottom:14px; }
+      .pp-crumb b{ color:var(--ink-soft); }
+      .pp-intro{ font-size:13.5px; line-height:1.6; color:var(--ink-soft); background:#fafafa; border:1px solid var(--line-soft); padding:11px 13px; margin:0 0 18px; max-width:76ch; }
+      .pp-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:28px; align-items:start; }
+      .pp-media{ border:1px solid var(--line); background:#fafafa; }
+      .pp-media img{ width:100%; aspect-ratio:4/3.2; object-fit:cover; }
+      .pp-media figcaption{ font-size:12px; color:var(--ink-faint); padding:9px 12px; }
+      /* Vídeo do produto (KitKat) */
+      .kitkat-video-card{ background:#141414; border:1px solid var(--line-soft); }
+      .kitkat-video-card[hidden]{ display:none; }
+      .kitkat-video-card video{ width:100%; height:560px; object-fit:contain; display:block; background:#141414; }
+      .news .kitkat-video-card{ margin:13px 2px 4px; }
+      .news a.row.solo{ grid-template-columns:minmax(0,1fr); }
+      .pp-media .kitkat-video-card{ border:0; }
+      .pp-media .kitkat-video-card video{ height:640px; }
+      @media (max-width:620px){
+        .kitkat-video-card video{ height:500px; }
+        .pp-media .kitkat-video-card video{ height:560px; }
+      }
+      .pp-badge{ display:inline-block; font-size:11px; font-weight:800; letter-spacing:.07em; text-transform:uppercase; padding:5px 10px; color:#fff; }
+      .pp-badge.lanc{ background:var(--tc-orange); } .pp-badge.col{ background:var(--tc-pink); } .pp-badge.ach{ background:#245C3C; }
+      .pp-info h1{ margin:10px 0 0; font-size:clamp(24px,3.4vw,34px); line-height:1.15; letter-spacing:-.5px; font-weight:800; }
+      .pp-meta{ margin-top:8px; font-size:13px; color:var(--ink-faint); }
+      .pp-lead{ margin:14px 0 0; font-size:15.5px; line-height:1.6; color:#3c4a40; }
+      .pp-pricebox{ margin-top:18px; border:1px solid var(--line); background:#FFFEF5; padding:16px; }
+      .pp-pricebox .lbl{ font-size:11px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-faint); }
+      .pp-price{ font-size:28px; font-weight:800; color:var(--green-dark); margin-top:3px; }
+      .pp-price small{ display:block; font-size:12px; font-weight:400; color:var(--ink-faint); }
+      .pp-pricebox .noprice{ font-size:15px; font-weight:700; color:var(--green-dark); margin-top:3px; }
+      .pp-buy-main{ display:flex; width:100%; margin-top:14px; font-size:16px; padding:14px 18px; min-height:52px; }
+      .pp-actions{ display:flex; gap:9px; margin-top:9px; }
+      .pp-actions a{ flex:1; }
+      .pp-trust{ margin-top:14px; font-size:12.5px; color:var(--ink-soft); line-height:1.55; }
+      .pp-trust li{ margin-bottom:4px; }
+      .pp-section{ margin-top:34px; }
+      .pp-section h2{ font-size:19px; font-weight:800; margin:0 0 10px; padding-bottom:7px; border-bottom:2px solid var(--green); }
+      .pp-section p{ font-size:14.5px; line-height:1.65; color:#3c4a40; margin:0 0 10px; max-width:72ch; }
+      .pp-specs{ width:100%; border-collapse:collapse; font-size:14px; }
+      .pp-specs th,.pp-specs td{ text-align:left; padding:10px 12px; border:1px solid var(--line-soft); vertical-align:top; }
+      .pp-specs th{ width:34%; background:#F7F7EC; font-weight:700; color:var(--ink); }
+      .pp-specs td{ color:#3c4a40; }
+      .pp-section .pp-sources p{ font-size:12.5px; color:var(--ink-faint); line-height:1.55; margin:0 0 7px; }
+      .pp-high{ list-style:none; margin:0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:9px; }
+      .pp-high li{ border:1px solid var(--line-soft); background:#fafafa; padding:11px 13px; font-size:13.5px; font-weight:700; }
+      .pp-related{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:14px; }
+      .pp-rel{ border:1px solid var(--line); background:#fff; text-align:left; cursor:pointer; padding:0; font:inherit; }
+      .pp-rel img{ width:100%; aspect-ratio:4/2.7; object-fit:cover; }
+      .pp-rel span{ display:block; padding:10px 12px 12px; font-size:14px; font-weight:700; line-height:1.35; }
+      .pp-rel small{ display:block; padding:0 12px 12px; margin-top:-6px; font-size:12px; color:var(--magenta); font-weight:700; }
+      .pp-rel:hover span{ color:var(--green-dark); }
+      .clickable-prod{ cursor:pointer; }
+      .vtile .vdet{ position:absolute; top:8px; right:8px; z-index:2; background:rgba(15,36,24,.88); color:#fff; font-size:11px; font-weight:800; padding:4px 8px; }
+      .hcard .ver-detalhes{ display:block; text-align:center; margin-top:5px; }
+      .ver-detalhes{ display:inline-block; margin-top:6px; font-size:12.5px; font-weight:800; color:var(--magenta); }
+      .pp-badge.cmp{ background:var(--tc-blue); }
+      /* ---------- Comparativos ---------- */
+      .cmp-card{ display:grid; grid-template-columns:1fr auto 1fr; gap:14px; align-items:stretch; border:1px solid var(--line); background:#fff; margin-top:14px; padding:16px; cursor:pointer; }
+      .cmp-card:hover{ border-color:var(--green); }
+      .cmp-side{ text-align:center; display:flex; flex-direction:column; align-items:center; }
+      .cmp-side img{ width:100%; max-width:250px; aspect-ratio:4/3; object-fit:contain; background:#fff; }
+      .cmp-side h3{ margin:9px 0 0; font-size:17px; font-weight:800; }
+      .cmp-price{ margin-top:3px; font-size:16px; font-weight:800; color:var(--green-dark); }
+      .cmp-mini{ font-size:11.5px; color:var(--ink-faint); }
+      .cmp-btns{ display:flex; gap:7px; margin-top:11px; flex-wrap:wrap; justify-content:center; }
+      .cmp-vs{ align-self:center; width:44px; height:44px; border-radius:50%; background:var(--ink); color:#fff; font-weight:800; font-size:14px; display:flex; align-items:center; justify-content:center; flex:0 0 auto; }
+      .cmp-verdict{ grid-column:1/-1; margin:2px 0 0; font-size:13.5px; color:#3c4a40; background:#FFFEF5; border:1px solid var(--line-soft); padding:11px 13px; }
+      .cmp-head{ display:grid; grid-template-columns:150px 1fr 1fr; border:1px solid var(--line); border-bottom:none; margin-top:6px; }
+      .cmp-head .ch-label{ background:#F7F7EC; border-bottom:1px solid var(--line); }
+      .cmp-prod{ padding:14px; border-bottom:1px solid var(--line); text-align:center; }
+      .cmp-prod + .cmp-prod{ border-left:1px solid var(--line-soft); }
+      .cmp-prod img{ width:100%; max-width:210px; height:160px; object-fit:contain; margin:0 auto; background:#fff; }
+      .cmp-prod .tagwin{ display:inline-block; margin-top:9px; font-size:10.5px; font-weight:800; letter-spacing:.05em; text-transform:uppercase; background:var(--sun); color:#142E1F; padding:3px 8px; }
+      .cmp-prod h3{ margin:7px 0 0; font-size:18px; font-weight:800; }
+      .cmp-prod .pprice{ margin-top:2px; font-size:16px; font-weight:800; color:var(--green-dark); }
+      .cmp-prod .pnote{ font-size:11.5px; color:var(--ink-faint); margin-top:2px; }
+      .cmp-prod .cmp-btns{ margin-top:11px; }
+      .cmp-table{ border:1px solid var(--line); border-top:none; }
+      .cmp-row{ display:grid; grid-template-columns:150px 1fr 1fr; border-bottom:1px solid var(--line-soft); }
+      .cmp-row:last-child{ border-bottom:none; }
+      .cmp-row .cl{ background:#F7F7EC; font-weight:700; font-size:13px; padding:11px 12px; color:var(--ink); }
+      .cmp-row .cv{ padding:11px 12px; font-size:13.5px; color:#3c4a40; }
+      .cmp-row .cv + .cv{ border-left:1px solid var(--line-soft); }
+      .cmp-row .cv.win{ background:#F4F9EC; font-weight:700; color:var(--ink); }
+      .cmp-row .cv .wtag{ display:inline-block; margin-left:7px; font-size:10px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; background:#245C3C; color:#fff; padding:2px 6px; vertical-align:1px; }
+      .cmp-row .cv .pname{ display:none; }
+      .sticky-buy .sb-buy.altb{ background:#fff; }
+      @media (max-width:620px){
+        .cmp-card{ grid-template-columns:1fr; }
+        .cmp-vs{ margin:0 auto; }
+        .cmp-head{ grid-template-columns:1fr; }
+        .cmp-head .ch-label{ display:none; }
+        .cmp-prod + .cmp-prod{ border-left:none; border-top:1px solid var(--line-soft); }
+        .cmp-row{ grid-template-columns:1fr; }
+        .cmp-row .cl{ border-bottom:1px solid var(--line-soft); }
+        .cmp-row .cv + .cv{ border-left:none; border-top:1px dashed var(--line-soft); }
+        .cmp-row .cv .pname{ display:inline-block; font-size:10.5px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:var(--magenta); margin-right:7px; }
+        .sticky-buy .sb-info{ display:none; }
+      }
+      /* Barra fixa de compra */
+      .sticky-buy{ position:fixed; left:50%; transform:translateX(-50%); bottom:0; width:min(1020px,100%); z-index:60; background:#0F2418; color:#fff; display:none; align-items:center; gap:14px; padding:10px 16px; box-shadow:0 -4px 18px rgba(0,0,0,.28); }
+      .sticky-buy.show{ display:flex; }
+      .sticky-buy img{ width:48px; height:48px; object-fit:cover; flex:0 0 auto; border:1px solid rgba(255,255,255,.25); }
+      .sticky-buy .sb-info{ flex:1; min-width:0; }
+      .sticky-buy .sb-info b{ display:block; font-size:14px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+      .sticky-buy .sb-info span{ font-size:12px; color:#C9D4C6; }
+      .sticky-buy .sb-buy{ flex:0 0 auto; background:var(--sun); color:#142E1F; font-weight:800; font-size:15px; padding:12px 26px; min-height:46px; display:inline-flex; align-items:center; }
+      .sticky-buy .sb-buy:hover{ background:var(--magenta); color:#fff; }
+      @media (max-width:760px){
+        .pp-grid{ grid-template-columns:1fr; }
+        .pp-related{ grid-template-columns:1fr; }
+        .pp-high{ grid-template-columns:1fr; }
+        .product-page{ padding:0 14px 96px; }
+        .sticky-buy .sb-info span{ display:none; }
+        .sticky-buy .sb-buy{ padding:12px 18px; }
+      }
+      /* ---------- Cards flutuantes (promoção / comparativo) ---------- */
+      .promo-wrap{ position:fixed; right:16px; bottom:16px; z-index:80; width:min(348px, calc(100vw - 24px)); }
+      .promo-wrap.above-sticky{ bottom:84px; }
+      .promo-wrap[hidden]{ display:none; }
+      .promo-card{ position:relative; display:none; gap:12px; background:#fff; border:1px solid var(--line); box-shadow:0 10px 30px rgba(20,46,31,.28); padding:14px 14px 12px; cursor:pointer; }
+      .promo-card.on{ display:flex; animation:promoIn .35s ease; }
+      @keyframes promoIn{ from{ opacity:0; transform:translateY(8px); } to{ opacity:1; transform:translateY(0); } }
+      .promo-close{ position:absolute; top:6px; right:6px; width:28px; height:28px; min-height:28px; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--ink); font-size:17px; line-height:1; font-weight:800; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0; z-index:2; }
+      .promo-close:hover{ background:var(--ink); color:#fff; }
+      .promo-media{ flex:0 0 82px; width:82px; }
+      .promo-media img{ width:82px; height:82px; object-fit:contain; background:#fff; border:1px solid var(--line-soft); }
+      .promo-media.dual{ display:flex; gap:4px; }
+      .promo-media.dual img{ width:39px; height:82px; }
+      .promo-body{ flex:1; min-width:0; padding-right:18px; }
+      .promo-badge{ display:inline-block; font-size:10px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; padding:3px 7px; color:#fff; background:var(--magenta); }
+      .promo-badge.cmp{ background:var(--tc-blue); color:#142E1F; }
+      .promo-body h3{ margin:6px 0 0; font-size:15.5px; line-height:1.25; font-weight:800; color:var(--ink); }
+      .promo-sub{ margin:3px 0 0; font-size:12px; color:var(--ink-soft); line-height:1.35; }
+      .promo-price{ margin-top:6px; font-size:16px; font-weight:800; color:var(--green-dark); }
+      .promo-price small{ font-size:11px; font-weight:700; color:var(--ink-faint); }
+      .promo-actions{ display:flex; gap:7px; margin-top:9px; flex-wrap:wrap; }
+      .promo-actions .btn{ padding:8px 12px; min-height:34px; font-size:12.5px; }
+      .promo-actions .btn.ghost{ padding:8px 10px; }
+      .promo-dots{ display:flex; justify-content:center; gap:6px; margin-top:8px; }
+      .promo-dots button{ width:9px; height:9px; min-height:9px; border-radius:50%; border:1px solid rgba(20,46,31,.45); background:#fff; padding:0; cursor:pointer; box-shadow:0 1px 4px rgba(0,0,0,.18); }
+      .promo-dots button.on{ background:var(--green-dark); border-color:var(--green-dark); }
+      @media (max-width:620px){
+        .promo-wrap{ right:12px; left:12px; width:auto; bottom:12px; }
+        .promo-wrap.above-sticky{ bottom:76px; }
+        .promo-card{ padding:10px 12px 9px; gap:10px; }
+        .promo-media{ flex-basis:64px; width:64px; }
+        .promo-media img{ width:64px; height:64px; }
+        .promo-media.dual img{ width:30px; height:64px; }
+        .promo-body h3{ font-size:14.5px; }
+        .promo-price{ margin-top:4px; font-size:15px; }
+        .promo-actions{ margin-top:7px; }
+      }
+      /* ---------- Carrossel de ofertas (seção Ofertas & onde comprar) ---------- */
+      .deal-carousel{ margin-top:14px; }
+      .deal-card{
+        position:relative; display:none; gap:12px; align-items:center;
+        background:#fff; border:1px solid var(--line); padding:12px 14px; cursor:pointer;
+      }
+      .deal-card.on{ display:flex; animation:promoIn .35s ease; }
+      .deal-card:hover{ border-color:var(--green); }
+      .deal-media{ flex:0 0 72px; width:72px; }
+      .deal-media img{ width:72px; height:72px; object-fit:contain; background:#fff; border:1px solid var(--line-soft); }
+      .deal-body{ flex:1; min-width:0; }
+      .deal-badge{
+        display:inline-block; font-size:10px; font-weight:800; letter-spacing:.06em;
+        text-transform:uppercase; padding:3px 7px; color:#fff; background:var(--magenta);
+      }
+      .deal-body h3{ margin:5px 0 0; font-size:15px; line-height:1.25; font-weight:800; color:var(--ink); }
+      .deal-sub{ margin:2px 0 0; font-size:12px; color:var(--ink-soft); line-height:1.35; }
+      .deal-price{ margin-top:5px; font-size:15.5px; font-weight:800; color:var(--green-dark); }
+      .deal-price small{ font-size:11px; font-weight:700; color:var(--ink-faint); }
+      .deal-actions{ display:flex; gap:7px; margin-top:8px; flex-wrap:wrap; }
+      .deal-actions .btn{ padding:7px 12px; min-height:32px; font-size:12.5px; }
+      .deal-dots{ display:flex; justify-content:center; gap:6px; margin-top:9px; }
+      .deal-dots button{
+        width:9px; height:9px; min-height:9px; border-radius:50%;
+        border:1px solid rgba(20,46,31,.45); background:#fff; padding:0; cursor:pointer;
+      }
+      .deal-dots button.on{ background:var(--green-dark); border-color:var(--green-dark); }
+      @media (max-width:620px){
+        .deal-card{ padding:10px 12px; gap:10px; }
+        .deal-media{ flex-basis:60px; width:60px; }
+        .deal-media img{ width:60px; height:60px; }
+        .deal-body h3{ font-size:14px; }
+        .deal-price{ font-size:14.5px; }
+      }
+      /* ---------- Aviso: nós só indicamos ---------- */
+      .disclaimer-top{
+        margin-top:16px; display:flex; gap:12px; align-items:flex-start;
+        background:#FFFEF5; border:1px solid var(--line); border-left:4px solid var(--sun);
+        padding:13px 15px; font-size:13.5px; line-height:1.55; color:#3c4a40;
+      }
+      .disclaimer-top b{ color:var(--ink); }
+      .disclaimer-top a{ color:var(--magenta); font-weight:800; white-space:nowrap; }
+      .disclaimer-top a:hover{ text-decoration:underline; }
+      .buy-note{
+        display:block; width:100%; margin-top:7px; font-size:11.5px; line-height:1.45; color:var(--ink-faint);
+      }
+      .news .buy-note{ padding:0 2px 12px 132px; margin-top:-6px; }
+      .ficha .buy-note{ padding:0; }
+      .disclaimer-box{
+        margin-top:14px; background:#FFFEF5; border:1px solid var(--line); padding:13px 15px;
+        font-size:13px; line-height:1.6; color:#3c4a40;
+      }
+      .disclaimer-box b{ color:var(--ink); }
+      .disclaimer-box a{ color:var(--magenta); font-weight:800; }
+      .disclaimer-box a:hover{ text-decoration:underline; }
+      .footer-disclaimer{
+        margin-top:18px; padding:14px 15px; background:rgba(255,255,255,.06);
+        border:1px solid #2A4A36; font-size:12.5px; line-height:1.65; color:#C9D4C6;
+      }
+      .footer-disclaimer b{ color:#fff; }
+      .footer-disclaimer a{ color:var(--sun); font-weight:800; }
+      .footer-disclaimer a:hover{ text-decoration:underline; }
+      .aviso-page{ padding:0 20px 40px; }
+      .aviso-page h1{ margin:10px 0 0; font-size:clamp(24px,3.4vw,34px); line-height:1.15; letter-spacing:-.5px; font-weight:800; }
+      .aviso-steps{ list-style:none; margin:0; padding:0; display:grid; gap:9px; }
+      .aviso-steps li{ border:1px solid var(--line-soft); background:#fafafa; padding:12px 14px; font-size:14px; line-height:1.6; color:#3c4a40; }
+      .aviso-steps li b{ color:var(--ink); }
+      @media (max-width:620px){
+        .news .buy-note{ padding-left:0; }
+        .disclaimer-top{ flex-direction:column; gap:4px; }
+        .aviso-page{ padding:0 14px 36px; }
+      }
+      @media print{ .promo-wrap{ display:none !important; } }
+      @media (prefers-reduced-motion: reduce){
+        html{ scroll-behavior:auto; }
+        .slide.on{ animation:none; }
+        .promo-card.on{ animation:none; }
+        .deal-card.on{ animation:none; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="site">
+
+      <!-- Barra utilitária -->
+      <div class="topbar">
+        <a href="https://www.instagram.com/thiagomedeirosrn" target="_blank" rel="noopener">» Instagram</a>
+        <a href="https://www.tiktok.com/@thiprovaai" target="_blank" rel="noopener">» TikTok</a>
+      </div>
+
+      <!-- Cabeçalho -->
+      <header class="masthead">
+        <a class="logo" href="#" aria-label="ThiShop — thishop.com.br">
+          <span class="name"><span class="g">thi</span>shop<span class="tld">.com.br</span></span>
+          <span class="tag">todos os produtos, em um só lugar</span>
+        </a>
+        <div class="search">
+          <form id="searchForm" role="search">
+            <input id="searchInput" type="search" placeholder="Pesquisar lançamentos, colecionáveis…" aria-label="Pesquisar no ThiShop" />
+            <button type="submit">Buscar</button>
+          </form>
+        </div>
+      </header>
+
+      <!-- Navegação principal -->
+      <nav class="mainnav" aria-label="Seções do site">
+        <ul>
+          <li><a class="home" href="#" aria-label="Início"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></a></li>
+          <li><a href="#noticias" data-navfilter="lancamentos">Thi<span class="c-lanc">Lançamentos</span><span class="caret">▸</span></a></li>
+          <li><a href="#noticias" data-navfilter="colecionaveis">Thi<span class="c-col">Colecionáveis</span><span class="caret">▸</span></a></li>
+          <li><a href="#achadinhos">Thi<span class="c-ach">Achadinhos</span><span class="caret">▸</span></a></li>
+          <li><a href="#videos">Thi<span class="c-cin">Vídeos</span><span class="caret">▸</span></a></li>
+          <li><a href="#ofertas">Ofertas<span class="caret">▸</span></a></li>
+          <li><a href="#comparativo">Comparativos</a></li>
+          <li><a href="#seguir">Redes sociais</a></li>
+        </ul>
+      </nav>
+
+      <!-- Subnavegação -->
+      <div class="subnav" aria-label="Veja também">
+        <span class="see">Veja Também</span>
+        <a href="#ofertas">Guias de Compra</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#ofertas">Preços</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#destaques">Destaques</a>
+        <a href="#seguir">Siga o ThiShop</a>
+      </div>
+
+      <div class="inner">
+
+        <!-- Destaque principal -->
+        <section class="hero" aria-label="Destaques">
+          <div class="hero-frame" id="heroFrame">
+            <a class="slide on" href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">
+              <img src="assets/fini-tubes-manga-maracuja.jpg" alt="Arte do post da Fini com três pacotes de Tubes Azedinhos sabor Manga e Maracujá, com manga e maracujá ao redor" />
+              <span class="cap">
+                <span class="kick">Lançamento</span>
+                <h1>Fini lança Tubes Azedinhos sabor Manga e Maracujá — e ele já chegou às lojas</h1>
+              </span>
+            </a>
+            <a class="slide" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
+              <img src="assets/bk-hello-kitty.webp" alt="Combo King Jr. do Burger King com caixa e copo da Hello Kitty and Friends" />
+              <span class="cap">
+                <span class="kick">Colecionáveis</span>
+                <h2>Burger King × Hello Kitty: o combo colecionável mais procurado do ano</h2>
+              </span>
+            </a>
+            <a class="slide" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">
+              <img src="assets/colgate-harry-potter.jpg" alt="Pasta de dente Colgate edição Harry Potter, tubo e caixa escuros com o castelo de Hogwarts" />
+              <span class="cap">
+                <span class="kick">Lançamento</span>
+                <h2>Colgate × Harry Potter: a edição especial que chegou às prateleiras</h2>
+              </span>
+            </a>
+            <div class="hero-dots" role="group" aria-label="Trocar destaque">
+              <button type="button" class="on" data-slide="0" aria-label="Destaque 1: Fini Tubes"></button>
+              <button type="button" data-slide="1" aria-label="Destaque 2: Burger King e Hello Kitty"></button>
+              <button type="button" data-slide="2" aria-label="Destaque 3: Colgate Harry Potter"></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Siga nas redes -->
+        <section class="social-strip" id="seguir" aria-label="Siga o ThiShop nas redes sociais">
+          <div>
+            <b>Todas as novidades e lançamentos de mercado em um único lugar</b>
+            <p>Somos apaixonados por testar, descobrir e compartilhar o que há de mais novo. Nossa busca por marcas e produtos inovadores é incansável para garantir sempre as melhores indicações e experiências.</p>
+          </div>
+          <div class="sbtns">
+            <a href="https://www.instagram.com/thiagomedeirosrn" target="_blank" rel="noopener">Instagram</a>
+            <a class="alt" href="https://www.tiktok.com/@thiprovaai" target="_blank" rel="noopener">TikTok</a>
+          </div>
+        </section>
+
+        <!-- Conteúdo + lateral -->
+        <div class="layout">
+          <main>
+            <section id="noticias" aria-labelledby="news-title">
+              <div class="sec-label">
+                <span class="count">12<small>NOVAS<br />NOTÍCIAS</small></span>
+                <h2 id="news-title">Últimas notícias</h2>
+                <span class="domain">thishop.com.br</span>
+              </div>
+
+              <div class="tabs" role="group" aria-label="Filtrar notícias">
+                <button type="button" data-filter="all" aria-pressed="true">Tudo</button>
+                <button type="button" data-filter="lancamentos" aria-pressed="false">Lançamentos</button>
+                <button type="button" data-filter="colecionaveis" aria-pressed="false">Colecionáveis</button>
+                <button type="button" data-filter="achadinhos" aria-pressed="false">Achadinhos</button>
+              </div>
+
+              <ul class="news" id="newsList">
+                <li data-cat="colecionaveis">
+                  <a class="row" href="#produto/giraffas">
+                    <span class="thumb"><img src="assets/giraffas-looney-tunes.jpg" alt="Arte do post com as 7 pelúcias dos Looney Tunes do Giraffas em cenário de deserto: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz, todas com gancho de chaveiro" /></span>
+                    <span>
+                      <h3>Giraffas — Pelúcias Looney Tunes (7 chaveiros)</h3>
+                      <span class="meta"><span class="cat col">Colecionáveis</span><span class="when">8 de dez. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">A nova coleção do Giraffas traz 7 pelúcias dos Looney Tunes para colecionar: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz — todas com gancho para usar como chaveiro. Combo GiraKids: a partir de R$ 39,90. Brinde avulso: R$ 29,90.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn insta" data-prod="giraffas" data-kind="insta" href="https://www.instagram.com/p/DgrDC2ty5zJ/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="#produto/italac">
+                    <span class="thumb"><img src="assets/placeholder.svg" alt="Reel no Instagram: Italac ProPlay Pistache — Bebida Láctea 250ml" /></span>
+                    <span>
+                      <h3>Italac ProPlay Pistache — Bebida Láctea 250ml</h3>
+                      <span class="meta"><span class="cat lanc">Lançamentos</span><span class="when">7 de dez. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">Bebida Láctea UHT Italac ProPlay sabor Pistache, 250ml, com 15g de proteínas e zero lactose. Para o lanche ou pós-treino. Assista ao reel completo no Instagram.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn insta" data-prod="italac" data-kind="insta" href="https://www.instagram.com/reel/DgqQvv3Ssbq/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a></div>
+                </li>
+                <li data-cat="colecionaveis">
+                  <a class="row" href="#produto/pinsfestval">
+                    <span class="thumb"><img src="assets/pins-festval-coca.jpg" alt="Arte dos 5 pins natalinos Festval x Coca-Cola em suas embalagens pretas com acabamento dourado: Papai Noel, caminhão da Coca-Cola, garrafa clássica, globo de neve e meia natalina" /></span>
+                    <span>
+                      <h3>Pins de Natal Festval x Coca-Cola: 5 pins colecionáveis em metal esmaltado</h3>
+                      <span class="meta"><span class="cat col">Lançamento / Colecionável</span><span class="when">7 de dez. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">Parceria inédita: 5 pins natalinos em metal esmaltado — Papai Noel, caminhão, garrafa, globo de neve e meia. Para clientes Sou Festval: na compra de dois six-packs de Coca-Cola, cada pin sai por R$ 9,90 no caixa. Só nas lojas físicas, sem venda online.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn insta" data-prod="pinsfestval" data-kind="insta" href="https://www.instagram.com/p/DgpbZpDS9yP/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="#produto/cocanatal">
+                    <span class="thumb"><img src="assets/coca-natal.jpg" alt="Arte de Natal da Coca-Cola com o Papai Noel e as 8 mini garrafinhas vermelhas colecionáveis da promoção Viva o Natal" /></span>
+                    <span>
+                      <h3>Mini Garrafinhas de Natal Coca-Cola — Promoção Viva o Natal</h3>
+                      <span class="meta"><span class="cat lanc">Lançamento / Promoção</span><span class="when">7 de dez. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">São 8 mini garrafinhas de alumínio em formato de chaveiro, em caixa-surpresa, para colecionar neste Natal. É compre e ganhe, sem sorteio: comprou o combo participante, apresentou a nota e retira o brinde na hora, na mesma loja.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn insta" data-prod="cocanatal" data-kind="insta" href="https://www.instagram.com/reel/DgTCO5mvCx0/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a><a class="btn" data-prod="cocanatal" data-kind="buy" href="https://www.promocaovivaonatal.com.br" target="_blank" rel="noopener">Consultar lojas participantes</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="#produto/galaxys26">
+                    <span class="thumb"><img src="assets/galaxy-s26.png" alt="Smartphone Samsung Galaxy S26, frente e verso" /></span>
+                    <span>
+                      <h3>Galaxy S26 — 256 GB: a geração atual da Samsung</h3>
+                      <span class="meta"><span class="cat bas">Celulares</span><span class="when">Dez. de 2026</span><span class="stat">Comparativo</span></span>
+                      <p class="exc">Tela de 6,3 polegadas, bateria de 4.300 mAh e 256 GB já na versão de entrada. Veja a página completa do aparelho e o comparativo item por item com o Galaxy S25.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn" data-prod="galaxys26" data-kind="buy" href="https://meli.la/2RHA22A" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="#produto/galaxys25">
+                    <span class="thumb"><img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25, frente e verso" /></span>
+                    <span>
+                      <h3>Galaxy S25 — 256 GB: topo de linha pagando menos</h3>
+                      <span class="meta"><span class="cat bas">Celulares</span><span class="when">Dez. de 2026</span><span class="stat">Comparativo</span></span>
+                      <p class="exc">O topo de linha compacto da geração anterior: tela de 6,2 polegadas, chip Snapdragon 8 Elite e o mesmo conjunto de câmeras do S26 — hoje na faixa de R$ 3.000 a R$ 3.500.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn" data-prod="galaxys25" data-kind="buy" href="https://meli.la/2NDxryQ" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="achadinhos">
+                  <a class="row" href="#produto/kabumk800">
+                    <span class="thumb"><img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático" /></span>
+                    <span>
+                      <h3>Robô Aspirador Kabum Smart K800 Pro: 13.000 Pa e base automática</h3>
+                      <span class="meta"><span class="cat bas">Casa inteligente</span><span class="when">6 de dez. de 2026</span><span class="stat">Comparativo</span></span>
+                      <p class="exc">Aspira e passa pano, mapeia a casa a laser e esvazia sozinho na base por até 60 dias. Chega com avaliação 5,0 de quem já comprou e garantia de 12 meses.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn" data-prod="kabumk800" data-kind="buy" href="https://s.shopee.com.br/AKcjEY9Qww" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="achadinhos">
+                  <a class="row" href="#produto/redroadr11">
+                    <span class="thumb"><img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios" /></span>
+                    <span>
+                      <h3>Robô Aspirador Redroad R11: 20.000 Pa, 3 em 1, app e voz</h3>
+                      <span class="meta"><span class="cat bas">Casa inteligente</span><span class="when">6 de dez. de 2026</span><span class="stat">Comparativo</span></span>
+                      <p class="exc">Aspira, lava e passa pano, com a maior sucção do comparativo, navegação LiDAR e controle por aplicativo e por voz — e ainda é o mais barato dos dois robôs.</p>
+                    </span>
+                  </a>
+                  <div class="prod-actions"><a class="btn" data-prod="redroadr11" data-kind="buy" href="https://s.shopee.com.br/8pnvRr58rk" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">
+                    <span class="thumb"><img src="assets/fini-tubes-manga-maracuja.jpg" alt="Pacotes de Fini Tubes Azedinhos sabor Manga e Maracujá" /></span>
+                    <span>
+                      <h3>FINI LANÇA TUBES AZEDINHOS SABOR MANGA E MARACUJÁ! 🥭💛</h3>
+                      <span class="meta"><span class="cat lanc">Lançamentos</span><span class="when">6 de dez. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">É lançamento fresquinho, gente! A Fini acabou de lançar o Tubes Azedinhos de Manga e Maracujá, na linha Desenrola &amp; Estika. O teaser foi dia 2 de dezembro e ele já está aparecendo nas lojas. Quem já achou por aí?</p>
+                    </span>
+                  </a>
+                
+                  <div class="prod-actions"><a class="btn insta" data-prod="fini" data-kind="insta" href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a><a class="btn" data-prod="fini" data-kind="buy" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="colecionaveis">
+                  <a class="row" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
+                    <span class="thumb"><img src="assets/bk-hello-kitty.webp" alt="Combo King Jr. do Burger King com caixa e copo da Hello Kitty and Friends" /></span>
+                    <span>
+                      <h3>Burger King × Hello Kitty and Friends: o combo que virou febre</h3>
+                      <span class="meta"><span class="cat col">Colecionáveis</span><span class="when">14 de set. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">O combo com os brindes da Sanrio virou febre entre colecionadores. Quem coleciona correu para garantir os seus.</p>
+                    </span>
+                  </a>
+                
+                  <div class="prod-actions"><a class="btn insta" data-prod="bk" data-kind="insta" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a><a class="btn" data-prod="bk" data-kind="buy" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <a class="row" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">
+                    <span class="thumb"><img src="assets/colgate-harry-potter.jpg" alt="Pasta de dente Colgate edição Harry Potter com o castelo de Hogwarts" /></span>
+                    <span>
+                      <h3>Colgate × Harry Potter chega às farmácias e supermercados</h3>
+                      <span class="meta"><span class="cat lanc">Lançamentos</span><span class="when">12 de fev. de 2026</span><span class="stat">Instagram</span></span>
+                      <p class="exc">A edição especial de Harry Potter chegou às prateleiras, com tubo e caixa trazendo o castelo de Hogwarts.</p>
+                    </span>
+                  </a>
+                
+                  <div class="prod-actions"><a class="btn insta" data-prod="colgate" data-kind="insta" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a><a class="btn" data-prod="colgate" data-kind="buy" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+                <li data-cat="lancamentos">
+                  <div class="kitkat-video-card">
+                    <video src="assets/kitkat-f1.mp4" poster="assets/kitkat-f1-poster.jpg" controls playsinline preload="metadata" aria-label="Vídeo do Thiago mostrando a lata colecionável KitKat em formato de carro de Fórmula 1"></video>
+                  </div>
+                  <a class="row solo" href="https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1" target="_blank" rel="noopener">
+                    <span>
+                      <h3>KitKat Lata Colecionável Fórmula 1 — Carro de F1 em Metal, 132g</h3>
+                      <span class="meta"><span class="cat lanc">Lançamentos</span><span class="when">Série Provando Lançamentos</span><span class="stat">Instagram</span></span>
+                      <p class="exc">Achado em Portugal que o Brasil PRECISA receber! Lata colecionável de metal da KitKat em formato de carro de Fórmula 1, vermelha, 132g. Não é plástico, é metal mesmo. Ainda não chegou ao Brasil — fica o apelo para chegar logo nas prateleiras brasileiras. Você colecionaria ou só queria o chocolate?</p>
+                    </span>
+                  </a>
+                
+                  <div class="prod-actions"><a class="btn insta" data-prod="kitkat" data-kind="insta" href="https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor" stroke="none"/></svg>Ver no Instagram</a><a class="btn" data-prod="kitkat" data-kind="buy" href="https://amzn.in/d/0ar73y6n" target="_blank" rel="noopener">Comprar</a></div>
+                </li>
+              </ul>
+              <p class="empty" id="emptyMsg">Nada encontrado por aqui — tente outra categoria ou outro termo na busca. Tem lançamento novo toda semana.</p>
+            </section>
+          </main>
+
+          <aside>
+            <!-- Redes sociais -->
+            <div class="side-box">
+              <h3 class="side-title">Siga o <span class="g">ThiShop</span></h3>
+              <div class="social-box">
+                <a class="cta-insta" href="https://www.instagram.com/thiagomedeirosrn" target="_blank" rel="noopener">Instagram <span class="handle">@thiagomedeirosrn</span></a>
+                <a href="https://www.tiktok.com/@thiprovaai" target="_blank" rel="noopener">TikTok <span class="handle">@thiprovaai</span></a>
+              </div>
+            </div>
+
+
+            <!-- Mais lidas -->
+            <div class="side-box">
+              <h3 class="side-title">Mais <span class="g">lidas</span></h3>
+              <ol class="ranked">
+                <li><span class="n">1</span><a href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">Colgate × Harry Potter<small>Lançamentos · 12 de fev. de 2026</small></a></li>
+                <li><span class="n">2</span><a href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">Burger King × Hello Kitty and Friends<small>Colecionáveis · 14 de set. de 2026</small></a></li>
+                <li><span class="n">3</span><a href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">Fini Tubes Manga e Maracujá<small>Lançamento · 6 de dez. de 2026</small></a></li>
+                <li><span class="n">4</span><a href="#noticias">KitKat Lata Colecionável Fórmula 1<small>Lançamentos · série Provando Lançamentos</small></a></li>
+              </ol>
+            </div>
+</aside>
+        </div>
+
+        <!-- Vídeos -->
+        <section class="videos" id="videos" aria-labelledby="videos-title">
+          <div class="sec-label">
+            <h2 id="videos-title">Vídeos e posts em destaque</h2>
+            <span class="domain">thishop.com.br</span>
+          </div>
+          <div class="vgrid">
+            <a class="vtile" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
+              <img src="assets/bk-hello-kitty.webp" alt="Combo Burger King e Hello Kitty" /><span class="tint" style="background:#d42b1e"></span><span class="play" aria-hidden="true"></span><span class="vlabel">BK × Hello Kitty</span>
+            </a>
+            <a class="vtile" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">
+              <img src="assets/colgate-harry-potter.jpg" alt="Colgate edição Harry Potter" /><span class="tint" style="background:#c9a227"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Colgate × Harry Potter</span>
+            </a>
+            <a class="vtile" href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">
+              <img src="assets/fini-tubes-manga-maracuja.jpg" alt="Fini Tubes Manga e Maracujá" /><span class="tint" style="background:#E69E00"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Fini Tubes Azedinhos</span>
+            </a>
+            <a class="vtile" href="https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1" target="_blank" rel="noopener">
+              <img src="assets/kitkat-f1-poster.jpg" alt="Lata colecionável KitKat em formato de carro de Fórmula 1" /><span class="tint" style="background:#c8102e"></span><span class="play" aria-hidden="true"></span><span class="vlabel">KitKat F1 — a lata</span>
+            </a>
+            <a class="vtile" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
+              <img src="assets/bk-hello-kitty.webp" alt="Combo Burger King e Hello Kitty em destaque" /><span class="tint" style="background:#f5821f"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Hello Kitty and Friends</span>
+            </a>
+          </div>
+        </section>
+
+        <!-- Ofertas -->
+        <section class="offers" id="ofertas" aria-labelledby="offers-title">
+          <div class="sec-label">
+            <h2 id="offers-title">Ofertas &amp; onde comprar</h2>
+            <span class="domain">preços conferidos em 6 de dez. de 2026</span>
+          </div>
+          <div class="deal-carousel" id="dealCarousel" aria-label="Produtos em promoção">
+            <article class="deal-card on" data-deal-card data-deal-open="redroadr11">
+              <div class="deal-media"><img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Robô Aspirador Redroad R11 — 20.000 Pa, 3 em 1</h3>
+                <p class="deal-sub">Aspira, lava e passa pano, com app e voz.</p>
+                <div class="deal-price">R$ 1.397,48 <small>no Pix</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="redroadr11">Ver detalhes</button>
+                  <a class="btn" data-prod="redroadr11" data-kind="buy" href="https://s.shopee.com.br/8pnvRr58rk" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <article class="deal-card" data-deal-card data-deal-open="kabumk800">
+              <div class="deal-media"><img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Robô Aspirador Kabum Smart K800 Pro — 13.000 Pa</h3>
+                <p class="deal-sub">Aspira e passa pano, com base que esvazia sozinha por até 60 dias.</p>
+                <div class="deal-price">R$ 1.533,33 <small>no Pix</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="kabumk800">Ver detalhes</button>
+                  <a class="btn" data-prod="kabumk800" data-kind="buy" href="https://s.shopee.com.br/AKcjEY9Qww" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <article class="deal-card" data-deal-card data-deal-open="galaxys25">
+              <div class="deal-media"><img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25, frente e verso" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Galaxy S25 — 256 GB</h3>
+                <p class="deal-sub">O topo de linha da geração anterior, pagando menos.</p>
+                <div class="deal-price">R$ 3.000 a R$ 3.500 <small>modelo de 256 GB</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="galaxys25">Ver detalhes</button>
+                  <a class="btn" data-prod="galaxys25" data-kind="buy" href="https://meli.la/2NDxryQ" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <div class="deal-dots" role="group" aria-label="Trocar produto em promoção">
+              <button type="button" class="on" data-deal-dot="0" aria-label="Promoção 1: Redroad R11"></button>
+              <button type="button" data-deal-dot="1" aria-label="Promoção 2: Kabum Smart K800 Pro"></button>
+              <button type="button" data-deal-dot="2" aria-label="Promoção 3: Galaxy S25"></button>
+            </div>
+          </div>
+
+        </section>
+
+        <!-- Destaques -->
+        <section class="highlights" id="destaques" aria-labelledby="high-title">
+          <div class="sec-label">
+            <h2 id="high-title">Destaques</h2>
+          </div>
+          <div class="hgrid">
+            <a class="hcard" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">
+              <span class="tag">LANÇAMENTOS</span>
+              <img src="assets/colgate-harry-potter.jpg" alt="Colgate edição Harry Potter" />
+              <h3>Colgate × Harry Potter: a edição especial que chegou às prateleiras</h3>
+            </a>
+            <a class="hcard" href="https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1" target="_blank" rel="noopener">
+              <span class="tag">LANÇAMENTOS</span>
+              <img src="assets/kitkat-f1-poster.jpg" alt="Lata colecionável KitKat em formato de carro de Fórmula 1" />
+              <h3>KitKat Lata Colecionável Fórmula 1 — Carro de F1 em Metal, 132g</h3>
+            </a>
+          </div>
+        </section>
+
+      <!-- Comparativos -->
+      <section class="highlights" id="comparativo" aria-labelledby="cmp-title" style="margin-top:36px">
+        <div class="sec-label">
+          <h2 id="cmp-title">Comparativos: qual vale mais a pena?</h2>
+          <span class="domain">thishop.com.br</span>
+        </div>
+        <article class="cmp-card" data-compare="galaxy">
+          <div class="cmp-side">
+            <img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25, frente e verso" />
+            <h3>Galaxy S25</h3>
+            <span class="cmp-price">R$ 3.000 a R$ 3.500</span>
+            <span class="cmp-mini">Modelo de 256 GB · preços de dez. de 2026</span>
+            <div class="cmp-btns"><a class="btn" data-prod="galaxys25" data-kind="buy" href="https://meli.la/2NDxryQ" target="_blank" rel="noopener">Comprar</a><button type="button" class="btn ghost" data-open-prod="galaxys25">Detalhes</button></div>
+          </div>
+          <div class="cmp-vs" aria-hidden="true">VS</div>
+          <div class="cmp-side">
+            <img src="assets/galaxy-s26.png" alt="Smartphone Samsung Galaxy S26, frente e verso" />
+            <h3>Galaxy S26</h3>
+            <span class="cmp-price">R$ 3.800 a R$ 4.000</span>
+            <span class="cmp-mini">Modelo de 256 GB · preços de dez. de 2026</span>
+            <div class="cmp-btns"><a class="btn" data-prod="galaxys26" data-kind="buy" href="https://meli.la/2RHA22A" target="_blank" rel="noopener">Comprar</a><button type="button" class="btn ghost" data-open-prod="galaxys26">Detalhes</button></div>
+          </div>
+          <p class="cmp-verdict"><b>Veredito rápido:</b> para a maioria, o Galaxy S26 vale mais a pena — a diferença fica em torno de R$ 500 a R$ 800. O S25 só vence com orçamento apertado ou perto dos R$ 3.000. <span class="ver-detalhes">Ver comparação completa, item por item →</span></p>
+        </article>
+        <article class="cmp-card" data-compare="robos">
+          <div class="cmp-side">
+            <img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático" />
+            <h3>Kabum Smart K800 Pro</h3>
+            <span class="cmp-price">R$ 1.533,33 no Pix</span>
+            <span class="cmp-mini">13.000 Pa · preço de 6 de dez. de 2026</span>
+            <div class="cmp-btns"><a class="btn" data-prod="kabumk800" data-kind="buy" href="https://s.shopee.com.br/AKcjEY9Qww" target="_blank" rel="noopener">Comprar</a><button type="button" class="btn ghost" data-open-prod="kabumk800">Detalhes</button></div>
+          </div>
+          <div class="cmp-vs" aria-hidden="true">VS</div>
+          <div class="cmp-side">
+            <img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios" />
+            <h3>Redroad R11</h3>
+            <span class="cmp-price">R$ 1.397,48 no Pix</span>
+            <span class="cmp-mini">20.000 Pa · 3 em 1 · preço de 6 de dez. de 2026</span>
+            <div class="cmp-btns"><a class="btn" data-prod="redroadr11" data-kind="buy" href="https://s.shopee.com.br/8pnvRr58rk" target="_blank" rel="noopener">Comprar</a><button type="button" class="btn ghost" data-open-prod="redroadr11">Detalhes</button></div>
+          </div>
+          <p class="cmp-verdict"><b>Veredito rápido:</b> mais recursos e melhor custo-benefício: Redroad R11 — suga mais forte (20.000 Pa contra 13.000 Pa), é 3 em 1, obedece por voz e custa R$ 135,85 a menos no Pix. Compra mais segura: Kabum K800 Pro — loja oficial, garantia de 12 meses e nota 5,0 de quem já comprou. <span class="ver-detalhes">Ver comparação completa, item por item →</span></p>
+        </article>
+        <p class="note">Preços pesquisados em <b>dezembro de 2026</b> e mudam por dia e por cupom. Nas comparações completas, cada item é comparado linha a linha, e cada produto tem o seu botão <b>Comprar</b>. <b>Aviso:</b> Este conteúdo é apenas uma indicação</p>
+      </section>
+      </div>
+
+      <!-- Página do produto -->
+      <section class="product-page" id="productPage" hidden aria-labelledby="ppTitle">
+        <button type="button" class="pp-back" id="ppBack">← Voltar para todos os produtos</button>
+        <div class="pp-crumb" id="ppCrumb"></div>
+        <p class="pp-intro">Aqui o nosso foco é facilitar suas descobertas: selecionamos lançamentos, itens colecionáveis e achadinhos, compartilhamos todos os detalhes de cada produto e mostramos exatamente onde você pode garanti-los. Não possuímos loja própria e não vendemos nada diretamente — funcionamos exclusivamente como um guia de indicações.</p>
+        <div class="pp-grid">
+          <figure class="pp-media" style="margin:0">
+            <img id="ppImg" src="assets/placeholder.svg" alt="Foto do produto" />
+            <div class="kitkat-video-card" id="ppVideoWrap" hidden>
+              <video id="ppVideo" poster="assets/kitkat-f1-poster.jpg" controls playsinline preload="metadata" data-src="assets/kitkat-f1.mp4" aria-label="Vídeo do Thiago mostrando a lata colecionável KitKat em formato de carro de Fórmula 1"></video>
+            </div>
+            <figcaption id="ppCaption"></figcaption>
+          </figure>
+          <div class="pp-info">
+            <span class="pp-badge" id="ppBadge"></span>
+            <h1 id="ppTitle"></h1>
+            <div class="pp-meta" id="ppMeta"></div>
+            <p class="pp-lead" id="ppLead"></p>
+            <div class="pp-pricebox">
+              <div class="lbl" id="ppPriceLbl">Onde comprar</div>
+              <div id="ppPrice"></div>
+              <a class="btn pp-buy-main" id="ppBuy" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">🛒 Comprar agora</a>
+              <div class="pp-actions">
+                <a class="btn insta" id="ppInsta" href="#" target="_blank" rel="noopener">Ver no Instagram</a>
+                <a class="btn ghost" href="#ofertas" id="ppOffersLink">Ver outras ofertas</a>
+              </div>
+              <div class="disclaimer-box" id="ppDisclaimerBox" role="note">Este conteúdo é apenas uma indicação <a href="#aviso" data-open-aviso>Leia o aviso completo →</a></div>
+              <ul class="pp-trust" id="ppTrust">
+                <li>✓ A compra é finalizada no Mercado Livre, na Amazon ou na Shopee, para onde o botão Comprar leva</li>
+                <li>✓ Preço e estoque são confirmados lá, na hora da compra</li>
+                <li>✓ Dúvidas sobre pedido, entrega ou devolução: fale com o Mercado Livre, a Amazon ou a Shopee e com o vendedor de lá</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="pp-section">
+          <h2>Sobre este produto</h2>
+          <div id="ppAbout"></div>
+        </div>
+
+        <div class="pp-section">
+          <h2>Destaques</h2>
+          <ul class="pp-high" id="ppHigh"></ul>
+        </div>
+
+        <div class="pp-section">
+          <h2>Ficha técnica</h2>
+          <table class="pp-specs"><tbody id="ppSpecs"></tbody></table>
+        </div>
+
+        <div class="pp-section">
+          <h2>Fontes e notas</h2>
+          <div class="pp-sources" id="ppSources"></div>
+        </div>
+
+        <div class="pp-section" id="ppHowSection">
+          <h2 id="ppHowTitle">Como comprar</h2>
+          <div id="ppHowBody">
+          <p>1. Toque em <b>Comprar agora</b> — você sai daqui e vai para o <b>Mercado Livre</b>, para a <b>Amazon</b> ou para a <b>Shopee</b>, onde este produto é vendido.<br />2. Confira preço, estoque, frete e prazo atualizados lá.<br />3. Finalize a compra por lá, com o seu endereço e forma de pagamento. A partir daí, quem cuida do seu pedido é a plataforma e o vendedor de lá.</p>
+          <p style="font-size:13px">Se tiver qualquer problema com pagamento, entrega, troca ou devolução, fale direto com o Mercado Livre, com a Amazon ou com a Shopee, onde você comprou, usando o número do seu pedido de lá.</p>
+          </div>
+          <a class="btn" id="ppBuy2" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener" style="font-size:15px;padding:12px 22px">Comprar agora</a>
+          <span class="buy-note" id="ppHowNote">Este conteúdo é apenas uma indicação</span>
+        </div>
+
+        <div class="pp-section">
+          <h2>Você também pode gostar</h2>
+          <div class="pp-related" id="ppRelated"></div>
+        </div>
+      </section>
+
+      <!-- Página do comparativo -->
+      <section class="product-page" id="comparePage" hidden aria-labelledby="cmpTitle">
+        <button type="button" class="pp-back" id="cmpBack">← Voltar para todos os produtos</button>
+        <div class="pp-crumb" id="cmpCrumb"></div>
+        <h1 id="cmpTitle" style="margin:0;font-size:clamp(24px,3.4vw,34px);line-height:1.15;letter-spacing:-.5px;font-weight:800"></h1>
+        <p class="pp-lead" id="cmpLead" style="max-width:72ch"></p>
+        <div class="disclaimer-box" role="note">Este conteúdo é apenas uma indicação <a href="#aviso" data-open-aviso>Leia o aviso completo →</a></div>
+        <div class="cmp-head" id="cmpHead"></div>
+        <div class="cmp-table" id="cmpRows"></div>
+        <div class="pp-section">
+          <h2>O veredito</h2>
+          <div id="cmpVerdict"></div>
+          <p style="font-size:12.5px;color:var(--ink-faint)" id="cmpNote"></p>
+        </div>
+      </section>
+
+      <!-- Página: Como funciona / Aviso importante -->
+      <section class="aviso-page" id="avisoPage" hidden aria-labelledby="avisoTitle">
+        <button type="button" class="pp-back" id="avisoBack">← Voltar para todos os produtos</button>
+        <div class="pp-crumb">Início &nbsp;›&nbsp; <b>Como funciona / Aviso importante</b></div>
+        <span class="pp-badge ach">Aviso importante</span>
+        <h1 id="avisoTitle">Como nós trabalhamos aqui</h1>
+
+        <div class="pp-section">
+          <p>Nossa missão é pesquisar e indicar produtos que valem a pena - mas não vendemos nada diretamente por aqui.</p>
+          <p>Ao clicar em Comprar, você vai direto para o anúncio oficial no marketplace, e é lá que a sua compra é concluída.</p>
+          <p>Assim, a plataforma é quem gerencia e responde por tudo relacionado ao pedido: valores, disponibilidade em estoque, pagamento, entrega, garantia, trocas e devoluções.</p>
+          <p>Se precisar de ajuda com o seu pedido, basta entrar em contato com o atendimento da própria loja onde comprou. Nós não temos acesso às informações da sua compra, dados de pagamento ou endereço de entrega.</p>
+          <p>Agradecemos por acompanhar e confiar nas nossas indicações.</p>
+          <p style="font-size:13px">Plataformas que indicamos: Mercado Livre, Amazon e Shopee</p>
+          <button type="button" class="btn" id="avisoBack2" style="font-size:15px;padding:12px 22px">Voltar para os produtos</button>
+        </div>
+      </section>
+
+      <!-- Barra fixa do comparativo -->
+      <div class="sticky-buy" id="stickyCompare" role="region" aria-label="Comprar um dos produtos do comparativo">
+        <div class="sb-info"><b id="cbTitle"></b><span>Este conteúdo é apenas uma indicação</span></div>
+        <a class="sb-buy" id="cbBuyA" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a>
+        <a class="sb-buy altb" id="cbBuyB" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a>
+      </div>
+
+      <!-- Barra fixa de compra (página do produto) -->
+      <div class="sticky-buy" id="stickyBuy" role="region" aria-label="Comprar este produto">
+        <img id="sbImg" src="assets/placeholder.svg" alt="Foto do produto" />
+        <div class="sb-info"><b id="sbName"></b><span id="sbPrice"></span></div>
+        <a class="sb-buy" id="sbBuy" href="https://collshp.com/thiagomedeiros?view=storefront" target="_blank" rel="noopener">Comprar</a>
+      </div>
+
+      <!-- Cards flutuantes: promoção e comparativo (aparecem em qualquer página) -->
+      <div class="promo-wrap" id="promoWrap" hidden aria-label="Destaques">
+                <article class="promo-card on" data-promo-card="galaxy">
+          <button type="button" class="promo-close" data-close-promo aria-label="Fechar card">&times;</button>
+          <div class="promo-media dual"><img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25" /><img src="assets/galaxy-s26.png" alt="Smartphone Samsung Galaxy S26" /></div>
+          <div class="promo-body">
+            <span class="promo-badge cmp">Comparativo</span>
+            <h3>Galaxy S25 ou S26?</h3>
+            <p class="promo-sub">Veja lado a lado qual vale mais a pena hoje.</p>
+            <div class="promo-actions">
+              <button type="button" class="btn" data-promo-open-compare="galaxy">Comparar agora</button>
+            </div>
+          </div>
+        </article>
+        <article class="promo-card" data-promo-card="robos">
+          <button type="button" class="promo-close" data-close-promo aria-label="Fechar card">&times;</button>
+          <div class="promo-media dual"><img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro" /><img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11" /></div>
+          <div class="promo-body">
+            <span class="promo-badge cmp">Comparativo</span>
+            <h3>Robôs aspiradores em oferta</h3>
+            <p class="promo-sub">Kabum x Redroad: mais recursos ou compra mais segura?</p>
+            <div class="promo-actions">
+              <button type="button" class="btn" data-promo-open-compare="robos">Ver comparativo</button>
+            </div>
+          </div>
+        </article>
+        <div class="promo-dots" role="group" aria-label="Trocar card em destaque">
+          <button type="button" class="on" data-promo-dot="0" aria-label="Card 1: comparativo Galaxy S25 ou S26"></button>
+          <button type="button" data-promo-dot="1" aria-label="Card 2: comparativo robôs aspiradores"></button>
+        </div>
+      </div>
+
+      <!-- Rodapé -->
+      <footer>
+        <div class="foot-in">
+          <span class="flogo"><span class="g">thi</span>shop<span class="tld">.com.br</span></span>
+          <div class="cols">
+            <div>
+              <b>Seções</b>
+              <a href="#noticias">Últimas notícias</a>
+              <a href="#videos">Vídeos</a>
+              <a href="#ofertas">Ofertas</a>
+              <a href="#destaques">Destaques</a>
+            </div>
+            <div>
+              <b>Redes</b>
+              <a href="https://www.instagram.com/thiagomedeirosrn" target="_blank" rel="noopener">Instagram — @thiagomedeirosrn</a>
+              <a href="https://www.tiktok.com/@thiprovaai" target="_blank" rel="noopener">TikTok — @thiprovaai</a>
+            </div>
+            <div>
+              <b>Comprar</b>
+              <a href="#ofertas">Ofertas &amp; onde comprar</a>
+              <a href="#achadinhos">Achadinhos em destaque</a>
+              <a href="#aviso" data-open-aviso>Como funciona / Aviso importante</a>
+            </div>
+          </div>
+          <div class="footer-disclaimer" role="note">
+            <b>Aviso:</b> Nosso papel é exclusivamente indicar as melhores oportunidades. Não comercializamos nem enviamos produtos; todo o processo de compra e entrega é feito diretamente pelas plataformas parceiras. <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>
+          </div>
+          <div class="legal">
+            <span>© 2026 ThiShop · thishop.com.br — Lançamentos, colecionáveis e achadinhos</span>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <script>
+      (function () {
+        // ---------- Carrossel de destaques ----------
+        var slides = Array.prototype.slice.call(document.querySelectorAll('.hero .slide'));
+        var dots = Array.prototype.slice.call(document.querySelectorAll('.hero-dots button'));
+        var current = 0, timer = null;
+        var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        function go(i) {
+          current = (i + slides.length) % slides.length;
+          slides.forEach(function (s, k) { s.classList.toggle('on', k === current); });
+          dots.forEach(function (d, k) { d.classList.toggle('on', k === current); });
+        }
+        function play() {
+          if (reduceMotion || timer) return;
+          timer = setInterval(function () { go(current + 1); }, 6000);
+        }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        dots.forEach(function (d) {
+          d.addEventListener('click', function () { stop(); go(parseInt(d.getAttribute('data-slide'), 10)); play(); });
+        });
+        var frame = document.getElementById('heroFrame');
+        frame.addEventListener('mouseenter', stop);
+        frame.addEventListener('mouseleave', play);
+        play();
+
+        // ---------- Filtro + busca das notícias ----------
+        var tabs = Array.prototype.slice.call(document.querySelectorAll('.tabs button'));
+        var items = Array.prototype.slice.call(document.querySelectorAll('#newsList li'));
+        var empty = document.getElementById('emptyMsg');
+        var filter = 'all', query = '';
+        function apply() {
+          var visible = 0;
+          items.forEach(function (li) {
+            var okCat = filter === 'all' || li.getAttribute('data-cat') === filter;
+            var okQ = !query || li.textContent.toLowerCase().indexOf(query) !== -1;
+            var show = okCat && okQ;
+            li.hidden = !show;
+            if (show) visible++;
+          });
+          empty.classList.toggle('show', visible === 0);
+        }
+        function setFilter(f) {
+          filter = f;
+          tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t.getAttribute('data-filter') === f)); });
+          apply();
+        }
+        tabs.forEach(function (t) {
+          t.addEventListener('click', function () { setFilter(t.getAttribute('data-filter')); });
+        });
+        document.querySelectorAll('[data-navfilter]').forEach(function (a) {
+          a.addEventListener('click', function () { setFilter(a.getAttribute('data-navfilter')); });
+        });
+        var input = document.getElementById('searchInput');
+        document.getElementById('searchForm').addEventListener('submit', function (e) {
+          e.preventDefault();
+          query = input.value.trim().toLowerCase();
+          apply();
+          document.getElementById('noticias').scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth' });
+        });
+        input.addEventListener('input', function () {
+          query = input.value.trim().toLowerCase();
+          apply();
+        });
+
+        // ---------- Links dos produtos (Instagram + Comprar) ----------
+        // "insta" = link do post no Instagram. "buy" = link de compra de cada produto.
+        var DEFAULT_AFFILIATE_LINK = 'https://collshp.com/thiagomedeiros?view=storefront';
+        var PRODUCT_LINKS = {
+          giraffas: { insta: 'https://www.instagram.com/p/DgrDC2ty5zJ/' },
+          italac: { insta: 'https://www.instagram.com/reel/DgqQvv3Ssbq/' },
+          pinsfestval: { insta: 'https://www.instagram.com/p/DgpbZpDS9yP/' },
+          cocanatal: { insta: 'https://www.instagram.com/reel/DgTCO5mvCx0/', buy: 'https://www.promocaovivaonatal.com.br' },
+          fini: { insta: 'https://www.instagram.com/p/Dgm-hGoS9Qp/', buy: DEFAULT_AFFILIATE_LINK },
+          bk: { insta: 'https://www.instagram.com/p/DdRxQAzSSex/', buy: DEFAULT_AFFILIATE_LINK },
+          colgate: { insta: 'https://www.instagram.com/p/DUrJ8OyD3-N/', buy: DEFAULT_AFFILIATE_LINK },
+          kitkat: { insta: 'https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1', buy: 'https://amzn.in/d/0ar73y6n' },
+          galaxys25: { buy: 'https://meli.la/2NDxryQ' },
+          galaxys26: { buy: 'https://meli.la/2RHA22A' },
+          kabumk800: { buy: 'https://s.shopee.com.br/AKcjEY9Qww' },
+          redroadr11: { buy: 'https://s.shopee.com.br/8pnvRr58rk' }
+        };
+        function applyProductLinks() {
+          document.querySelectorAll('[data-prod]').forEach(function (el) {
+            var p = PRODUCT_LINKS[el.getAttribute('data-prod')];
+            if (!p) return;
+            var url = p[el.getAttribute('data-kind')];
+            if (url) el.setAttribute('href', url);
+          });
+        }
+        applyProductLinks();
+
+        // ---------- Página do produto ----------
+        var PRODUCTS = {
+          pinsfestval: { name:'Pins de Natal Festval x Coca-Cola', short:'Pins de Natal Festval x Coca-Cola', cat:'Lançamento / Colecionável', catClass:'col', catKey:'colecionaveis', date:'7 de dezembro de 2026', postLabel:'Post no Instagram: 7 de dezembro de 2026', launch:'2 de dezembro de 2026', img:'assets/pins-festval-coca.jpg', alt:'Arte dos 5 pins natalinos Festval x Coca-Cola em suas embalagens pretas com acabamento dourado: Papai Noel, caminhão da Coca-Cola, garrafa clássica, globo de neve e meia natalina', caption:'Os 5 pins natalinos da coleção Festval x Coca-Cola, em metal esmaltado: Papai Noel, caminhão, garrafa, globo de neve e meia, cada um na sua embalagem preta com acabamento dourado.', price:null, priceNote:'Cada pin sai por R$ 9,90 no caixa, para clientes Sou Festval que comprarem dois six-packs de Coca-Cola (Original ou Zero) na mesma compra. Venda só nas lojas físicas do Festval — não tem venda online.', noBuy:true, lead:'Parceria inédita entre Festval e Coca-Cola: uma coleção exclusiva de 5 pins natalinos em metal esmaltado, lançada em 2 de dezembro de 2026, cada um na sua embalagem preta com acabamento dourado. Os pins não são vendidos online: só nas lojas físicas do Festval, para clientes do programa Sou Festval.', about:['São 5 modelos para colecionar: “O Primeiro Gole do Natal” (o Papai Noel), “Caravana da Felicidade” (o caminhão natalino da Coca-Cola), “Celebre o Natal” (a garrafa clássica), “Vila Encantada Festval” (o globo de neve) e “Lembranças de Natal” (a meia natalina). Todos em metal esmaltado, cada um na sua embalagem preta com acabamento dourado.','Como conseguir: a ação é exclusiva para clientes cadastrados no programa Sou Festval. Na compra de dois six-packs de Coca-Cola — cada six-pack tem seis garrafas de vidro de 250 ml —, nas versões Original ou Zero, na mesma compra (dá para combinar as duas versões), você pode comprar um pin da sua escolha por R$ 9,90. A escolha do modelo e a entrega acontecem no caixa, na hora do pagamento, conforme o estoque da loja.','Não há limite de participações: dá para ir completando a coleção, desde que tenha estoque. Mas as compras não são cumulativas — não dá para juntar cupons de compras anteriores para liberar mais pins.','A coleção está disponível em todas as lojas físicas do Festval — Curitiba, Região Metropolitana e Cascavel, no Paraná — enquanto durarem os estoques. É tiragem limitada, com poucas unidades por loja, então quem quer completar os 5 modelos não pode demorar.'], high:['5 pins em metal esmaltado, um de cada modelo','Parceria inédita Festval x Coca-Cola','R$ 9,90 por pin, no caixa, para clientes Sou Festval','Sem venda online — só nas lojas físicas do Festval','Tiragem limitada, enquanto durarem os estoques'], specs:[['Produto','Pins de Natal Festval x Coca-Cola'],['Coleção','5 pins natalinos em metal esmaltado'],['Modelos','“O Primeiro Gole do Natal” (Papai Noel) · “Caravana da Felicidade” (caminhão natalino da Coca-Cola) · “Celebre o Natal” (garrafa clássica) · “Vila Encantada Festval” (globo de neve) · “Lembranças de Natal” (meia natalina)'],['Embalagem','Individual, preta com acabamento dourado'],['Lançamento','2 de dezembro de 2026'],['Quem pode participar','Clientes cadastrados no programa Sou Festval'],['Como conseguir','Comprar dois six-packs de Coca-Cola (garrafas de vidro de 250 ml cada), Original ou Zero, na mesma compra — pode combinar as duas versões'],['Preço do pin','R$ 9,90, pago no caixa; escolha do modelo e entrega no momento do pagamento, conforme o estoque da loja'],['Limite','Sem limite de participações; compras não cumulativas'],['Onde','Todas as lojas físicas do Festval — Curitiba, Região Metropolitana e Cascavel (PR), enquanto durarem os estoques'],['Venda online','Não há — venda apenas nas lojas físicas'],['Post no Instagram','7 de dezembro de 2026']], sources:['Informações da ação Festval x Coca-Cola conferidas para esta publicação em 7 de dezembro de 2026: modelos da coleção, mecânica para clientes Sou Festval, preço do pin, lojas participantes e tiragem limitada.','Os pins não são vendidos online e não há site oficial da promoção: a compra do pin acontece no caixa das lojas físicas do Festval.'] },
+          cocanatal: { name:'Mini Garrafinhas de Natal Coca-Cola — Promoção Viva o Natal', short:'Mini Garrafinhas Coca-Cola — Viva o Natal', cat:'Lançamento / Promoção', catClass:'lanc', catKey:'lancamentos', date:'7 de dezembro de 2026', postLabel:'Post no Instagram: 7 de dezembro de 2026', launch:'23 de novembro a 23 de dezembro de 2026', img:'assets/coca-natal.jpg', alt:'Arte de Natal da Coca-Cola com o Papai Noel e as 8 mini garrafinhas vermelhas colecionáveis da promoção Viva o Natal', caption:'Mini Garrafinhas de Natal Coca-Cola: 8 modelos colecionáveis em alumínio, em formato de chaveiro, da promoção Viva o Natal.', price:null, priceNote:'Brinde da promoção — não está à venda. Você ganha a mini garrafinha ao comprar um combo participante e apresentar a nota fiscal na mesma loja.', isPromo:true, buyLabel:'Consultar lojas participantes', lead:'Neste Natal, a Coca-Cola transformou a garrafinha clássica em miniatura colecionável: são 8 modelos em alumínio, em formato de chaveiro, com estampas natalinas, entregues em caixa-surpresa. A promoção Viva o Natal vai de 23 de novembro a 23 de dezembro de 2026, ou enquanto durarem os estoques — são 50 mil mini garrafinhas no total.', about:['É compre e ganhe, sem sorteio. Para garantir a sua, basta comprar um combo participante em um estabelecimento participante: um sanduíche, um salgado ou uma refeição acompanhado de Coca-Cola Original ou Coca-Cola Zero. Depois, é só apresentar a nota fiscal original no próprio local da compra para receber a mini garrafinha na hora.','As bebidas participantes são a Coca-Cola Original ou a Coca-Cola Zero em lata, em garrafa PET (exceto a de 200 ml) e em garrafa de vidro de até 600 ml. Atenção: o alimento e a bebida precisam estar na mesma nota fiscal.','Cada caixa é surpresa: só dá para saber qual das 8 estampas veio ao abrir. E vale o limite de 1 mini garrafinha por nota fiscal, mesmo que você compre mais de um combo — a mesma nota só pode ser usada uma vez.','A promoção vale para participantes a partir de 16 anos; quem tem menos de 18 anos precisa estar acompanhado dos pais ou responsáveis. Os estabelecimentos participantes ficam em São Paulo, Rio de Janeiro, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul.','Um ponto importante antes de sair de casa: cada loja tem as suas próprias datas de distribuição — por exemplo, dias 5, 6, 12 e 13 de dezembro. Por isso, confira no site oficial a loja mais perto de você, o endereço e a data em que ela vai entregar as mini garrafinhas. O botão desta página leva justamente para essa consulta: ele não é de compra, porque a mini garrafinha não está à venda — ela é um brinde, retirado na loja onde o combo foi comprado.'], high:['Promoção Viva o Natal: 23 de nov. a 23 de dez. de 2026','50 mil mini garrafinhas de alumínio em formato de chaveiro','8 modelos colecionáveis, em caixa-surpresa','Compre e ganhe, sem sorteio — brinde na hora, na mesma loja','Limite de 1 por nota fiscal'], specs:[['Produto','Mini Garrafinhas de Natal Coca-Cola — chaveiro colecionável'],['Promoção','Viva o Natal – Coca-Cola'],['Período','23 de novembro a 23 de dezembro de 2026, ou enquanto durarem os estoques'],['Quantidade total','50 mil mini garrafinhas'],['Material e formato','Alumínio, em formato de chaveiro'],['Modelos','8 estampas natalinas colecionáveis, em caixa-surpresa'],['Como ganhar','Comprar um combo participante (sanduíche, salgado ou refeição + Coca-Cola Original ou Zero) em estabelecimento participante e apresentar a nota fiscal original no local da compra'],['Bebidas participantes','Coca-Cola Original ou Zero: lata, garrafa PET (exceto 200 ml) e garrafa de vidro de até 600 ml — alimento e bebida na mesma nota fiscal'],['Limite','1 mini garrafinha por nota fiscal; a nota só pode ser usada uma vez'],['Idade','A partir de 16 anos; menores de 18 anos acompanhados dos pais ou responsáveis'],['Estados participantes','São Paulo, Rio de Janeiro, Minas Gerais, Mato Grosso do Sul, Paraná, Santa Catarina e Rio Grande do Sul'],['Datas de distribuição','Cada loja tem datas próprias (ex.: 5, 6, 12 e 13 de dezembro) — confira a da sua loja no site oficial'],['Post no Instagram','7 de dezembro de 2026']], sources:['Informações da promoção Viva o Natal – Coca-Cola conferidas para esta publicação em 7 de dezembro de 2026: período, quantidade, mecânica de compre e ganhe, bebidas participantes, limite por nota fiscal, idade mínima e estados participantes.','Para endereços, lojas participantes e datas de distribuição de cada loja, consulte o site oficial da promoção pelo botão “Consultar lojas participantes” desta página.'] },
+          fini: { name:'Fini Tubes Azedinhos — Manga e Maracujá', short:'Fini Tubes Manga e Maracujá', cat:'Lançamentos', catClass:'lanc', catKey:'lancamentos', date:'6 de dezembro de 2026', postLabel:'Post no Instagram: 6 de dezembro de 2026', launch:'começo de dezembro de 2026', img:'assets/fini-tubes-manga-maracuja.jpg', alt:'Pacotes de Fini Tubes Azedinhos sabor Manga e Maracujá', caption:'Fini Tubes Azedinhos Manga e Maracujá — sabor novo da linha Desenrola & Estika.', price:null, priceNote:'Confira o preço atualizado pelo botão Comprar.', lead:'Sabor novo na família Tubes: manga com maracujá, na versão azedinha da linha Desenrola & Estika. Os primeiros posts de lançamento apareceram no começo de dezembro de 2026 — e o do Thiago saiu no dia 6.', about:['A proposta é juntar o lado docinho da manga com o azedinho marcante do maracujá, no tubinho recheado clássico da linha Tubes. É sabor de temporada: apareceu, vale garantir, porque edição assim costuma sumir da prateleira sem aviso.','Transparência da conferência: o peso do pacote deste sabor específico ainda não foi confirmado em fonte oficial. Outros sabores da linha aparecem em pacotinhos de 15 g, mas isso não garante que este seja igual. Ingredientes, alergênios, preço e onde este sabor está à venda também não foram encontrados em página oficial ou de varejo até 7 de dezembro de 2026 — assim que houver ficha oficial, esta página é atualizada.'], high:['Sabor manga e maracujá','Versão Azedinhos da linha Tubes','Linha Desenrola & Estika','Lançamento no Brasil: começo de dezembro de 2026'], specs:[['Produto','Fini Tubes Azedinhos'],['Sabor','Manga e Maracujá'],['Linha','Desenrola & Estika'],['Lançamento no Brasil','Começo de dezembro de 2026'],['Peso do pacote','Ainda não confirmado para este sabor'],['Post no Instagram','6 de dezembro de 2026']], sources:['Fontes: posts de lançamento no Instagram (4 e 6 de dezembro de 2026) e anúncio da linha Tubes Azedinhos em varejo online, conferidos em 7 de dezembro de 2026.','Peso do pacote, ingredientes, preço e pontos de venda deste sabor: não confirmados nas fontes consultadas.'] },
+          bk: { name:'Burger King × Hello Kitty and Friends — Combo King Jr.', short:'BK × Hello Kitty', cat:'Colecionáveis', catClass:'col', catKey:'colecionaveis', date:'14 de setembro de 2026', postLabel:'Post no Instagram: 14 de setembro de 2026', launch:'outubro de 2026', img:'assets/bk-hello-kitty.webp', alt:'Combo King Jr. do Burger King com caixa e copo da Hello Kitty and Friends', caption:'Combo King Jr. do Burger King com os brindes da Hello Kitty and Friends (Sanrio).', price:'A partir de R$ 32,90', priceNote:'Combo King Jr. na campanha de outubro de 2026. Os valores eram “a partir de” e podiam variar por região, restaurante e canal de venda. Campanha por tempo limitado, enquanto durarem os estoques.', lead:'A Hello Kitty e sua turma viraram brinde de combo no Burger King: são seis miniaturas em caixa surpresa, incluindo uma Hello Kitty dourada rara. O post do Thiago saiu em 14 de setembro de 2026; o lançamento oficial da campanha no Brasil foi em outubro de 2026 — são duas datas diferentes, a do post e a da campanha.', about:['São seis brinquedos em embalagem surpresa: Hello Kitty, My Melody, Keroppi, Cinnamoroll, Kuromi e a Hello Kitty Dourada, a versão rara da coleção. Não dá para escolher o personagem na hora, e depois de retirar o pedido não há troca — é na sorte, como toda caixa surpresa.','A rede não divulgou quantas unidades da dourada foram produzidas nem a chance de tirá-la, então qualquer número que circular por aí é chute. Também circula um preço de brinquedo avulso em vídeos, mas ele não aparece no comunicado oficial — por isso não entra aqui como fato.','Os preços oficiais da campanha: o Combo King Jr. saía a partir de R$ 32,90, com sanduíche (pão, carne e queijo) ou 4 BK Chicken, batata pequena, suco e o brinquedo surpresa. Já o combo temático Hello Kitty and Friends saía a partir de R$ 54,90, com Whopper (BBQ Bacon, Rodeio ou Furioso), batata média, refrigerante e o brinquedo.'], high:['6 miniaturas em caixa surpresa','Hello Kitty Dourada — edição rara','Combo King Jr. a partir de R$ 32,90','Combo temático a partir de R$ 54,90','Campanha por tempo limitado, enquanto durarem os estoques'], specs:[['Produto','Combo Burger King × Hello Kitty and Friends'],['Colecionáveis','6 miniaturas surpresa: Hello Kitty, My Melody, Keroppi, Cinnamoroll, Kuromi e Hello Kitty Dourada (rara)'],['Combo King Jr.','A partir de R$ 32,90 — sanduíche ou 4 BK Chicken, batata pequena, suco e brinquedo'],['Combo temático','A partir de R$ 54,90 — Whopper, batata média, refrigerante e brinquedo'],['Lançamento da campanha no Brasil','Outubro de 2026 (estreia em 20 de outubro)'],['Post no Instagram','14 de setembro de 2026'],['Quantidade da versão dourada','Não divulgada pela rede']], sources:['Fontes: comunicado oficial da campanha, reproduzido pela imprensa em outubro de 2026, e cobertura do lançamento em portais de notícias e de colecionáveis, conferidos em 7 de dezembro de 2026.','Preço de brinquedo avulso que circula em vídeos de criadores: não consta do comunicado oficial — não confirmado.'] },
+          colgate: { name:'Colgate × Harry Potter — Edição Especial', short:'Colgate × Harry Potter', cat:'Lançamentos', catClass:'lanc', catKey:'lancamentos', date:'12 de fevereiro de 2026', postLabel:'Post no Instagram: 12 de fevereiro de 2026', launch:'escovas noticiadas a partir de 1º de abril de 2026', img:'assets/colgate-harry-potter.jpg', alt:'Pasta de dente Colgate edição Harry Potter com o castelo de Hogwarts', caption:'Colgate edição Harry Potter, com tubo e caixa trazendo o castelo de Hogwarts.', price:null, priceNote:'Confira o preço atualizado pelo botão Comprar. Valores conferidos em farmácias em dezembro de 2026 estão na descrição abaixo.', lead:'Escova e pasta de dente viraram item de fã: a linha Colgate de Harry Potter levou Hogwarts para a pia do banheiro. O post do Thiago é de 12 de fevereiro de 2026; no Brasil, as escovas da linha foram noticiadas a partir de 1º de abril de 2026 — datas diferentes, a do post e a da chegada da linha.', about:['A linha brasileira tem três frentes. Para crianças a partir de 6 anos: a escova infantil ultramacia, com ventosa na base para ficar em pé na pia e cerdas em branco, dourado e preto. E o creme dental infantil Caldeirão Borbulhante, anticárie com flúor, no sabor Bubble Fruit.','Para os adultos, a escova macia de cerdas ultrafinas: segundo a marca, são mais de 7.500 cerdas — cerca de três vezes uma escova comum da Colgate — com cabo preto ou dourado e relevo temático. A linha é uma parceria oficial entre Colgate-Palmolive e Warner Bros. Discovery.','Preços conferidos em farmácias em dezembro de 2026 (mudam conforme o vendedor): o creme dental infantil de 100 g aparecia entre R$ 17,99 e R$ 24,99; a escova infantil, R$ 23,99 a unidade e R$ 36,99 o pacote com duas; a escova adulta macia com duas unidades, entre R$ 34,95 e R$ 36,99; e um kit com duas escovas infantis, protetor de cerdas e gel dental de 100 g, R$ 46,35.','Um aviso para quem procura brinde colecionável: na linha vendida no Brasil não foi encontrado nenhum brinquedo ou figura de brinde. Caixas de presente com itens da linha apareceram em ações para imprensa e criadores, fora da venda comum.'], high:['Escova infantil ultramacia com ventosa','Creme dental Caldeirão Borbulhante — sabor Bubble Fruit','Escova adulta com mais de 7.500 cerdas ultrafinas','Parceria Colgate-Palmolive × Warner Bros. Discovery'], specs:[['Produto','Linha Colgate × Harry Potter'],['Escova infantil','Ultramacia, com ventosa, para 6 anos ou mais'],['Creme dental infantil','Caldeirão Borbulhante, sabor Bubble Fruit, 100 g, com flúor'],['Escova adulta','Macia, cerdas ultrafinas (mais de 7.500), cabo preto ou dourado'],['Chegada da linha ao Brasil','Escovas noticiadas a partir de 1º de abril de 2026'],['Post no Instagram','12 de fevereiro de 2026']], sources:['Fontes: página oficial da linha no Brasil (colgate.com.br/harry-potter), anúncio global da Colgate-Palmolive, notícia de lançamento do GKPB (1º de abril de 2026) e preços em farmácias online (São João, Venâncio, Nissei e Drogal), conferidos em 7 de dezembro de 2026.'] },
+          kitkat: { name:'KitKat Lata Colecionável Fórmula 1 — Carro de F1 em Metal, 132g', short:'KitKat F1 — lata colecionável de metal', cat:'Lançamentos', catClass:'lanc', catKey:'lancamentos', date:'Série Provando Lançamentos', img:'assets/kitkat-f1-poster.jpg', video:'assets/kitkat-f1.mp4', poster:'assets/kitkat-f1-poster.jpg', alt:'Lata colecionável de metal da KitKat em formato de carro de Fórmula 1, vermelha, na embalagem com a marca Official Partner of Formula 1', caption:'Vídeo do Thiago, gravado em Portugal: a lata colecionável KitKat em formato de carro de Fórmula 1, de metal.', price:null, priceNote:'Achado em Portugal, ainda sem venda no Brasil — confira pelo botão Comprar.', lead:'Achado em Portugal que o Brasil PRECISA receber! Lata colecionável de metal da KitKat em formato de carro de Fórmula 1, vermelha, 132g. Não é plástico, é metal mesmo. Ainda não chegou ao Brasil — fica o apelo para chegar logo nas prateleiras brasileiras. Você colecionaria ou só queria o chocolate?', about:['É a KitKat Formula 1 Collectable Tin: uma lata colecionável de metal em formato de carro de Fórmula 1, vermelha, com 132g. A embalagem traz o selo Official Partner of Formula 1 — a KitKat é parceira oficial da F1.','E não é plástico, não: a lata é de metal mesmo, daquelas que ficam na prateleira da coleção depois que o chocolate acaba. No vídeo, o Thiago mostra a lata na mão, ainda na embalagem quadriculada de bandeira de corrida.','O achado foi em Portugal. No Brasil, ela ainda não chegou: o post é um apelo para a lata aparecer logo nas prateleiras brasileiras. Enquanto isso, quem quiser garantir a sua pode conferir pelo botão Comprar desta página.'], high:['Lata de metal — não é plástico','Formato de carro de Fórmula 1, vermelha','132g · Official Partner of Formula 1','Achado em Portugal — ainda não chegou ao Brasil'], specs:[['Produto','KitKat Formula 1 Collectable Tin'],['Formato','Lata colecionável em formato de carro de Fórmula 1'],['Material','Metal'],['Cor','Vermelha'],['Peso','132 g'],['Parceria','Official Partner of Formula 1'],['Onde foi encontrada','Portugal'],['Disponibilidade no Brasil','Ainda não chegou às prateleiras brasileiras']], sources:['Informações do post e do vídeo do Thiago no Instagram, gravados em Portugal, e da embalagem do produto (KitKat Formula 1 Collectable Tin, 132g, Official Partner of Formula 1), conferidos em 7 de dezembro de 2026.','A lata ainda não é vendida no Brasil: a disponibilidade por aqui depende de lançamento oficial da marca.'] },
+          galaxys25: { name:'Galaxy S25 — 256 GB', short:'Galaxy S25', cat:'Celulares', catClass:'cmp', catKey:'comparativos', date:'Comparativo ThiShop', img:'assets/galaxy-s25.webp', alt:'Smartphone Samsung Galaxy S25, frente e verso', caption:'Galaxy S25: o topo de linha compacto da geração anterior, hoje na faixa de R$ 3.000 a R$ 3.500 (256 GB, dez. de 2026).', price:'R$ 3.000 a R$ 3.500', priceNote:'Preço muda por dia e por cupom — confirme o valor atual pelo botão Comprar.', lead:'Topo de linha compacto da geração anterior da Samsung: tela de 6,2 polegadas, chip Snapdragon 8 Elite for Galaxy e o mesmo conjunto de câmeras que a geração seguinte manteve. Em dezembro de 2026, é a opção de quem quer topo de linha pagando menos. Faixa do modelo de 256 GB no varejo brasileiro em dezembro de 2026 — preço muda por dia e por cupom, confirme pelo botão Comprar.', about:['A tela é uma Dynamic AMOLED 2X de 6,2 polegadas com resolução FHD+, o chip é o Snapdragon 8 Elite for Galaxy, com 12 GB de RAM e opções de 128, 256 ou 512 GB de armazenamento. Nas câmeras, são 50 + 12 + 10 megapixels, com zoom óptico de 3x — um conjunto que continua atual.','A bateria é de 4.000 mAh, com carregamento de 25 W: é justamente na bateria, e no armazenamento inicial maior, que a geração seguinte mais avançou.','No comparativo do ThiShop, o S25 é a escolha de orçamento: perto dos R$ 3.000, ele entrega quase tudo que o S26 tem. A comparação completa, item por item, está na página do comparativo.'], high:['Tela 6,2\u2033 Dynamic AMOLED 2X FHD+','Snapdragon 8 Elite for Galaxy','Câmeras 50 + 12 + 10 MP, zoom 3x','Na faixa de R$ 3.000 a R$ 3.500 (256 GB)'], specs:[['Produto','Samsung Galaxy S25 (modelo base)'],['Tela','6,2\u2033 Dynamic AMOLED 2X, FHD+'],['Chip','Snapdragon 8 Elite for Galaxy'],['Memória RAM','12 GB'],['Armazenamento','128, 256 ou 512 GB'],['Câmeras traseiras','50 + 12 + 10 MP, zoom óptico de 3x'],['Bateria','4.000 mAh'],['Carregamento','25 W'],['Preço (dez. de 2026)','Cerca de R$ 3.000 a R$ 3.500 no modelo de 256 GB']], sources:['Dados pesquisados em 6 de dezembro de 2026. Preços de dezembro de 2026, no varejo brasileiro, e variam por dia e por cupom.'] },
+          galaxys26: { name:'Galaxy S26 — 256 GB', short:'Galaxy S26', cat:'Celulares', catClass:'cmp', catKey:'comparativos', date:'Comparativo ThiShop', img:'assets/galaxy-s26.png', alt:'Smartphone Samsung Galaxy S26, frente e verso', caption:'Galaxy S26: lançado oficialmente em 25 de fevereiro de 2026 e à venda desde 11 de março de 2026.', price:'R$ 3.800 a R$ 4.000', priceNote:'Preço muda por dia e por cupom — confirme o valor atual pelo botão Comprar.', lead:'Modelo base da geração atual da Samsung, lançado em 25 de fevereiro de 2026 e à venda desde 11 de março de 2026. Tela um pouco maior, bateria maior e o dobro do armazenamento inicial em relação ao S25. Faixa do modelo de 256 GB no varejo brasileiro em dezembro de 2026 — preço muda por dia e por cupom, confirme pelo botão Comprar.', about:['A tela cresceu para 6,3 polegadas, Dynamic AMOLED 2X FHD+ com tecnologia LTPO. No Brasil, o chip é o Exynos 2600, com 12 GB de RAM e armazenamento de 256 ou 512 GB — a versão de entrada já começa com o dobro do espaço do S25 base. O sistema é o Android 16.','Nas câmeras, a Samsung manteve o conjunto do S25: 50 + 12 + 10 megapixels. A bateria subiu para 4.300 mAh, com o mesmo carregamento de 25 W.','No comparativo do ThiShop, o S26 é a recomendação para a maioria: a diferença de preço para o S25, em dezembro de 2026, fica em torno de R$ 500 a R$ 800. A comparação completa, item por item, está na página do comparativo.'], high:['Tela 6,3\u2033 Dynamic AMOLED 2X FHD+ LTPO','Exynos 2600 (Brasil) e Android 16','Bateria de 4.300 mAh','Armazenamento base de 256 GB'], specs:[['Produto','Samsung Galaxy S26 (modelo base)'],['Lançamento oficial','25 de fevereiro de 2026; vendas desde 11 de março de 2026'],['Tela','6,3\u2033 Dynamic AMOLED 2X, FHD+, LTPO'],['Chip','Exynos 2600 (versão do Brasil)'],['Memória RAM','12 GB'],['Armazenamento','256 ou 512 GB'],['Câmeras traseiras','50 + 12 + 10 MP'],['Bateria','4.300 mAh'],['Carregamento','25 W'],['Sistema','Android 16'],['Preço (dez. de 2026)','Cerca de R$ 3.800 a R$ 4.000 no modelo de 256 GB']], sources:['Dados pesquisados em 6 de dezembro de 2026. Preços de dezembro de 2026, no varejo brasileiro, e variam por dia e por cupom.'] },
+          kabumk800: { name:'Robô Aspirador Kabum Smart K800 Pro 13.000 Pa — Preto 127 V', short:'Kabum Smart K800 Pro', cat:'Casa inteligente', catClass:'cmp', catKey:'comparativos', date:'Comparativo ThiShop', img:'assets/kabum-k800.jpg', alt:'Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático', caption:'Kabum Smart K800 Pro: robô preto com navegação a laser e base que esvazia sozinha por até 60 dias.', price:'R$ 1.533,33 no Pix', priceNote:'R$ 1.533,33 no Pix ou R$ 1.666,66 com outros métodos. Preço conferido em 6 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.', cmpSub:'13.000 Pa · 2 em 1 · 127 V · dez. de 2026', lead:'Robô da Kabum que aspira e passa pano ao mesmo tempo, com reservatório 2 em 1. Navega a laser, salva o mapa da casa e volta sozinho para a base, que esvazia a sujeira e segura até 60 dias sem trocar. Pelo app dá para agendar a limpeza por cômodo. Preço conferido em 06/12/2026 — pode mudar.', about:['A sucção é de 13.000 Pa e o reservatório é 2 em 1: na mesma limpeza ele aspira e passa pano. Terminou o serviço, ele retorna para a base, recarrega sozinho e esvazia o reservatório — a promessa é de até 60 dias sem precisar mexer na base.','A navegação é a laser, com mapas salvos da casa. Pelo aplicativo dá para agendar a limpeza por cômodos, escolhendo onde e quando ele trabalha, em vez de deixar o robô solto pela casa inteira.','O ponto que pesa a favor dele não está na ficha, e sim no pós-compra: a avaliação de quem comprou é 5,0 de 5, com 89 avaliações, o vendedor tem selo Oficial e a garantia é de 12 meses. É a compra mais conservadora deste comparativo. Atenção à voltagem: este modelo é 127 V. A lista de itens inclusos não estava no anúncio conferido, por isso não é detalhada aqui.'], high:['Sucção de 13.000 Pa','Reservatório 2 em 1: aspira e passa pano','Base com esvaziamento automático — até 60 dias','Navegação a laser com mapas salvos','App com agendamento por cômodos','Avaliação 5,0 de 5 (89 avaliações) e garantia de 12 meses'], specs:[['Produto','Robô Aspirador Kabum Smart K800 Pro'],['Cor e voltagem','Preto · 127 V'],['Sucção','13.000 Pa'],['Funções','Aspira e passa pano — reservatório 2 em 1'],['Base','Esvaziamento automático, autonomia de até 60 dias'],['Navegação','A laser, com mapas salvos'],['Controle','Aplicativo, com agendamento por cômodos'],['Recarga','Carregamento automático na base'],['Avaliação de quem comprou','5,0 de 5 · 89 avaliações'],['Vendedor','Kabum · selo Oficial · 12,9 mil avaliações do vendedor'],['Garantia','12 meses'],['Preço em 6 de dez. de 2026','R$ 1.533,33 no Pix · R$ 1.666,66 com outros métodos'],['Itens inclusos','Não informados no anúncio conferido']], sources:['Dados e preço conferidos em 6 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra.','Lista de itens inclusos não constava do anúncio conferido, por isso não é apresentada aqui.'] },
+          redroadr11: { name:'Robô Aspirador Redroad R11 20.000 Pa — 3 em 1, App e Voz', short:'Redroad R11', cat:'Casa inteligente', catClass:'cmp', catKey:'comparativos', date:'Comparativo ThiShop', img:'assets/redroad-r11.webp', alt:'Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios', caption:'Redroad R11: robô 3 em 1 com sucção de 20.000 Pa, navegação LiDAR e controle por app e por voz.', price:'R$ 1.397,48 no Pix', priceNote:'R$ 1.397,48 no Pix ou R$ 1.518,99 com outros métodos. Preço conferido em 6 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.', cmpSub:'20.000 Pa · 3 em 1 · 127 V · dez. de 2026', lead:'Robô 3 em 1 da Redroad: aspira, lava e passa pano. Tem a maior sucção dos dois (20.000 Pa), navegação LiDAR, base que esvazia sozinha com saco de 4 L e controle por voz. Pensado também para quem tem pet, com filtro HEPA e ruído de até 60 dB. Preço conferido em 06/12/2026 — pode mudar.', about:['São três funções no mesmo aparelho — aspirar, lavar e passar pano — com sucção de 20.000 Pa, 4 níveis de potência e filtro HEPA. Ele reconhece tapetes, desvia de obstáculos, tem sensores contra queda e trabalha com ruído de até 60 dB, um conjunto pensado também para quem tem pets em casa.','A navegação é LiDAR e o controle é pelo aplicativo ou por voz, com Alexa e Google Assistente. A bateria é de 3.200 mAh, com até 150 minutos de uso, e ele volta sozinho para a estação, que tem saco de pó de 4 L e esvazia o robô automaticamente. Os reservatórios são de 290 ml para o pó e 240 ml para a água.','O outro lado da conta: na conferência de 6 de dezembro de 2026, o produto ainda não tinha nenhuma avaliação de comprador, o vendedor somava 43 avaliações e sem selo oficial, e a garantia oficial é de 3 meses, com 7 dias para testar. Ele é 127 V — em rede 220 V, precisa de transformador. Tem registro Anatel 08384-26-17632, mede 395 × 148 × 459 mm e pesa 5 kg.'], high:['3 em 1: aspira, lava e passa pano','Sucção de 20.000 Pa, com 4 níveis de potência','Navegação LiDAR e reconhecimento de tapetes','Controle por app e por voz — Alexa e Google Assistente','Estação com saco de 4 L e esvaziamento automático','Bateria de 3.200 mAh — até 150 minutos','Filtro HEPA e ruído de até 60 dB'], specs:[['Produto','Robô Aspirador Redroad R11'],['Funções','3 em 1: aspira, lava e passa pano'],['Sucção','20.000 Pa · 4 níveis de potência'],['Navegação','LiDAR · reconhecimento de tapetes'],['Estação','Saco de pó de 4 L, com esvaziamento automático'],['Reservatórios','Pó: 290 ml · Água: 240 ml'],['Bateria','3.200 mAh · até 150 minutos'],['Controle','Aplicativo e voz (Alexa e Google Assistente)'],['Filtro e ruído','Filtro HEPA · até 60 dB'],['Sensores','Antiqueda e de obstáculos · retorno automático à base'],['Voltagem','127 V · em rede 220 V, precisa de transformador'],['Medidas e peso','395 × 148 × 459 mm · 5 kg'],['Registro','Anatel 08384-26-17632'],['Avaliação de quem comprou','Nenhuma avaliação ainda na conferência'],['Vendedor','Redroad Store Brasil · 43 avaliações do vendedor, sem selo oficial'],['Garantia','Oficial de 3 meses · 7 dias para testar'],['Preço em 6 de dez. de 2026','R$ 1.397,48 no Pix · R$ 1.518,99 com outros métodos'],['Itens inclusos','Robô, base autolimpante, reservatório 2 em 1, panos, filtro, escova lateral, saco coletor, escova de limpeza e manual, mais kit de acessórios grátis (conforme a imagem do anúncio)']], sources:['Dados e preço conferidos em 6 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra.','Itens inclusos conforme a imagem do anúncio conferida na mesma data.'] },
+          giraffas: { name:'Giraffas — Pelúcias Looney Tunes (7 chaveiros)', short:'Giraffas — Pelúcias Looney Tunes', cat:'Colecionáveis', catClass:'col', catKey:'colecionaveis', date:'8 de dezembro de 2026', postLabel:'Post no Instagram: 8 de dezembro de 2026', img:'assets/giraffas-looney-tunes.jpg', alt:'Arte do post com as 7 pelúcias dos Looney Tunes do Giraffas em cenário de deserto: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz, todas com gancho de chaveiro', caption:'As 7 pelúcias dos Looney Tunes da nova coleção do Giraffas, todas com gancho para usar como chaveiro.', price:'Combo GiraKids a partir de R$ 39,90', priceNote:'Brinde avulso: R$ 29,90. Promoção dos restaurantes Giraffas — não há venda online por aqui.', noBuy:true, stickyText:'Combo GiraKids a partir de R$ 39,90 · Brinde avulso R$ 29,90', trustList:['A coleção está disponível nos restaurantes Giraffas — não há venda online por aqui','Combo GiraKids: a partir de R$ 39,90','Brinde avulso: R$ 29,90','Veja todos os detalhes no post do Instagram'], disclaimerNote:'Este conteúdo é apenas uma indicação — a coleção é uma promoção dos restaurantes Giraffas, sem venda online por aqui.', howTitleText:'Como conseguir', howHtml:'<p>1. Vá a um restaurante <b>Giraffas</b>.<br />2. Peça o <b>Combo GiraKids</b> — a partir de <b>R$ 39,90</b> — para garantir a sua pelúcia, ou leve o <b>brinde avulso</b> por <b>R$ 29,90</b>.<br />3. Escolha o seu personagem entre os 7 da coleção.</p><p style="font-size:13px">São 7 pelúcias para colecionar, todas com gancho para usar como chaveiro.</p>', howNoteText:'Promoção nos restaurantes Giraffas — sem venda online por aqui', lead:'A nova coleção do Giraffas traz 7 pelúcias dos Looney Tunes para colecionar: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz — todas com gancho para usar como chaveiro. Combo GiraKids: a partir de R$ 39,90. Brinde avulso: R$ 29,90.', about:['A nova coleção do Giraffas traz 7 pelúcias dos Looney Tunes para colecionar: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz.','Todas vêm com gancho, para usar como chaveiro — na mochila, na bolsa ou nas chaves.','Para garantir a sua: no Combo GiraKids, a partir de R$ 39,90. Quem quiser só a pelúcia, o brinde avulso sai por R$ 29,90.'], high:['7 pelúcias dos Looney Tunes para colecionar','Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz','Todas com gancho para usar como chaveiro','Combo GiraKids: a partir de R$ 39,90','Brinde avulso: R$ 29,90'], specs:[['Produto','Pelúcias Looney Tunes — Giraffas'],['Coleção','7 pelúcias colecionáveis'],['Personagens','Papa-Léguas · Wile E. Coyote · Patolino · Frajola · Pernalonga · Piu-Piu · Taz'],['Formato','Pelúcia com gancho, para usar como chaveiro'],['Combo GiraKids','A partir de R$ 39,90'],['Brinde avulso','R$ 29,90'],['Onde conseguir','Nos restaurantes Giraffas'],['Post no Instagram','8 de dezembro de 2026']], sources:['Informações do post do Thiago no Instagram, de 8 de dezembro de 2026: os 7 personagens da coleção, o formato de chaveiro e os preços do Combo GiraKids e do brinde avulso.'] },
+          italac: { name:'Italac ProPlay Pistache — Bebida Láctea 250ml', short:'Italac ProPlay Pistache 250ml', cat:'Lançamentos', catClass:'lanc', catKey:'lancamentos', date:'7 de dezembro de 2026', postLabel:'Post no Instagram: 7 de dezembro de 2026', img:'assets/placeholder.svg', alt:'Reel no Instagram sobre a bebida láctea Italac ProPlay sabor Pistache — toque em Ver no Instagram para assistir', caption:'Reel publicado no Instagram em 7 de dezembro de 2026. Toque em “Ver no Instagram” para assistir ao vídeo completo.', price:null, priceNote:'Bebida Láctea UHT Italac ProPlay sabor Pistache, 250ml, com 15g de proteínas e zero lactose.', noBuy:true, noBuyHeadline:'Assista ao reel no Instagram', stickyText:'Reel no Instagram · Italac ProPlay Pistache 250ml', trustList:['O vídeo completo está no reel do Instagram — toque em Ver no Instagram','Bebida láctea UHT de 250ml, com 15g de proteínas','Zero lactose — para o lanche ou pós-treino'], disclaimerNote:'Este conteúdo é apenas uma indicação — assista ao reel completo no Instagram.', howTitleText:'Onde assistir', howHtml:'<p>Este lançamento foi apresentado em um <b>reel no Instagram</b>. Toque em <b>Ver no Instagram</b> nesta página para assistir ao vídeo completo.</p>', howNoteText:'Reel publicado no Instagram em 7 de dezembro de 2026', lead:'Bebida Láctea UHT Italac ProPlay sabor Pistache, 250ml, com 15g de proteínas e zero lactose. Para o lanche ou pós-treino.', about:['É a Bebida Láctea UHT Italac ProPlay no sabor Pistache, na versão de 250ml.','São 15g de proteínas e zero lactose: uma opção prática para o lanche ou para o pós-treino.','O lançamento foi apresentado em um reel no Instagram — toque em Ver no Instagram nesta página para assistir ao vídeo completo.'], high:['Sabor Pistache','250ml','15g de proteínas','Zero lactose','Para o lanche ou pós-treino'], specs:[['Produto','Bebida Láctea UHT Italac ProPlay'],['Sabor','Pistache'],['Conteúdo','250 ml'],['Proteínas','15 g'],['Lactose','Zero lactose'],['Post no Instagram','7 de dezembro de 2026 — reel']], sources:['Informações do reel do Thiago no Instagram, de 7 de dezembro de 2026: sabor Pistache, conteúdo de 250ml, 15g de proteínas e zero lactose.'] }
+
+        };
+        var innerEl = document.querySelector('.inner');
+        var pageEl = document.getElementById('productPage');
+        var stickyEl = document.getElementById('stickyBuy');
+        var currentProd = null;
+        var currentAviso = false;
+        function esc(s){ return s; }
+        function openProduct(id, push){
+          var p = PRODUCTS[id]; if(!p) return;
+          currentProd = id;
+          var ppImgEl = document.getElementById('ppImg');
+          var ppVideoWrap = document.getElementById('ppVideoWrap');
+          var ppVideo = document.getElementById('ppVideo');
+          if (p.video) {
+            ppImgEl.hidden = true;
+            if (ppVideoWrap) ppVideoWrap.hidden = false;
+            if (ppVideo) {
+              ppVideo.poster = p.poster || '';
+              if (!ppVideo.getAttribute('src')) ppVideo.setAttribute('src', p.video);
+            }
+          } else {
+            ppImgEl.hidden = false;
+            ppImgEl.src = p.img;
+            ppImgEl.alt = p.alt;
+            if (ppVideoWrap) ppVideoWrap.hidden = true;
+            if (ppVideo) { try { ppVideo.pause(); } catch(e){} }
+          }
+          document.getElementById('ppCaption').textContent = p.caption;
+          var badge = document.getElementById('ppBadge');
+          badge.textContent = p.cat; badge.className = 'pp-badge ' + p.catClass;
+          document.getElementById('ppTitle').textContent = p.name;
+          document.getElementById('ppMeta').textContent = p.cat + ' · ' + (p.postLabel || p.date) + (p.launch ? (p.isPromo ? ' · Promoção: ' : ' · Lançamento: ') + p.launch : '') + ' · por nossa equipe';
+          document.getElementById('ppLead').textContent = p.lead;
+          document.getElementById('ppCrumb').innerHTML = 'Início &nbsp;›&nbsp; ' + p.cat + ' &nbsp;›&nbsp; <b>' + p.short + '</b>';
+          var isPromo = !!p.isPromo;
+          var noBuy = !!p.noBuy;
+          var priceHtml;
+          if (p.price) { priceHtml = '<div class="pp-price">' + p.price + '<small>' + p.priceNote + '</small></div>'; }
+          else if (isPromo) { priceHtml = '<div class="noprice">Brinde da promoção — não está à venda<small style="display:block;font-weight:400;color:var(--ink-faint);font-size:12px;margin-top:3px">' + p.priceNote + '</small></div>'; }
+          else if (noBuy) { priceHtml = '<div class="noprice">' + (p.noBuyHeadline || 'Venda só nas lojas físicas do Festval') + '<small style="display:block;font-weight:400;color:var(--ink-faint);font-size:12px;margin-top:3px">' + p.priceNote + '</small></div>'; }
+          else { priceHtml = '<div class="noprice">Disponível para compra<small style="display:block;font-weight:400;color:var(--ink-faint);font-size:12px;margin-top:3px">' + p.priceNote + '</small></div>'; }
+          document.getElementById('ppPrice').innerHTML = priceHtml;
+          var lblEl = document.getElementById('ppPriceLbl'); if (lblEl) lblEl.textContent = isPromo ? 'Brinde da promoção' : (noBuy ? 'Onde conseguir' : 'Onde comprar');
+          var buy = PRODUCT_LINKS[id] ? PRODUCT_LINKS[id].buy : DEFAULT_AFFILIATE_LINK;
+          var insta = PRODUCT_LINKS[id] ? PRODUCT_LINKS[id].insta : null;
+          ['ppBuy','ppBuy2','sbBuy'].forEach(function(eid){ var el = document.getElementById(eid); el.style.display = noBuy ? 'none' : ''; if (buy) el.href = buy; });
+          var buyLabel = p.buyLabel || 'Comprar agora';
+          var ppBuyEl = document.getElementById('ppBuy'); if (ppBuyEl) ppBuyEl.textContent = isPromo ? buyLabel : '🛒 Comprar agora';
+          var ppBuy2El = document.getElementById('ppBuy2'); if (ppBuy2El) ppBuy2El.textContent = isPromo ? buyLabel : 'Comprar agora';
+          var sbBuyEl = document.getElementById('sbBuy'); if (sbBuyEl) sbBuyEl.textContent = isPromo ? 'Consultar lojas' : 'Comprar';
+          var trustEl = document.getElementById('ppTrust');
+          if (trustEl) {
+            if (p.trustList) { trustEl.innerHTML = p.trustList.map(function(t){ return '<li>✓ ' + t + '</li>'; }).join(''); }
+            else if (isPromo) { trustEl.innerHTML = '<li>✓ A mini garrafinha é um brinde: ela não está à venda e é retirada na loja onde o combo foi comprado</li><li>✓ O botão desta página serve só para consultar as lojas participantes, endereços e datas de distribuição</li><li>✓ Limite de 1 brinde por nota fiscal — confira a data da sua loja antes de ir</li>'; }
+            else if (noBuy) { trustEl.innerHTML = '<li>✓ Os pins são vendidos apenas nas lojas físicas do Festval — não existe venda online desta coleção</li><li>✓ A escolha do modelo e a entrega acontecem no caixa, na hora do pagamento, conforme o estoque da loja</li><li>✓ Tiragem limitada: poucas unidades por loja, enquanto durarem os estoques</li>'; }
+            else { trustEl.innerHTML = '<li>✓ A compra é finalizada no Mercado Livre, na Amazon ou na Shopee, para onde o botão Comprar leva</li><li>✓ Preço e estoque são confirmados lá, na hora da compra</li><li>✓ Dúvidas sobre pedido, entrega ou devolução: fale com o Mercado Livre, a Amazon ou a Shopee e com o vendedor de lá</li>'; }
+          }
+          var discEl = document.getElementById('ppDisclaimerBox');
+          if (discEl) {
+            if (p.disclaimerNote) { discEl.innerHTML = p.disclaimerNote + ' <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>'; discEl.querySelectorAll('[data-open-aviso]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); }); }); }
+            else if (isPromo) { discEl.innerHTML = 'Este conteúdo é apenas uma indicação — a mini garrafinha é um brinde da promoção, não um produto à venda. <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>'; discEl.querySelectorAll('[data-open-aviso]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); }); }); }
+            else if (noBuy) { discEl.innerHTML = 'Este conteúdo é apenas uma indicação — os pins são vendidos apenas nas lojas físicas do Festval, sem venda online. <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>'; discEl.querySelectorAll('[data-open-aviso]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); }); }); }
+            else { discEl.innerHTML = 'Este conteúdo é apenas uma indicação <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>'; discEl.querySelectorAll('[data-open-aviso]').forEach(function(a){ a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); }); }); }
+          }
+          var howTitle = document.getElementById('ppHowTitle'); if (howTitle) howTitle.textContent = p.howTitleText || (isPromo ? 'Como participar' : (noBuy ? 'Como conseguir' : 'Como comprar'));
+          var howBody = document.getElementById('ppHowBody');
+          if (howBody) {
+            if (p.howHtml) { howBody.innerHTML = p.howHtml; }
+            else if (isPromo) { howBody.innerHTML = '<p>1. Toque em <b>Consultar lojas participantes</b> para abrir o site oficial da promoção e encontrar as lojas, os endereços e as datas de distribuição.<br />2. Na data da loja escolhida, compre um combo participante (sanduíche, salgado ou refeição + Coca-Cola Original ou Zero) naquele estabelecimento.<br />3. Apresente a <b>nota fiscal original</b> no próprio local da compra e receba a mini garrafinha na hora. Lembre: alimento e bebida na mesma nota, e o limite é de 1 brinde por nota.</p><p style="font-size:13px">A mini garrafinha não é vendida separadamente: ela é entregue como brinde, enquanto durarem os estoques, somente nas lojas e datas participantes.</p>'; }
+            else if (noBuy) { howBody.innerHTML = '<p>1. Cadastre-se no programa <b>Sou Festval</b> — a ação é exclusiva para clientes cadastrados.<br />2. Na mesma compra, leve <b>dois six-packs de Coca-Cola</b> (garrafas de vidro de 250 ml cada), Original ou Zero — pode combinar as duas versões.<br />3. No caixa, na hora do pagamento, escolha o seu pin e pague <b>R$ 9,90</b> por ele, conforme o estoque da loja.</p><p style="font-size:13px">Não há limite de participações para completar a coleção, mas as compras não são cumulativas: cada pin é liberado por uma compra que atenda à mecânica, enquanto houver estoque nas lojas físicas do Festval.</p>'; }
+            else { howBody.innerHTML = '<p>1. Toque em <b>Comprar agora</b> — você sai daqui e vai para o <b>Mercado Livre</b>, para a <b>Amazon</b> ou para a <b>Shopee</b>, onde este produto é vendido.<br />2. Confira preço, estoque, frete e prazo atualizados lá.<br />3. Finalize a compra por lá, com o seu endereço e forma de pagamento. A partir daí, quem cuida do seu pedido é a plataforma e o vendedor de lá.</p><p style="font-size:13px">Se tiver qualquer problema com pagamento, entrega, troca ou devolução, fale direto com o Mercado Livre, com a Amazon ou com a Shopee, onde você comprou, usando o número do seu pedido de lá.</p>'; }
+          }
+          var howNote = document.getElementById('ppHowNote'); if (howNote) howNote.textContent = p.howNoteText || (isPromo ? 'Brinde da promoção — consulte as lojas participantes no site oficial' : (noBuy ? 'Venda só nas lojas físicas do Festval — sem venda online' : 'Este conteúdo é apenas uma indicação'));
+          var ppInstaEl = document.getElementById('ppInsta');
+          if (insta) { ppInstaEl.href = insta; ppInstaEl.style.display = ''; }
+          else { ppInstaEl.style.display = 'none'; }
+          document.getElementById('ppAbout').innerHTML = p.about.map(function(t){ return '<p>' + t + '</p>'; }).join('');
+          document.getElementById('ppHigh').innerHTML = p.high.map(function(t){ return '<li>✓ &nbsp;' + t + '</li>'; }).join('');
+          document.getElementById('ppSpecs').innerHTML = p.specs.map(function(r){ return '<tr><th>' + r[0] + '</th><td>' + r[1] + '</td></tr>'; }).join('');
+          document.getElementById('ppSources').innerHTML = (p.sources || []).map(function(t){ return '<p>' + t + '</p>'; }).join('');
+          document.getElementById('sbImg').src = p.img; document.getElementById('sbImg').alt = p.alt;
+          document.getElementById('sbName').textContent = p.short;
+          document.getElementById('sbPrice').textContent = p.stickyText || (p.price ? p.price + ' · Este conteúdo é apenas uma indicação' : (isPromo ? 'Brinde da promoção · Consulte as lojas participantes' : (noBuy ? 'R$ 9,90 no caixa · só nas lojas físicas do Festval' : 'Este conteúdo é apenas uma indicação')));
+          var rel = Object.keys(PRODUCTS).filter(function(k){ return k !== id; }).slice(0,3);
+          // prefer same category first
+          rel.sort(function(a,b){ return (PRODUCTS[b].catKey===p.catKey?1:0)-(PRODUCTS[a].catKey===p.catKey?1:0); });
+          document.getElementById('ppRelated').innerHTML = '';
+          rel.forEach(function(k){
+            var r = PRODUCTS[k];
+            var b = document.createElement('button'); b.type='button'; b.className='pp-rel';
+            b.innerHTML = '<img src="' + r.img + '" alt="' + r.alt + '"><span>' + r.name + '</span><small>Ver detalhes →</small>';
+            b.addEventListener('click', function(){ openProduct(k, true); });
+            document.getElementById('ppRelated').appendChild(b);
+          });
+          document.title = (isPromo || noBuy) ? (p.name + ' | ThiShop') : (p.name + ' — Comprar | ThiShop');
+          document.getElementById('comparePage').hidden = true; document.getElementById('stickyCompare').classList.remove('show'); currentCompare = null;
+          var avEl0 = document.getElementById('avisoPage'); if (avEl0) avEl0.hidden = true; currentAviso = false;
+          innerEl.hidden = true; pageEl.hidden = false; stickyEl.classList.add('show');
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({prod:id}, '', '#produto/' + id); }catch(e){ location.hash = 'produto/' + id; } }
+        }
+        function closeProduct(push){
+          currentProd = null;
+          pageEl.hidden = true; stickyEl.classList.remove('show'); innerEl.hidden = false;
+          var avEl1 = document.getElementById('avisoPage'); if (avEl1) avEl1.hidden = true; currentAviso = false;
+          document.getElementById('comparePage').hidden = true; document.getElementById('stickyCompare').classList.remove('show'); currentCompare = null;
+          document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+        }
+        document.getElementById('ppBack').addEventListener('click', function(){ closeProduct(true); });
+        document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
+        window.addEventListener('popstate', function(){
+          if(location.hash === '#aviso'){ openAviso(false); return; }
+          var mc = location.hash.match(/comparativo\/(\w+)/);
+          if(mc && COMPARISONS[mc[1]]){ openCompare(mc[1], false); return; }
+          var m = location.hash.match(/produto\/(\w+)/);
+          if(m && PRODUCTS[m[1]]) openProduct(m[1], false);
+          else if(currentAviso) closeAviso(false);
+          else if(currentCompare) closeCompare(false);
+          else if(currentProd) closeProduct(false);
+        });
+        // ---------- Comparativos ----------
+        var COMPARISONS = {
+          galaxy: { title:'Galaxy S25 ou Galaxy S26: qual vale mais a pena?', a:'galaxys25', b:'galaxys26', tagA:'Melhor preço', tagB:'Mais recursos · Melhor custo-benefício',
+            lead:'Dois topos de linha da Samsung, frente a frente. O S26 é a geração atual, lançada em 25 de fevereiro de 2026; o S25 é a geração anterior, que ficou mais barata. Cada item comparado linha a linha, com o botão Comprar em cada um.',
+            rows:[
+              ['Tela','6,2\u2033 Dynamic AMOLED 2X, FHD+','6,3\u2033 Dynamic AMOLED 2X, FHD+, LTPO',2],
+              ['Chip','Snapdragon 8 Elite for Galaxy','Exynos 2600 (no Brasil) — chip mais novo',2],
+              ['Memória RAM','12 GB','12 GB',0],
+              ['Armazenamento','128, 256 ou 512 GB','256 ou 512 GB — o dobro já na versão de entrada',2],
+              ['Câmeras traseiras','50 + 12 + 10 MP, zoom óptico de 3x','50 + 12 + 10 MP — o mesmo conjunto do S25',0],
+              ['Bateria','4.000 mAh','4.300 mAh',2],
+              ['Carregamento','25 W','25 W',0],
+              ['Atualizações','Geração anterior','Um ano a mais de atualizações',2],
+              ['Preço (256 GB, dez. de 2026)','Cerca de R$ 3.000 a R$ 3.500','Cerca de R$ 3.800 a R$ 4.000',1]
+            ],
+            verdict:['Para a maioria, o Galaxy S26 vale mais a pena. Em dezembro de 2026, a diferença para o S25 fica em torno de R$ 500 a R$ 800 — e, por esse valor a mais, ele entrega tela um pouco maior, bateria maior, o dobro do armazenamento já na versão de entrada, chip mais novo e um ano a mais de atualizações.','O Galaxy S25 só vence com orçamento apertado, ou quando aparece perto dos R$ 3.000: aí entrega as mesmas câmeras e desempenho de sobra por bem menos.'],
+            note:'Dados e preços pesquisados em dezembro de 2026 (preços do varejo brasileiro, modelo de 256 GB). Preço muda por dia e por cupom: confirme o valor atual na página de compra de cada produto.' },
+          robos: { title:'Robô aspirador: Kabum K800 Pro × Redroad R11', a:'kabumk800', b:'redroadr11', tagA:'Compra mais segura', tagB:'Mais recursos · Melhor custo-benefício',
+            lead:'Dois robôs que aspiram, passam pano e esvaziam a base sozinhos. Um é de loja oficial, com nota máxima de quem já comprou. O outro suga mais forte, tem mais funções e custa menos — mas ainda não tem avaliações.',
+            rows:[
+              ['Preço no Pix','R$ 1.533,33','R$ 1.397,48',2],
+              ['Preço em outros meios','R$ 1.666,66','R$ 1.518,99',2],
+              ['Sucção','13.000 Pa','20.000 Pa',2],
+              ['Funções','Aspira e passa pano (2 em 1)','Aspira, lava e passa pano (3 em 1)',2],
+              ['Navegação','Laser, salva mapas da casa','LiDAR, com barreiras virtuais pelo app',2],
+              ['Base','Esvazia sozinha — até 60 dias sem trocar','Esvazia sozinha — saco de pó de 4 L',0],
+              ['Controle','App Kabum Smart','App + voz (Alexa, Google Assistente e Alice)',2],
+              ['Autonomia da bateria','Não informada no anúncio','Até 150 minutos',2],
+              ['Filtro HEPA','Não destacado no anúncio','Sim',2],
+              ['Ruído','Não informado','Até 60 dB',2],
+              ['Nota de quem comprou','5,0 — 89 avaliações','Ainda sem avaliações',1],
+              ['Garantia','12 meses','3 meses + 7 dias para testar em casa',1],
+              ['Quem vende','Kabum — loja oficial','Redroad Store Brasil — sem selo de loja oficial',1],
+              ['Voltagem','127 V','127 V — em rede 220 V precisa de transformador',0]
+            ],
+            verdict:['Mais recursos e melhor custo-benefício: Redroad R11. Ele suga mais forte (20.000 Pa contra 13.000 Pa), é 3 em 1, obedece por voz e custa R$ 135,85 a menos no Pix.','Compra mais segura: Kabum K800 Pro — loja oficial, garantia de 12 meses (4 vezes maior) e nota 5,0 de quem já comprou. O R11 tem só 3 meses de garantia e ainda nenhuma avaliação.'],
+            note:'Dados e preços conferidos em 6 de dezembro de 2026 e podem mudar: confirme o valor atual na página de compra de cada produto. A lista de itens inclusos do Kabum não constava do anúncio conferido.' }
+        };
+        var cmpPageEl = document.getElementById('comparePage');
+        var stickyCmpEl = document.getElementById('stickyCompare');
+        var currentCompare = null;
+        function prodCell(id, tag){
+          var p = PRODUCTS[id];
+          var buy = PRODUCT_LINKS[id] ? PRODUCT_LINKS[id].buy : DEFAULT_AFFILIATE_LINK;
+          return '<img src="' + p.img + '" alt="' + p.alt + '"><span class="tagwin">' + tag + '</span><h3>' + p.short + '</h3><div class="pprice">' + p.price + '</div><div class="pnote">' + (p.cmpSub || 'Modelo de 256 GB · dez. de 2026') + '</div><div class="cmp-btns"><a class="btn" href="' + buy + '" target="_blank" rel="noopener">Comprar</a><button type="button" class="btn ghost" data-open-prod="' + id + '">Página do produto</button></div>';
+        }
+        function openCompare(id, push){
+          var c = COMPARISONS[id]; if(!c) return;
+          currentCompare = id; currentProd = null;
+          var pa = PRODUCTS[c.a], pb = PRODUCTS[c.b];
+          document.getElementById('cmpTitle').textContent = c.title;
+          document.getElementById('cmpLead').textContent = c.lead;
+          document.getElementById('cmpCrumb').innerHTML = 'Início &nbsp;›&nbsp; Comparativos &nbsp;›&nbsp; <b>' + pa.short + ' × ' + pb.short + '</b>';
+          document.getElementById('cmpHead').innerHTML = '<div class="ch-label"></div><div class="cmp-prod">' + prodCell(c.a, c.tagA) + '</div><div class="cmp-prod">' + prodCell(c.b, c.tagB) + '</div>';
+          document.getElementById('cmpRows').innerHTML = c.rows.map(function(r){
+            function cell(v, win, name){ return '<div class="cv' + (win ? ' win' : '') + '"><span class="pname">' + name + '</span>' + v + (win ? '<span class="wtag">vantagem</span>' : '') + '</div>'; }
+            return '<div class="cmp-row"><div class="cl">' + r[0] + '</div>' + cell(r[1], r[3] === 1, pa.short) + cell(r[2], r[3] === 2, pb.short) + '</div>';
+          }).join('');
+          document.getElementById('cmpVerdict').innerHTML = c.verdict.map(function(t){ return '<p>' + t + '</p>'; }).join('');
+          document.getElementById('cmpNote').textContent = c.note;
+          document.getElementById('cbTitle').textContent = pa.short + ' × ' + pb.short;
+          document.getElementById('cbBuyA').href = PRODUCT_LINKS[c.a].buy;
+          document.getElementById('cbBuyA').textContent = pa.short + ' · Comprar';
+          document.getElementById('cbBuyB').href = PRODUCT_LINKS[c.b].buy;
+          document.getElementById('cbBuyB').textContent = pb.short + ' · Comprar';
+          cmpPageEl.querySelectorAll('[data-open-prod]').forEach(function(b){ b.addEventListener('click', function(){ openProduct(b.getAttribute('data-open-prod'), true); }); });
+          document.title = c.title + ' | ThiShop';
+          var avEl2 = document.getElementById('avisoPage'); if (avEl2) avEl2.hidden = true; currentAviso = false;
+          innerEl.hidden = true; pageEl.hidden = true; stickyEl.classList.remove('show');
+          cmpPageEl.hidden = false; stickyCmpEl.classList.add('show');
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({cmp:id}, '', '#comparativo/' + id); }catch(e){ location.hash = 'comparativo/' + id; } }
+        }
+        function closeCompare(push){
+          currentCompare = null;
+          var avEl3 = document.getElementById('avisoPage'); if (avEl3) avEl3.hidden = true; currentAviso = false;
+          cmpPageEl.hidden = true; stickyCmpEl.classList.remove('show'); innerEl.hidden = false;
+          document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+        }
+        document.getElementById('cmpBack').addEventListener('click', function(){ closeCompare(true); });
+        document.querySelectorAll('[data-compare]').forEach(function(card){
+          card.addEventListener('click', function(e){
+            if(e.target.closest('[data-prod]') || e.target.closest('[data-open-prod]')) return;
+            openCompare(card.getAttribute('data-compare'), true);
+          });
+        });
+        document.querySelectorAll('.cmp-card [data-open-prod]').forEach(function(b){
+          b.addEventListener('click', function(){ openProduct(b.getAttribute('data-open-prod'), true); });
+        });
+
+        // Tornar produtos clicáveis em toda a página
+        function bindClick(el, id){
+          if(!el || el.dataset.ppBound) return; el.dataset.ppBound='1'; el.classList.add('clickable-prod');
+          el.addEventListener('click', function(e){
+            if(e.target.closest('[data-prod]')) return; // botões Comprar/Instagram seguem o link deles
+            e.preventDefault(); openProduct(id, true);
+          });
+        }
+        var instaToProd = {}; Object.keys(PRODUCT_LINKS).forEach(function(k){ if(PRODUCT_LINKS[k].insta) instaToProd[PRODUCT_LINKS[k].insta]=k; });
+        var imgToProd = {}; Object.keys(PRODUCTS).forEach(function(k){ imgToProd[PRODUCTS[k].img]=k; });
+        document.querySelectorAll('#newsList li').forEach(function(li){
+          var b = li.querySelector('[data-prod]'); if(b) {
+            var hint=document.createElement('span'); hint.className='ver-detalhes'; hint.textContent='Ver página do produto →';
+            var exc=li.querySelector('.exc'); if(exc) exc.after(hint);
+            bindClick(li.querySelector('a.row'), b.getAttribute('data-prod'));
+          }
+        });
+        document.querySelectorAll('.ficha, .offer').forEach(function(card){
+          var b = card.querySelector('[data-prod]'); if(!b) return;
+          var hint=document.createElement('span'); hint.className='ver-detalhes'; hint.textContent='Ver página do produto →';
+          var info=card.querySelector('.info'); if(info) info.appendChild(hint); else card.appendChild(hint);
+          bindClick(card, b.getAttribute('data-prod'));
+        });
+        document.querySelectorAll('.hero .slide').forEach(function(s){ var id=instaToProd[s.getAttribute('href')]; if(id) bindClick(s,id); });
+        document.querySelectorAll('.vtile, .hcard').forEach(function(s){
+          var img=s.querySelector('img'); var id=img?imgToProd[img.getAttribute('src')]:null;
+          if(!id) id=instaToProd[s.getAttribute('href')];
+          if(!id) return;
+          if(s.classList.contains('vtile')){ var d=document.createElement('span'); d.className='vdet'; d.textContent='Detalhes →'; s.appendChild(d); }
+          else { var h=document.createElement('span'); h.className='ver-detalhes'; h.textContent='Ver página do produto →'; s.appendChild(h); }
+          bindClick(s,id);
+        });
+        document.querySelectorAll('.ranked a').forEach(function(s){ var id=instaToProd[s.getAttribute('href')]; if(id) bindClick(s,id); });
+        // ---------- Página: Como funciona / Aviso importante ----------
+        var avisoEl = document.getElementById('avisoPage');
+        function openAviso(push){
+          if(!avisoEl) return;
+          currentAviso = true; currentProd = null; currentCompare = null;
+          innerEl.hidden = true; pageEl.hidden = true; stickyEl.classList.remove('show');
+          cmpPageEl.hidden = true; stickyCmpEl.classList.remove('show');
+          avisoEl.hidden = false;
+          document.title = 'Como funciona / Aviso importante | ThiShop';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({aviso:1}, '', '#aviso'); }catch(e){ location.hash = 'aviso'; } }
+        }
+        function closeAviso(push){
+          if(!avisoEl) return;
+          currentAviso = false;
+          avisoEl.hidden = true; innerEl.hidden = false;
+          document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+        }
+        document.querySelectorAll('[data-open-aviso]').forEach(function(a){
+          a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); });
+        });
+        var avisoBackEl = document.getElementById('avisoBack');
+        if(avisoBackEl) avisoBackEl.addEventListener('click', function(){ closeAviso(true); });
+        var avisoBack2El = document.getElementById('avisoBack2');
+        if(avisoBack2El) avisoBack2El.addEventListener('click', function(){ closeAviso(true); });
+
+        // Aviso curto junto aos botões Comprar da lista e das fichas
+        document.querySelectorAll('#newsList .prod-actions').forEach(function(box){
+          if(box.parentNode.querySelector('.buy-note')) return;
+          var isCocaFeed = box.querySelector('[data-prod="cocanatal"]');
+          var isPinsFeed = box.querySelector('[data-prod="pinsfestval"]');
+          var isGiraffasFeed = box.querySelector('[data-prod="giraffas"]');
+          var isItalacFeed = box.querySelector('[data-prod="italac"]');
+          var n=document.createElement('span'); n.className='buy-note'; n.textContent= isCocaFeed ? 'Brinde da promoção — o botão leva só para consultar as lojas participantes' : (isPinsFeed ? 'Venda só nas lojas físicas do Festval — sem venda online' : (isGiraffasFeed ? 'Promoção nos restaurantes Giraffas — sem venda online por aqui' : (isItalacFeed ? 'Assista ao reel completo no Instagram' : 'Este conteúdo é apenas uma indicação')));
+          box.after(n);
+        });
+        document.querySelectorAll('.ficha .factions').forEach(function(box){
+          var n=document.createElement('span'); n.className='buy-note'; n.textContent='Este conteúdo é apenas uma indicação';
+          box.after(n);
+        });
+
+        // Abrir direto por link #produto/...
+        var initialC = location.hash.match(/comparativo\/(\w+)/);
+        var initial = location.hash.match(/produto\/(\w+)/);
+        if(location.hash === '#aviso') openAviso(false);
+        else if(initialC && COMPARISONS[initialC[1]]) openCompare(initialC[1], false);
+        else if(initial && PRODUCTS[initial[1]]) openProduct(initial[1], false);
+
+        // ---------- Carrossel de ofertas (seção Ofertas & onde comprar) ----------
+        var dealWrap = document.getElementById('dealCarousel');
+        var dealCards = dealWrap ? Array.prototype.slice.call(dealWrap.querySelectorAll('[data-deal-card]')) : [];
+        var dealDots = dealWrap ? Array.prototype.slice.call(dealWrap.querySelectorAll('[data-deal-dot]')) : [];
+        var dealIndex = 0, dealTimer = null;
+        function showDeal(i) {
+          if (!dealCards.length) return;
+          dealIndex = (i + dealCards.length) % dealCards.length;
+          dealCards.forEach(function (c, k) { c.classList.toggle('on', k === dealIndex); });
+          dealDots.forEach(function (d, k) { d.classList.toggle('on', k === dealIndex); });
+        }
+        function startDealRotation() {
+          if (reduceMotion || dealTimer || dealCards.length < 2) return;
+          dealTimer = setInterval(function () { showDeal(dealIndex + 1); }, 5500);
+        }
+        function stopDealRotation() { if (dealTimer) { clearInterval(dealTimer); dealTimer = null; } }
+        if (dealWrap && dealCards.length) {
+          startDealRotation();
+          dealWrap.addEventListener('mouseenter', stopDealRotation);
+          dealWrap.addEventListener('mouseleave', startDealRotation);
+          dealDots.forEach(function (d) {
+            d.addEventListener('click', function (e) { e.stopPropagation(); stopDealRotation(); showDeal(parseInt(d.getAttribute('data-deal-dot'), 10)); startDealRotation(); });
+          });
+          dealWrap.querySelectorAll('[data-deal-open-prod]').forEach(function (b) {
+            b.addEventListener('click', function (e) { e.stopPropagation(); openProduct(b.getAttribute('data-deal-open-prod'), true); });
+          });
+          dealCards.forEach(function (card) {
+            card.addEventListener('click', function (e) {
+              if (e.target.closest('a, button')) return;
+              openProduct(card.getAttribute('data-deal-open'), true);
+            });
+          });
+        }
+
+        // ---------- Cards flutuantes: promoção / comparativo ----------
+        var promoWrap = document.getElementById('promoWrap');
+        var promoCards = promoWrap ? Array.prototype.slice.call(promoWrap.querySelectorAll('[data-promo-card]')) : [];
+        var promoDots = promoWrap ? Array.prototype.slice.call(promoWrap.querySelectorAll('[data-promo-dot]')) : [];
+        var promoIndex = 0, promoTimer = null, promoClosed = false;
+        try { promoClosed = sessionStorage.getItem('thishop_promo_closed') === '1'; } catch (e) { promoClosed = false; }
+        function showPromoCard(i) {
+          if (!promoCards.length) return;
+          promoIndex = (i + promoCards.length) % promoCards.length;
+          promoCards.forEach(function (c, k) { c.classList.toggle('on', k === promoIndex); });
+          promoDots.forEach(function (d, k) { d.classList.toggle('on', k === promoIndex); });
+        }
+        function startPromoRotation() {
+          if (reduceMotion || promoTimer || promoCards.length < 2 || promoClosed) return;
+          promoTimer = setInterval(function () { showPromoCard(promoIndex + 1); }, 7000);
+        }
+        function stopPromoRotation() { if (promoTimer) { clearInterval(promoTimer); promoTimer = null; } }
+        function closePromo() {
+          promoClosed = true;
+          stopPromoRotation();
+          if (promoWrap) promoWrap.hidden = true;
+          try { sessionStorage.setItem('thishop_promo_closed', '1'); } catch (e) {}
+        }
+        if (promoWrap && promoCards.length && !promoClosed) {
+          setInterval(function () {
+            var above = stickyEl.classList.contains('show') || stickyCmpEl.classList.contains('show');
+            promoWrap.classList.toggle('above-sticky', above);
+          }, 400);
+          setTimeout(function () { if (!promoClosed) { promoWrap.hidden = false; startPromoRotation(); } }, 900);
+          promoWrap.addEventListener('mouseenter', stopPromoRotation);
+          promoWrap.addEventListener('mouseleave', startPromoRotation);
+          promoWrap.querySelectorAll('[data-close-promo]').forEach(function (b) {
+            b.addEventListener('click', function (e) { e.stopPropagation(); closePromo(); });
+          });
+          promoDots.forEach(function (d) {
+            d.addEventListener('click', function (e) { e.stopPropagation(); stopPromoRotation(); showPromoCard(parseInt(d.getAttribute('data-promo-dot'), 10)); startPromoRotation(); });
+          });
+          promoWrap.querySelectorAll('[data-promo-open-prod]').forEach(function (b) {
+            b.addEventListener('click', function (e) { e.stopPropagation(); openProduct(b.getAttribute('data-promo-open-prod'), true); });
+          });
+          promoWrap.querySelectorAll('[data-promo-open-compare]').forEach(function (b) {
+            b.addEventListener('click', function (e) { e.stopPropagation(); openCompare(b.getAttribute('data-promo-open-compare'), true); });
+          });
+          promoCards.forEach(function (card) {
+            card.addEventListener('click', function (e) {
+              if (e.target.closest('a, button')) return;
+              var kind = card.getAttribute('data-promo-card');
+              if (kind === 'galaxy') openCompare('galaxy', true);
+              else if (kind === 'robos') openCompare('robos', true);
+            });
+          });
+        }
+
+      })();
+    </script>
+  </body>
+</html>
