@@ -1,0 +1,155 @@
+# Decap CMS — editor visual do ThiShop (sem código).
+# Para funcionar no ar é preciso ativar o Netlify Identity no site da Netlify
+# (Site configuration > Identity > Enable Identity) e ligar o Git Gateway
+# (Identity > Services > Git Gateway > Enable). O login é feito com a conta
+# GitHub thishopbr. Cada salvamento vira um commit na branch main e a
+# Netlify publica o site automaticamente.
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: https://thishop.com.br
+display_url: https://thishop.com.br
+
+# Imagens enviadas pelo editor vão para a pasta assets/ do repositório
+# e são referenciadas no conteúdo como "assets/nome-do-arquivo.jpg".
+media_folder: "assets"
+public_folder: "assets"
+
+collections:
+  - name: "products"
+    label: "Produtos"
+    files:
+      - name: "products"
+        label: "Produtos"
+        file: "content/products.json"
+        fields:
+          - name: products
+            label: Produtos
+            hint: "A ordem da lista é a ordem em que os produtos aparecem em Últimas notícias. Para adicionar um produto novo, duplique um existente e troque os dados."
+            widget: list
+            fields:
+              - { name: id, label: "ID (não mude depois de criado)", widget: string, required: true }
+              - { name: order, label: "Ordem interna (não mude)", widget: hidden }
+              - { name: name, label: "Nome (página do produto)", widget: string, required: true }
+              - { name: short, label: "Nome curto", widget: string }
+              - { name: title, label: "Título na lista de notícias", widget: string, required: true }
+              - { name: cat, label: "Categoria (página do produto)", widget: string, hint: "Ex.: Lançamentos, Colecionáveis, Celulares, Casa inteligente" }
+              - { name: catLabel, label: "Categoria na lista (texto)", widget: string, hint: "Ex.: Lançamentos, Colecionáveis, Lançamento / Colecionável" }
+              - name: catClass
+                label: "Cor da categoria na lista"
+                widget: select
+                options: [lanc, col, bas, cmp]
+                hint: "lanc = verde (Lançamentos) · col = rosa (Colecionáveis) · bas = cinza (Celulares/Casa inteligente) · cmp = comparativo"
+              - name: catKey
+                label: "Grupo da página do produto (relacionados)"
+                widget: select
+                options:
+                  - { label: "Lançamentos", value: lancamentos }
+                  - { label: "Colecionáveis", value: colecionaveis }
+                  - { label: "Achadinhos", value: achadinhos }
+                  - { label: "Comparativos", value: comparativos }
+                hint: "Usado para escolher os produtos relacionados. Galaxy e robôs usam Comparativos."
+              - name: newsCatKey
+                label: "Filtro da categoria"
+                widget: select
+                options:
+                  - { label: "Lançamentos", value: lancamentos }
+                  - { label: "Colecionáveis", value: colecionaveis }
+                  - { label: "Achadinhos", value: achadinhos }
+                  - { label: "Comparativos", value: comparativos }
+              - { name: date, label: "Data (página do produto)", widget: string, hint: "Ex.: 8 de dezembro de 2026, Comparativo ThiShop" }
+              - { name: newsDate, label: "Data na lista", widget: string, hint: "Ex.: 8 de dez. de 2026 — pode ser mais curta que a data da página" }
+              - { name: postLabel, label: "Data do post (página do produto)", widget: string, hint: "Ex.: Post no Instagram: 8 de dezembro de 2026" }
+              - { name: launch, label: "Data de lançamento", widget: string, hint: "Ex.: 2 de dezembro de 2026" }
+              - name: stat
+                label: "Selo na lista"
+                widget: select
+                options: [Instagram, Comparativo]
+              - { name: img, label: "Foto do produto", widget: image, required: true }
+              - { name: alt, label: "Descrição da foto (acessibilidade)", widget: text }
+              - { name: thumbAlt, label: "Descrição da foto na lista (opcional)", widget: text, hint: "Se vazio, usa a descrição da foto. Só o Italac usa um texto diferente na lista." }
+              - name: newsCatClass
+                label: "Cor da categoria na lista"
+                widget: select
+                options: [lanc, col, bas, cmp]
+                hint: "Cor do selo de categoria na lista de notícias (pode diferir da cor na página do produto)" 
+              - { name: video, label: "Vídeo (arquivo, opcional — só o KitKat usa)", widget: string, hint: "Ex.: assets/kitkat-f1.mp4 — deixe vazio para os outros produtos" }
+              - { name: poster, label: "Capa do vídeo (opcional)", widget: image, required: false }
+              - { name: caption, label: "Legenda da foto", widget: text }
+              - { name: price, label: "Preço (destaque)", widget: string, hint: "Ex.: R$ 1.397,48 no Pix — deixe vazio se não tiver preço" }
+              - { name: priceNote, label: "Observação do preço", widget: text }
+              - { name: noBuy, label: "Sem botão Comprar (só lojas físicas / sem venda online)", widget: boolean, default: false }
+              - { name: isPromo, label: "É promoção com brinde (não é produto à venda)", widget: boolean, default: false }
+              - { name: buyLabel, label: "Texto do botão de compra", widget: string, hint: "Ex.: Comprar, Consultar lojas participantes — vazio usa Comprar" }
+              - { name: buyLink, label: "Link do botão Comprar", widget: string, hint: "Link da loja (Mercado Livre, Amazon, Shopee) ou da promoção" }
+              - { name: instaLink, label: "Link do post no Instagram", widget: string }
+              - { name: rowLink, label: "Link ao clicar no card", widget: string, hint: "#produto/ID abre a página do produto; link do Instagram abre o post" }
+              - { name: excerpt, label: "Resumo na lista de notícias", widget: text, required: true }
+              - { name: lead, label: "Introdução (página do produto)", widget: text }
+              - name: about
+                label: "Sobre este produto (parágrafos)"
+                widget: list
+                field: { name: item, label: Parágrafo, widget: text }
+              - name: high
+                label: "Destaques (lista)"
+                widget: list
+                field: { name: item, label: Destaque, widget: string }
+              - name: specs
+                label: "Ficha técnica"
+                widget: list
+                fields:
+                  - { name: label, label: Item, widget: string }
+                  - { name: value, label: Valor, widget: string }
+              - name: sources
+                label: "Fontes e notas"
+                widget: list
+                field: { name: item, label: Nota, widget: text }
+              - { name: cmpSub, label: "Subtítulo no comparativo", widget: string, hint: "Só para produtos de comparativo (Galaxy, robôs)" }
+              - { name: stickyText, label: "Texto da barra fixa de compra", widget: string }
+              - name: trustList
+                label: "Lista de confiança (página do produto)"
+                hint: "Se vazio, o site usa o texto padrão. Só preencha para produtos sem venda online."
+                widget: list
+                field: { name: item, label: Item, widget: string }
+              - { name: disclaimerNote, label: "Aviso próprio do produto", widget: text, hint: "Se vazio, o site usa o aviso padrão" }
+              - { name: howTitleText, label: "Título da seção Como comprar", widget: string }
+              - name: howHtml
+                label: "Como comprar (conteúdo em HTML)"
+                hint: "Conteúdo em HTML da seção Como comprar. Só mude se souber HTML; se vazio, o site usa o texto padrão."
+                widget: code
+                default_language: html
+              - { name: howNoteText, label: "Nota da seção Como comprar", widget: string }
+              - { name: noBuyHeadline, label: "Título quando não há compra online", widget: string }
+
+  - name: "site"
+    label: "Textos do site"
+    files:
+      - name: "site"
+        label: "Textos do site"
+        file: "content/site.json"
+        fields:
+          - { name: pageTitle, label: "Título da aba do navegador", widget: string }
+          - { name: logoTag, label: "Frase abaixo da logo", widget: string }
+          - { name: searchPlaceholder, label: "Texto dentro do campo de busca", widget: string }
+          - { name: homeTitle, label: "Frase da faixa verde (hero)", widget: string }
+          - { name: heroText, label: "Texto da faixa verde (hero)", widget: text }
+          - { name: newsTitle, label: "Título da seção de notícias", widget: string }
+          - { name: videosTitle, label: "Título da seção de vídeos", widget: string }
+          - { name: offersTitle, label: "Título da seção de ofertas", widget: string }
+          - { name: offersNote, label: "Observação das ofertas", widget: string, hint: "Ex.: preços conferidos em 6 de dez. de 2026" }
+          - { name: highlightsTitle, label: "Título da seção Destaques", widget: string }
+          - { name: compareTitle, label: "Título da seção Comparativos", widget: string }
+          - { name: productIntro, label: "Introdução da página do produto", widget: text }
+          - name: footerDisclaimer
+            label: "Aviso do rodapé (em HTML)"
+            hint: "Texto do aviso no rodapé. Contém HTML (negrito e link); edite só o texto, sem apagar as tags."
+            widget: code
+            default_language: html
+          - { name: footerLegal, label: "Linha de copyright do rodapé", widget: string }
+          - { name: avisoTitle, label: "Título da página de aviso", widget: string }
+          - name: avisoBody
+            label: "Textos da página de aviso (parágrafos)"
+            widget: list
+            field: { name: item, label: Parágrafo, widget: text }
+          - { name: avisoPlatforms, label: "Linha das plataformas (página de aviso)", widget: string }
