@@ -110,10 +110,10 @@
         padding:11px 13px; white-space:nowrap;
       }
       .mainnav a:hover{ background:rgba(255,255,255,.09); }
-      .mainnav a .c-lanc{ color:#FFAF00; }
-      .mainnav a .c-col{ color:#FF6FB5; }
-      .mainnav a .c-ach{ color:#FFE066; }
-      .mainnav a .c-cin{ color:#FF8A3D; }
+      .mainnav a .c-lanc{ color:#fff; }
+      .mainnav a .c-col{ color:#fff; }
+      .mainnav a .c-ach{ color:#fff; }
+      .mainnav a .c-cin{ color:#fff; }
       .mainnav a .caret{ font-size:9px; opacity:.75; margin-left:3px; }
       .mainnav a.home{ padding:11px 12px; }
       .mainnav a.home svg{ width:17px; height:17px; }
@@ -208,7 +208,7 @@
         padding:13px 2px;
       }
       .news a.row:hover h3{ color:var(--green-dark); }
-      .news .thumb{ width:118px; height:94px; overflow:hidden; background:#eee; }
+      .news .thumb{ width:118px; height:148px; overflow:hidden; background:#eee; }
       .news .thumb img{ width:100%; height:100%; object-fit:cover; }
       .news .thumb.txt{
         display:flex; align-items:center; justify-content:center; text-align:center;
@@ -331,8 +331,8 @@
 
       /* ---------- Vídeos ---------- */
       .videos{ margin-top:34px; }
-      .vgrid{ display:grid; grid-template-columns:repeat(4,1fr); margin-top:14px; }
-      .vtile{ position:relative; aspect-ratio:4/2.9; overflow:hidden; display:block; }
+      .vgrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px; } .videos{ position:relative; } .vcar-btn{ position:absolute; top:50%; transform:translateY(-50%); z-index:5; width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--ink); font-size:22px; line-height:1; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.18); display:flex; align-items:center; justify-content:center; padding:0 0 2px; } .vcar-btn.vcar-prev{ left:6px; } .vcar-btn.vcar-next{ right:6px; } .vcar-btn:hover{ background:var(--green); color:#fff; border-color:var(--green); } .vdots{ display:flex; gap:6px; justify-content:center; margin-top:12px; } .vdots button{ width:9px; height:9px; border-radius:50%; border:0; padding:0; background:#cfd8dc; cursor:pointer; } .vdots button.on{ background:var(--green); } .vgrid.vswap .vtile{ animation:vfade .45s ease; } @keyframes vfade{ from{ opacity:0; } to{ opacity:1; } }
+      .vtile{ position:relative; aspect-ratio:4/5; overflow:hidden; display:block; } .vtile .vviews{ display:block; font-size:12px; font-weight:600; opacity:.92; }
       .vtile img{ width:100%; height:100%; object-fit:cover; }
       .vtile .tint{ position:absolute; inset:0; opacity:.55; }
       .vtile .play{
@@ -402,7 +402,7 @@
         padding:26px 20px 30px; font-size:12.5px;
       }
       .foot-in{ max-width:980px; margin:0 auto; }
-      footer .flogo-img{ height:64px; width:auto; max-width:none; }
+      footer .flogo{ font-size:26px; font-weight:800; letter-spacing:-1.5px; color:#fff; } footer .flogo .g{ color:#FFAF00; } footer .flogo .tld{ font-size:11px; color:#FFAF00; vertical-align:top; }
       
       
       footer .cols{ display:flex; gap:34px; flex-wrap:wrap; margin-top:14px; }
@@ -443,7 +443,7 @@
       @media (max-width:900px){
         .layout{ grid-template-columns:1fr; }
         aside{ display:grid; grid-template-columns:1fr 1fr; align-items:start; }
-        .vgrid{ grid-template-columns:repeat(2,1fr); }
+        .vgrid{ touch-action:pan-y; }
         .hgrid{ grid-template-columns:repeat(2,1fr); }
       }
       @media (max-width:620px){
@@ -463,7 +463,7 @@
         .offer .oactions .btn{ flex:1; }
         .offer .price small{ text-align:left; }
         .news a.row{ grid-template-columns:96px minmax(0,1fr); gap:11px; }
-        .news .thumb{ width:96px; height:80px; }
+        .news .thumb{ width:96px; height:120px; }
         .news h3{ font-size:15px; }
         .sec-label .domain{ display:none; }
         .social-strip .sbtns{ margin-left:0; width:100%; }
@@ -478,7 +478,7 @@
       .pp-intro{ font-size:13.5px; line-height:1.6; color:var(--ink-soft); background:#fafafa; border:1px solid var(--line-soft); padding:11px 13px; margin:0 0 18px; max-width:76ch; }
       .pp-grid{ display:grid; grid-template-columns:1.05fr .95fr; gap:28px; align-items:start; }
       .pp-media{ border:1px solid var(--line); background:#fafafa; }
-      .pp-media img{ width:100%; aspect-ratio:4/3.2; object-fit:cover; }
+      .pp-media img{ width:100%; aspect-ratio:4/5; object-fit:cover; }
       .pp-media figcaption{ font-size:12px; color:var(--ink-faint); padding:9px 12px; }
       /* Vídeo do produto (KitKat) */
       .kitkat-video-card{ background:#141414; border:1px solid var(--line-soft); }
@@ -718,7 +718,7 @@
       <!-- Cabeçalho -->
       <header class="masthead">
         <a class="logo" href="#" aria-label="ThiShop — thishop.com.br">
-          <img src="assets/logo-thishop.png" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" />
+          <img src="assets/logo-thishop.svg" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" />
           
         </a>
         <div class="search">
@@ -736,7 +736,7 @@
           <li><a href="#noticias" data-navfilter="lancamentos">Thi<span class="c-lanc">Lançamentos</span><span class="caret">▸</span></a></li>
           <li><a href="#noticias" data-navfilter="colecionaveis">Thi<span class="c-col">Colecionáveis</span><span class="caret">▸</span></a></li>
           <li><a href="#achadinhos">Thi<span class="c-ach">Achadinhos</span><span class="caret">▸</span></a></li>
-          <li><a href="#videos">Thi<span class="c-cin">Vídeos</span><span class="caret">▸</span></a></li>
+          
           <li><a href="#ofertas">Ofertas<span class="caret">▸</span></a></li>
           <li><a href="#comparativo">Comparativos</a></li>
           <li><a href="#seguir">Redes sociais</a></li>
@@ -749,7 +749,7 @@
         <a href="#ofertas">Guias de Compra</a>
         <a href="#ofertas">Ofertas</a>
         <a href="#ofertas">Preços</a>
-        <a href="#videos">Vídeos</a>
+        <a href="#videos">Posts em destaque</a>
         <a href="#destaques">Destaques</a>
         <a href="#seguir">Siga o ThiShop</a>
       </div>
@@ -850,29 +850,29 @@
         <!-- Vídeos -->
         <section class="videos" id="videos" aria-labelledby="videos-title">
           <div class="sec-label">
-            <h2 id="videos-title">Vídeos e posts em destaque</h2>
+            <h2 id="videos-title">Os posts em destaque</h2>
             <span class="domain">thishop.com.br</span>
           </div>
           <div class="vgrid">
-            <a class="vtile" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
-              <img src="assets/bk-hello-kitty.webp" alt="Combo Burger King e Hello Kitty" /><span class="tint" style="background:#d42b1e"></span><span class="play" aria-hidden="true"></span><span class="vlabel">BK × Hello Kitty</span>
+            <a class="vtile" href="https://www.instagram.com/p/DPEyJzWgLU1/" target="_blank" rel="noopener">
+              <img src="assets/leite-moca-latas.jpg" alt="Leite Moça latas colecionáveis" /><span class="tint" style="background:#d5001c"></span><span class="vlabel">Leite Moça latas colecionáveis<span class="vviews">36.805.768 Views</span></span>
             </a>
-            <a class="vtile" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">
-              <img src="assets/colgate-harry-potter.jpg" alt="Colgate edição Harry Potter" /><span class="tint" style="background:#c9a227"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Colgate × Harry Potter</span>
+            <a class="vtile" href="https://www.instagram.com/reel/C4TRhaGOxAl/" target="_blank" rel="noopener">
+              <img src="assets/mms-brasil.jpg" alt="M&M's só não tem no Brasil" /><span class="tint" style="background:#ffbf00"></span><span class="vlabel">M&M's só não tem no Brasil<span class="vviews">21.841.024 Views</span></span>
             </a>
-            <a class="vtile" href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">
-              <img src="assets/fini-tubes-manga-maracuja.jpg" alt="Fini Tubes Manga e Maracujá" /><span class="tint" style="background:#E69E00"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Fini Tubes Azedinhos</span>
+            <a class="vtile" href="https://www.instagram.com/p/DQg1gnnAEK9/" target="_blank" rel="noopener">
+              <img src="assets/raffaello-sabores.jpg" alt="Raffaello sabores diferentes" /><span class="tint" style="background:#b08d57"></span><span class="vlabel">Raffaello sabores diferentes<span class="vviews">20.511.024 Views</span></span>
             </a>
-            <a class="vtile" href="https://www.instagram.com/p/DgNYtdNFfOu/?img_index=1" target="_blank" rel="noopener">
-              <img src="assets/kitkat-f1-poster.jpg" alt="Lata colecionável KitKat em formato de carro de Fórmula 1" /><span class="tint" style="background:#c8102e"></span><span class="play" aria-hidden="true"></span><span class="vlabel">KitKat F1 — a lata</span>
+            <a class="vtile" href="https://www.instagram.com/p/DPROliQAJKY/" target="_blank" rel="noopener">
+              <img src="assets/mcflurry-mixed-berries.jpg" alt="McFlurry Mixed Berries" /><span class="tint" style="background:#e31837"></span><span class="vlabel">McFlurry Mixed Berries<span class="vviews">4.613.202 Views</span></span>
             </a>
-            <a class="vtile" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">
-              <img src="assets/bk-hello-kitty.webp" alt="Combo Burger King e Hello Kitty em destaque" /><span class="tint" style="background:#f5821f"></span><span class="play" aria-hidden="true"></span><span class="vlabel">Hello Kitty and Friends</span>
+            <a class="vtile" href="https://www.instagram.com/p/DPBkIDoAG7U/" target="_blank" rel="noopener">
+              <img src="assets/mentos-340ml.jpg" alt="Mentos 340 ml com pedaços de gelatina" /><span class="tint" style="background:#0090d4"></span><span class="vlabel">Mentos 340 ml com pedaços de gelatina<span class="vviews">4.390.835 Views</span></span></a><a class="vtile" href="https://www.instagram.com/reel/C6KevnfpTWs/" target="_blank" rel="noopener"><img src="assets/doritos-bk.jpg" alt="Doritos BK só não tem no Brasil" /><span class="tint" style="background:#ff6a00"></span><span class="vlabel">Doritos BK só não tem no Brasil<span class="vviews">3.978.654 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DNbf2D8Ph-8/" target="_blank" rel="noopener"><img src="assets/oreo-guava-delight.jpg" alt="Oreo Guava Delight" /><span class="tint" style="background:#1b4b8a"></span><span class="vlabel">Oreo Guava Delight<span class="vviews">3.295.333 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener"><img src="assets/colgate-harry-potter-post.jpg" alt="Colgate e Harry Potter" /><span class="tint" style="background:#c9a227"></span><span class="vlabel">Colgate × Harry Potter<span class="vviews">2.153.849 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DPygJPsAAT1/" target="_blank" rel="noopener"><img src="assets/labubu-mcflurry.jpg" alt="Labubu McFlurry" /><span class="tint" style="background:#e6007e"></span><span class="vlabel">Labubu McFlurry<span class="vviews">1.822.581 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DTDZq3iAIty/" target="_blank" rel="noopener"><img src="assets/cacau-chapeu-seletor.jpg" alt="Cacau Show e o Chapéu Seletor" /><span class="tint" style="background:#5b2d8e"></span><span class="vlabel">Cacau Show × Chapéu Seletor<span class="vviews">1.676.212 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener"><img src="assets/bk-hello-kitty-post.jpg" alt="Combo Burger King e Hello Kitty" /><span class="tint" style="background:#d42b1e"></span><span class="vlabel">BK × Hello Kitty<span class="vviews">1.593.388 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/Da1Ul2oy11v/" target="_blank" rel="noopener"><img src="assets/mcdonalds-caezinhos.jpg" alt="McDonald's e os cãezinhos" /><span class="tint" style="background:#f7b500"></span><span class="vlabel">McDonald's e os cãezinhos<span class="vviews">1.526.236 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/Db-lReGlIZ0/" target="_blank" rel="noopener"><img src="assets/bk-dragon-ball.jpg" alt="Burger King e Dragon Ball Super" /><span class="tint" style="background:#f5821f"></span><span class="vlabel">BK × Dragon Ball Super<span class="vviews">1.310.360 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DUHLN6fD1WM/" target="_blank" rel="noopener"><img src="assets/kinder-ovo-harry-potter.jpg" alt="Kinder Ovo Harry Potter Quadribol com Funko" /><span class="tint" style="background:#c8102e"></span><span class="vlabel">Kinder Ovo Harry Potter Quadribol com Funko<span class="vviews">1.175.380 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DGdciK6JL2t/" target="_blank" rel="noopener"><img src="assets/sorvete-7belo.jpg" alt="Sorvete 7Belo Los Los" /><span class="tint" style="background:#7b2d8e"></span><span class="vlabel">Sorvete 7Belo Los Los<span class="vviews">1.006.639 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DPd_XqKgO1z/" target="_blank" rel="noopener"><img src="assets/mcflurry-chocotrio.jpg" alt="McFlurry ChocoTrío" /><span class="tint" style="background:#5b2d8e"></span><span class="vlabel">McFlurry ChocoTrío<span class="vviews">994.719 Views</span></span></a><a class="vtile" href="https://www.instagram.com/reel/DH1rDNfPGZg/" target="_blank" rel="noopener"><img src="assets/pudim-fini-dentaduras.jpg" alt="Pudim Fini Dentaduras" /><span class="tint" style="background:#e6007e"></span><span class="vlabel">Pudim Fini Dentaduras<span class="vviews">716.589 Views</span></span></a><a class="vtile" href="https://www.instagram.com/p/DdKiPOjk5fx/" target="_blank" rel="noopener"><img src="assets/mcdonalds-one-piece.jpg" alt="McDonald's One Piece" /><span class="tint" style="background:#e31837"></span><span class="vlabel">McDonald's One Piece<span class="vviews">448.136 Views</span></span>
             </a>
           </div>
         </section>
 
-        <!-- Ofertas -->
+        <script>(function(){var s=document.querySelector('#videos');if(!s)return;var g=s.querySelector('.vgrid');if(!g)return;var cards=Array.prototype.slice.call(g.querySelectorAll('.vtile'));if(!cards.length)return;var mq=window.matchMedia('(max-width:900px)');var page=1,timer=null,hover=false,drag=false,sx=0,moved=0;function per(){return mq.matches?3:6;}function total(){return Math.max(1,Math.ceil(cards.length/per()));}function show(p,anim){var n=total();page=((p-1)%n+n)%n+1;var st=(page-1)*per();cards.forEach(function(c,i){c.style.display=(i>=st&&i<st+per())?'':'none';});if(anim){g.classList.remove('vswap');void g.offsetWidth;g.classList.add('vswap');}var ds=dots.querySelectorAll('button');for(var i=0;i<ds.length;i++){var on=i===page-1;ds[i].classList.toggle('on',on);if(on){ds[i].setAttribute('aria-current','true');}else{ds[i].removeAttribute('aria-current');}}}function next(){show(page+1,true);}function prev(){show(page-1,true);}function start(){stop();timer=setInterval(function(){if(!hover&&!drag){next();}},4500);}function stop(){if(timer){clearInterval(timer);timer=null;}}var pv=document.createElement('button');pv.type='button';pv.className='vcar-btn vcar-prev';pv.setAttribute('aria-label','Página anterior de posts em destaque');pv.textContent='‹';pv.addEventListener('click',function(){prev();start();});var nx=document.createElement('button');nx.type='button';nx.className='vcar-btn vcar-next';nx.setAttribute('aria-label','Próxima página de posts em destaque');nx.textContent='›';nx.addEventListener('click',function(){next();start();});var dots=document.createElement('div');dots.className='vdots';dots.setAttribute('role','tablist');dots.setAttribute('aria-label','Páginas de posts em destaque');function build(){dots.innerHTML='';var n=total();for(var i=0;i<n;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para a página '+(i+1)+' de '+n);(function(i){b.addEventListener('click',function(){show(i+1,true);start();});})(i);dots.appendChild(b);}show(page,false);}s.appendChild(pv);s.appendChild(nx);s.appendChild(dots);build();s.addEventListener('mouseenter',function(){hover=true;});s.addEventListener('mouseleave',function(){hover=false;});g.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX;moved=0;try{g.setPointerCapture(e.pointerId);}catch(_){}});g.addEventListener('pointermove',function(e){if(drag){moved=Math.max(moved,Math.abs(e.clientX-sx));}});g.addEventListener('pointerup',function(e){if(!drag)return;drag=false;var dx=e.clientX-sx;if(dx<-40){next();}else if(dx>40){prev();}start();});g.addEventListener('pointercancel',function(){drag=false;});g.addEventListener('click',function(e){if(moved>10){e.preventDefault();e.stopPropagation();}},true);document.addEventListener('visibilitychange',function(){if(document.hidden){stop();}else{start();}});if(mq.addEventListener){mq.addEventListener('change',function(){build();start();});}show(1,false);start();})();</script><!-- Ofertas -->
         <section class="offers" id="ofertas" aria-labelledby="offers-title">
           <div class="sec-label">
             <h2 id="offers-title">Ofertas &amp; onde comprar</h2>
@@ -1147,12 +1147,12 @@
       <!-- Rodapé -->
       <footer>
         <div class="foot-in">
-          <img src="assets/logo-thishop.png" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" class="flogo-img" />
+          <span class="flogo"><span class="g">thi</span>shop<span class="tld">.com.br</span></span>
           <div class="cols">
             <div>
               <b>Seções</b>
               <a href="#noticias">Últimas notícias</a>
-              <a href="#videos">Vídeos</a>
+              <a href="#videos">Posts em destaque</a>
               <a href="#ofertas">Ofertas</a>
               <a href="#destaques">Destaques</a>
             </div>
