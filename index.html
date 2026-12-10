@@ -1447,9 +1447,9 @@
         document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
         window.addEventListener('popstate', function(){
           if(location.hash === '#aviso'){ openAviso(false); return; }
-          var mc = location.hash.match(/comparativo\/(\w+)/);
+          var mc = location.hash.match(/comparativo\/([\w-]+)/);
           if(mc && COMPARISONS[mc[1]]){ openCompare(mc[1], false); return; }
-          var m = location.hash.match(/produto\/(\w+)/);
+          var m = location.hash.match(/produto\/([\w-]+)/);
           if(m && PRODUCTS[m[1]]) openProduct(m[1], false);
           else if(currentAviso) closeAviso(false);
           else if(currentCompare) closeCompare(false);
@@ -1624,8 +1624,8 @@
         });
 
         // Abrir direto por link #produto/...
-        var initialC = location.hash.match(/comparativo\/(\w+)/);
-        var initial = location.hash.match(/produto\/(\w+)/);
+        var initialC = location.hash.match(/comparativo\/([\w-]+)/);
+        var initial = location.hash.match(/produto\/([\w-]+)/);
         if(location.hash === '#aviso') openAviso(false);
         else if(initialC && COMPARISONS[initialC[1]]) openCompare(initialC[1], false);
         else if(initial && PRODUCTS[initial[1]]) openProduct(initial[1], false);
