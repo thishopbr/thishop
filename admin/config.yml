@@ -119,6 +119,7 @@ collections:
                 hint: "Conteúdo em HTML da seção Como comprar. Só mude se souber HTML; se vazio, o site usa o texto padrão."
                 widget: code
                 default_language: html
+                output_code_only: true
               - { name: howNoteText, label: "Nota da seção Como comprar", widget: string }
               - { name: noBuyHeadline, label: "Título quando não há compra online", widget: string }
 
@@ -146,6 +147,7 @@ collections:
             hint: "Texto do aviso no rodapé. Contém HTML (negrito e link); edite só o texto, sem apagar as tags."
             widget: code
             default_language: html
+            output_code_only: true
           - { name: footerLegal, label: "Linha de copyright do rodapé", widget: string }
           - { name: avisoTitle, label: "Título da página de aviso", widget: string }
           - name: avisoBody
