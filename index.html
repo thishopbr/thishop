@@ -67,19 +67,11 @@
         display:flex; align-items:center; gap:28px; flex-wrap:wrap;
         padding:20px 20px 16px;
       }
-      .logo{ line-height:.95; background:#0F2418; padding:14px 18px 13px; }
-      .logo .name{
-        font-size:46px; font-weight:800; letter-spacing:-2.5px; color:#fff;
-      }
-      .logo .name .g{ color:var(--green); }
-      .logo .name .tld{
-        font-size:17px; font-weight:800; letter-spacing:-.5px; color:var(--green);
-        vertical-align:top; position:relative; top:6px; margin-left:2px;
-      }
-      .logo .tag{
-        display:block; margin-top:3px; font-size:10.5px; letter-spacing:3.2px;
-        color:#C9D4C6; text-transform:lowercase;
-      }
+      .logo{ line-height:0; background:#0F2418; padding:0; }
+      .logo img{ height:60px; width:auto; max-width:none; display:block; }
+      
+      
+      
       .search{ flex:1 1 300px; max-width:480px; margin-left:auto; }
       .search form{ display:flex; }
       .search input{
@@ -410,9 +402,9 @@
         padding:26px 20px 30px; font-size:12.5px;
       }
       .foot-in{ max-width:980px; margin:0 auto; }
-      footer .flogo{ font-size:26px; font-weight:800; letter-spacing:-1.5px; color:#fff; }
-      footer .flogo .g{ color:var(--green); }
-      footer .flogo .tld{ font-size:11px; color:var(--green); vertical-align:top; position:relative; top:4px; }
+      footer .flogo-img{ height:64px; width:auto; max-width:none; }
+      
+      
       footer .cols{ display:flex; gap:34px; flex-wrap:wrap; margin-top:14px; }
       footer .cols div{ min-width:150px; }
       footer .cols b{ display:block; color:#fff; font-size:13px; margin-bottom:7px; }
@@ -456,7 +448,7 @@
       }
       @media (max-width:620px){
         .masthead{ padding:16px 14px 12px; gap:14px; }
-        .logo .name{ font-size:38px; }
+        .logo img{ height:44px; }
         .search{ flex-basis:100%; max-width:none; margin-left:0; }
         .inner{ padding:0 14px 8px; }
         .mainnav{ margin:0; }
@@ -726,8 +718,8 @@
       <!-- Cabeçalho -->
       <header class="masthead">
         <a class="logo" href="#" aria-label="ThiShop — thishop.com.br">
-          <span class="name"><span class="g">thi</span>shop<span class="tld">.com.br</span></span>
-          <span class="tag">todos os produtos, em um só lugar</span>
+          <img src="assets/logo-thishop.png" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" />
+          
         </a>
         <div class="search">
           <form id="searchForm" role="search">
@@ -1155,7 +1147,7 @@
       <!-- Rodapé -->
       <footer>
         <div class="foot-in">
-          <span class="flogo"><span class="g">thi</span>shop<span class="tld">.com.br</span></span>
+          <img src="assets/logo-thishop.png" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" class="flogo-img" />
           <div class="cols">
             <div>
               <b>Seções</b>
