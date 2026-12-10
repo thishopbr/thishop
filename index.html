@@ -1378,9 +1378,9 @@
           var insta = PRODUCT_LINKS[id] ? PRODUCT_LINKS[id].insta : null;
           ['ppBuy','ppBuy2','sbBuy'].forEach(function(eid){ var el = document.getElementById(eid); el.style.display = noBuy ? 'none' : ''; if (buy) el.href = buy; });
           var buyLabel = p.buyLabel || 'Comprar agora';
-          var ppBuyEl = document.getElementById('ppBuy'); if (ppBuyEl) ppBuyEl.textContent = isPromo ? buyLabel : '🛒 Comprar agora';
-          var ppBuy2El = document.getElementById('ppBuy2'); if (ppBuy2El) ppBuy2El.textContent = isPromo ? buyLabel : 'Comprar agora';
-          var sbBuyEl = document.getElementById('sbBuy'); if (sbBuyEl) sbBuyEl.textContent = isPromo ? 'Consultar lojas' : 'Comprar';
+          var ppBuyEl = document.getElementById('ppBuy'); if (ppBuyEl) ppBuyEl.textContent = isPromo ? buyLabel : (p.buyLabel ? buyLabel : '🛒 Comprar agora');
+          var ppBuy2El = document.getElementById('ppBuy2'); if (ppBuy2El) ppBuy2El.textContent = isPromo ? buyLabel : (p.buyLabel ? buyLabel : 'Comprar agora');
+          var sbBuyEl = document.getElementById('sbBuy'); if (sbBuyEl) sbBuyEl.textContent = isPromo ? 'Consultar lojas' : (p.buyLabel || 'Comprar');
           var trustEl = document.getElementById('ppTrust');
           if (trustEl) {
             if (p.trustList) { trustEl.innerHTML = p.trustList.map(function(t){ return '<li>✓ ' + t + '</li>'; }).join(''); }
