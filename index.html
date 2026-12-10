@@ -1246,7 +1246,7 @@
           PRODUCTS[p.id] = p;
           PRODUCT_LINKS[p.id] = { insta: p.instaLink || null, buy: p.buyLink || null };
         });
-        renderNewsList(data.products || []);
+        renderNewsList((data.products || []).filter(function(p){ return !p.noNews; }));
         applySiteTexts(SITE);
         init();
       }).catch(function(err){
