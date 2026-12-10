@@ -651,7 +651,7 @@
         width:9px; height:9px; min-height:9px; border-radius:50%;
         border:1px solid rgba(20,46,31,.45); background:#fff; padding:0; cursor:pointer;
       }
-      .deal-dots button.on{ background:var(--green-dark); border-color:var(--green-dark); }
+      .deal-dots button.on{ background:var(--green-dark); border-color:var(--green-dark); }@media(min-width:901px){.deal-carousel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}.deal-carousel .deal-card{display:flex;}.deal-card.on{animation:none;}.deal-dots{display:none;}}
       @media (max-width:620px){
         .deal-card{ padding:10px 12px; gap:10px; }
         .deal-media{ flex-basis:60px; width:60px; }
@@ -872,60 +872,6 @@
           </div>
         </section>
 
-        <script>(function(){var s=document.querySelector('#videos');if(!s)return;var g=s.querySelector('.vgrid');if(!g)return;var cards=Array.prototype.slice.call(g.querySelectorAll('.vtile'));if(!cards.length)return;var mq=window.matchMedia('(max-width:900px)');var page=1,timer=null,hover=false,drag=false,sx=0,moved=0;function per(){return mq.matches?3:6;}function total(){return Math.max(1,Math.ceil(cards.length/per()));}function show(p,anim){var n=total();page=((p-1)%n+n)%n+1;var st=(page-1)*per();cards.forEach(function(c,i){c.style.display=(i>=st&&i<st+per())?'':'none';});if(anim){g.classList.remove('vswap');void g.offsetWidth;g.classList.add('vswap');}var ds=dots.querySelectorAll('button');for(var i=0;i<ds.length;i++){var on=i===page-1;ds[i].classList.toggle('on',on);if(on){ds[i].setAttribute('aria-current','true');}else{ds[i].removeAttribute('aria-current');}}}function next(){show(page+1,true);}function prev(){show(page-1,true);}function start(){stop();timer=setInterval(function(){if(!hover&&!drag){next();}},4500);}function stop(){if(timer){clearInterval(timer);timer=null;}}var pv=document.createElement('button');pv.type='button';pv.className='vcar-btn vcar-prev';pv.setAttribute('aria-label','Página anterior de posts em destaque');pv.textContent='‹';pv.addEventListener('click',function(){prev();start();});var nx=document.createElement('button');nx.type='button';nx.className='vcar-btn vcar-next';nx.setAttribute('aria-label','Próxima página de posts em destaque');nx.textContent='›';nx.addEventListener('click',function(){next();start();});var dots=document.createElement('div');dots.className='vdots';dots.setAttribute('role','tablist');dots.setAttribute('aria-label','Páginas de posts em destaque');function build(){dots.innerHTML='';var n=total();for(var i=0;i<n;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para a página '+(i+1)+' de '+n);(function(i){b.addEventListener('click',function(){show(i+1,true);start();});})(i);dots.appendChild(b);}show(page,false);}s.appendChild(pv);s.appendChild(nx);s.appendChild(dots);build();s.addEventListener('mouseenter',function(){hover=true;});s.addEventListener('mouseleave',function(){hover=false;});g.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX;moved=0;try{g.setPointerCapture(e.pointerId);}catch(_){}});g.addEventListener('pointermove',function(e){if(drag){moved=Math.max(moved,Math.abs(e.clientX-sx));}});g.addEventListener('pointerup',function(e){if(!drag)return;drag=false;var dx=e.clientX-sx;if(dx<-40){next();}else if(dx>40){prev();}start();});g.addEventListener('pointercancel',function(){drag=false;});g.addEventListener('click',function(e){if(moved>10){e.preventDefault();e.stopPropagation();}},true);document.addEventListener('visibilitychange',function(){if(document.hidden){stop();}else{start();}});if(mq.addEventListener){mq.addEventListener('change',function(){build();start();});}show(1,false);start();})();</script><!-- Ofertas -->
-        <section class="offers" id="ofertas" aria-labelledby="offers-title">
-          <div class="sec-label">
-            <h2 id="offers-title">Ofertas &amp; onde comprar</h2>
-            <span class="domain">preços conferidos em 6 de dez. de 2026</span>
-          </div>
-          <div class="deal-carousel" id="dealCarousel" aria-label="Produtos em promoção">
-            <article class="deal-card on" data-deal-card data-deal-open="redroadr11">
-              <div class="deal-media"><img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios" /></div>
-              <div class="deal-body">
-                <span class="deal-badge">Promoção</span>
-                <h3>Robô Aspirador Redroad R11 — 20.000 Pa, 3 em 1</h3>
-                <p class="deal-sub">Aspira, lava e passa pano, com app e voz.</p>
-                <div class="deal-price">R$ 1.397,48 <small>no Pix</small></div>
-                <div class="deal-actions">
-                  <button type="button" class="btn ghost" data-deal-open-prod="redroadr11">Ver detalhes</button>
-                  <a class="btn" data-prod="redroadr11" data-kind="buy" href="https://s.shopee.com.br/8pnvRr58rk" target="_blank" rel="noopener">Comprar</a>
-                </div>
-              </div>
-            </article>
-            <article class="deal-card" data-deal-card data-deal-open="kabumk800">
-              <div class="deal-media"><img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático" /></div>
-              <div class="deal-body">
-                <span class="deal-badge">Promoção</span>
-                <h3>Robô Aspirador Kabum Smart K800 Pro — 13.000 Pa</h3>
-                <p class="deal-sub">Aspira e passa pano, com base que esvazia sozinha por até 60 dias.</p>
-                <div class="deal-price">R$ 1.533,33 <small>no Pix</small></div>
-                <div class="deal-actions">
-                  <button type="button" class="btn ghost" data-deal-open-prod="kabumk800">Ver detalhes</button>
-                  <a class="btn" data-prod="kabumk800" data-kind="buy" href="https://s.shopee.com.br/AKcjEY9Qww" target="_blank" rel="noopener">Comprar</a>
-                </div>
-              </div>
-            </article>
-            <article class="deal-card" data-deal-card data-deal-open="galaxys25">
-              <div class="deal-media"><img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25, frente e verso" /></div>
-              <div class="deal-body">
-                <span class="deal-badge">Promoção</span>
-                <h3>Galaxy S25 — 256 GB</h3>
-                <p class="deal-sub">O topo de linha da geração anterior, pagando menos.</p>
-                <div class="deal-price">R$ 3.000 a R$ 3.500 <small>modelo de 256 GB</small></div>
-                <div class="deal-actions">
-                  <button type="button" class="btn ghost" data-deal-open-prod="galaxys25">Ver detalhes</button>
-                  <a class="btn" data-prod="galaxys25" data-kind="buy" href="https://meli.la/2NDxryQ" target="_blank" rel="noopener">Comprar</a>
-                </div>
-              </div>
-            </article>
-            <div class="deal-dots" role="group" aria-label="Trocar produto em promoção">
-              <button type="button" class="on" data-deal-dot="0" aria-label="Promoção 1: Redroad R11"></button>
-              <button type="button" data-deal-dot="1" aria-label="Promoção 2: Kabum Smart K800 Pro"></button>
-              <button type="button" data-deal-dot="2" aria-label="Promoção 3: Galaxy S25"></button>
-            </div>
-          </div>
-
-        </section>
 
         <!-- Destaques -->
         <section class="highlights" id="destaques" aria-labelledby="high-title">
@@ -990,6 +936,60 @@
         </article>
         <p class="note">Preços pesquisados em <b>dezembro de 2026</b> e mudam por dia e por cupom. Nas comparações completas, cada item é comparado linha a linha, e cada produto tem o seu botão <b>Comprar</b>. <b>Aviso:</b> Este conteúdo é apenas uma indicação</p>
       </section>
+        <script>(function(){var s=document.querySelector('#videos');if(!s)return;var g=s.querySelector('.vgrid');if(!g)return;var cards=Array.prototype.slice.call(g.querySelectorAll('.vtile'));if(!cards.length)return;var mq=window.matchMedia('(max-width:900px)');var page=1,timer=null,hover=false,drag=false,sx=0,moved=0;function per(){return mq.matches?3:6;}function total(){return Math.max(1,Math.ceil(cards.length/per()));}function show(p,anim){var n=total();page=((p-1)%n+n)%n+1;var st=(page-1)*per();cards.forEach(function(c,i){c.style.display=(i>=st&&i<st+per())?'':'none';});if(anim){g.classList.remove('vswap');void g.offsetWidth;g.classList.add('vswap');}var ds=dots.querySelectorAll('button');for(var i=0;i<ds.length;i++){var on=i===page-1;ds[i].classList.toggle('on',on);if(on){ds[i].setAttribute('aria-current','true');}else{ds[i].removeAttribute('aria-current');}}}function next(){show(page+1,true);}function prev(){show(page-1,true);}function start(){stop();timer=setInterval(function(){if(!hover&&!drag){next();}},4500);}function stop(){if(timer){clearInterval(timer);timer=null;}}var pv=document.createElement('button');pv.type='button';pv.className='vcar-btn vcar-prev';pv.setAttribute('aria-label','Página anterior de posts em destaque');pv.textContent='‹';pv.addEventListener('click',function(){prev();start();});var nx=document.createElement('button');nx.type='button';nx.className='vcar-btn vcar-next';nx.setAttribute('aria-label','Próxima página de posts em destaque');nx.textContent='›';nx.addEventListener('click',function(){next();start();});var dots=document.createElement('div');dots.className='vdots';dots.setAttribute('role','tablist');dots.setAttribute('aria-label','Páginas de posts em destaque');function build(){dots.innerHTML='';var n=total();for(var i=0;i<n;i++){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Ir para a página '+(i+1)+' de '+n);(function(i){b.addEventListener('click',function(){show(i+1,true);start();});})(i);dots.appendChild(b);}show(page,false);}s.appendChild(pv);s.appendChild(nx);s.appendChild(dots);build();s.addEventListener('mouseenter',function(){hover=true;});s.addEventListener('mouseleave',function(){hover=false;});g.addEventListener('pointerdown',function(e){drag=true;sx=e.clientX;moved=0;try{g.setPointerCapture(e.pointerId);}catch(_){}});g.addEventListener('pointermove',function(e){if(drag){moved=Math.max(moved,Math.abs(e.clientX-sx));}});g.addEventListener('pointerup',function(e){if(!drag)return;drag=false;var dx=e.clientX-sx;if(dx<-40){next();}else if(dx>40){prev();}start();});g.addEventListener('pointercancel',function(){drag=false;});g.addEventListener('click',function(e){if(moved>10){e.preventDefault();e.stopPropagation();}},true);document.addEventListener('visibilitychange',function(){if(document.hidden){stop();}else{start();}});if(mq.addEventListener){mq.addEventListener('change',function(){build();start();});}show(1,false);start();})();</script><!-- Ofertas -->
+        <section class="offers" id="ofertas" aria-labelledby="offers-title">
+          <div class="sec-label">
+            <h2 id="offers-title">Ofertas &amp; onde comprar</h2>
+            <span class="domain">preços conferidos em 6 de dez. de 2026</span>
+          </div>
+          <div class="deal-carousel" id="dealCarousel" aria-label="Produtos em promoção">
+            <article class="deal-card on" data-deal-card data-deal-open="redroadr11">
+              <div class="deal-media"><img src="assets/redroad-r11.webp" alt="Robô aspirador Redroad R11 branco com a estação de esvaziamento automático e acessórios" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Robô Aspirador Redroad R11 — 20.000 Pa, 3 em 1</h3>
+                <p class="deal-sub">Aspira, lava e passa pano, com app e voz.</p>
+                <div class="deal-price">R$ 1.397,48 <small>no Pix</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="redroadr11">Ver detalhes</button>
+                  <a class="btn" data-prod="redroadr11" data-kind="buy" href="https://s.shopee.com.br/8pnvRr58rk" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <article class="deal-card" data-deal-card data-deal-open="kabumk800">
+              <div class="deal-media"><img src="assets/kabum-k800.jpg" alt="Robô aspirador Kabum Smart K800 Pro preto com a base de esvaziamento automático" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Robô Aspirador Kabum Smart K800 Pro — 13.000 Pa</h3>
+                <p class="deal-sub">Aspira e passa pano, com base que esvazia sozinha por até 60 dias.</p>
+                <div class="deal-price">R$ 1.533,33 <small>no Pix</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="kabumk800">Ver detalhes</button>
+                  <a class="btn" data-prod="kabumk800" data-kind="buy" href="https://s.shopee.com.br/AKcjEY9Qww" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <article class="deal-card" data-deal-card data-deal-open="galaxys25">
+              <div class="deal-media"><img src="assets/galaxy-s25.webp" alt="Smartphone Samsung Galaxy S25, frente e verso" /></div>
+              <div class="deal-body">
+                <span class="deal-badge">Promoção</span>
+                <h3>Galaxy S25 — 256 GB</h3>
+                <p class="deal-sub">O topo de linha da geração anterior, pagando menos.</p>
+                <div class="deal-price">R$ 3.000 a R$ 3.500 <small>modelo de 256 GB</small></div>
+                <div class="deal-actions">
+                  <button type="button" class="btn ghost" data-deal-open-prod="galaxys25">Ver detalhes</button>
+                  <a class="btn" data-prod="galaxys25" data-kind="buy" href="https://meli.la/2NDxryQ" target="_blank" rel="noopener">Comprar</a>
+                </div>
+              </div>
+            </article>
+            <div class="deal-dots" role="group" aria-label="Trocar produto em promoção">
+              <button type="button" class="on" data-deal-dot="0" aria-label="Promoção 1: Redroad R11"></button>
+              <button type="button" data-deal-dot="1" aria-label="Promoção 2: Kabum Smart K800 Pro"></button>
+              <button type="button" data-deal-dot="2" aria-label="Promoção 3: Galaxy S25"></button>
+            </div>
+          </div>
+
+        </section>
       </div>
 
       <!-- Página do produto -->
