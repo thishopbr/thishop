@@ -8,15 +8,14 @@
    "name": "Casa Suíça × Havanna — Mini Panettone Dulce de Leche 130 g",
    "short": "Mini Panettone Casa Suíça × Havanna",
    "title": "Casa Suíça e Havanna lançam mini panettone de doce de leite para o Natal",
-   "cat": "Lançamento / Colecionável",
-   "catLabel": "Lançamento / Colecionável",
-   "catClass": "col",
-   "newsCatClass": "col",
-   "catKey": "colecionaveis",
-   "newsCatKey": "colecionaveis",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
    "categories": [
-    "lancamentos",
-    "colecionaveis"
+    "lancamentos"
    ],
    "date": "11 de dezembro de 2026",
    "newsDate": "11 de dez. de 2026",
