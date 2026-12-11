@@ -332,11 +332,11 @@
       /* ---------- Vídeos ---------- */
       .videos{ margin-top:34px; }
       .vgrid{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin-top:14px; } .videos{ position:relative; } .vcar-btn{ position:absolute; top:50%; transform:translateY(-50%); z-index:5; width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--ink); font-size:22px; line-height:1; cursor:pointer; box-shadow:0 2px 8px rgba(0,0,0,.18); display:flex; align-items:center; justify-content:center; padding:0 0 2px; } .vcar-btn.vcar-prev{ left:6px; } .vcar-btn.vcar-next{ right:6px; } .vcar-btn:hover{ background:var(--green); color:#fff; border-color:var(--green); } .vdots{ display:flex; gap:6px; justify-content:center; margin-top:12px; } .vdots button{ width:9px; height:9px; border-radius:50%; border:0; padding:0; background:#cfd8dc; cursor:pointer; } .vdots button.on{ background:var(--green); } .vgrid.vswap .vtile{ animation:vfade .45s ease; } @keyframes vfade{ from{ opacity:0; transform:translateX(48px); } to{ opacity:1; transform:translateX(0); } }
-      .vtile{ position:relative; aspect-ratio:4/5; overflow:hidden; display:block; } .vtile .vviews{ display:block; font-size:12px; font-weight:600; opacity:.92; }
-      .vtile img{ width:100%; height:100%; object-fit:cover; }
+      .vtile{ position:relative; display:block; } .vtile .vviews{ display:block; font-size:12px; font-weight:600; opacity:.92; }
+      .vtile img{ width:100%; aspect-ratio:4/5; height:auto; object-fit:cover; }
       
       .vtile .play{
-        position:absolute; top:50%; left:50%; transform:translate(-50%,-58%);
+        position:absolute; top:calc(50% - 26px); left:50%; transform:translate(-50%,-58%);
         width:52px; height:52px; border-radius:50%;
         background:rgba(255,255,255,.35); border:2px solid rgba(255,255,255,.7);
         display:flex; align-items:center; justify-content:center;
@@ -346,8 +346,8 @@
         border-color:transparent transparent transparent #fff; margin-left:4px;
       }
       .vtile .vlabel{
-        position:absolute; left:10px; bottom:8px; right:10px; z-index:2;
-        color:#fff; font-size:13px; font-weight:700; text-shadow:0 1px 4px rgba(0,0,0,.55);
+        display:block; padding:8px 2px 0;
+        color:var(--ink); font-size:13px; font-weight:700;
       }
       
 
@@ -454,7 +454,7 @@
         .mainnav{ margin:0; }
         .mainnav::before, .mainnav::after{ display:none; }
         .mainnav a{ font-size:14px; padding:10px 9px; }
-        .hero-frame{ aspect-ratio:4/3.4; }
+        .hero-frame{ aspect-ratio:4/5; }
         .hero-dots{ bottom:auto; top:10px; }
         aside{ grid-template-columns:1fr; }
         .duo{ grid-template-columns:1fr; }
@@ -680,7 +680,7 @@
       .disclaimer-box b{ color:var(--ink); }
       .disclaimer-box a{ color:var(--magenta); font-weight:800; }
       .disclaimer-box a:hover{ text-decoration:underline; }
-      .footer-disclaimer{
+      .footer-contact{ margin-top:18px; padding-top:14px; border-top:1px solid #2A4A36; font-size:12.5px; line-height:1.65; color:#C9D4C6; } .footer-contact b{ display:block; color:#fff; font-size:13px; margin-bottom:7px; } .footer-contact p{ margin:0 0 6px; } .footer-contact a{ color:var(--sun); font-weight:800; } .footer-disclaimer{
         margin-top:18px; padding:14px 15px; background:rgba(255,255,255,.06);
         border:1px solid #2A4A36; font-size:12.5px; line-height:1.65; color:#C9D4C6;
       }
@@ -766,14 +766,14 @@
                 <h1>Krispy Kreme × Harry Potter — Donuts de Natal e Refreshers</h1>
               </span>
             </a>
-            <a class="slide" href="https://www.instagram.com/p/DgyVfhEy6CC/" target="_blank" rel="noopener" data-external>
+            <a class="slide" href="#produto/engov-go">
               <img src="assets/engov-go-principal.png" alt="Embalagens de Engov Go sabor Tropical Ice e Tutti-Frutti Ice" />
               <span class="cap">
                 <span class="kick">Lançamento</span>
                 <h2>Engov Go — Pré-drink mastigável (Tropical Ice e Tutti-Frutti Ice)</h2>
               </span>
             </a>
-            <a class="slide" href="https://www.instagram.com/p/DgsfifnSOlS/" target="_blank" rel="noopener" data-external>
+            <a class="slide" href="#produto/lacta-biscoff">
               <img src="assets/lacta-biscoff-principal.png" alt="Lacta × Lotus Biscoff — Laka Biscoff e Lacta ao Leite Biscoff" />
               <span class="cap">
                 <span class="kick">Lançamento</span>
@@ -1162,7 +1162,7 @@
               <a href="#aviso" data-open-aviso>Como funciona / Aviso importante</a>
             </div>
           </div>
-          <div class="footer-disclaimer" role="note">
+          <div class="footer-contact"><b>Fale Conosco</b><p>Tem alguma dúvida, sugestão de pauta ou correção para enviar à nossa equipe? Também estamos abertos para receber releases, informações sobre campanhas e propostas de parceria.</p><p>Entre em contato pelo e-mail: <a href="mailto:thishopbr@gmail.com">thishopbr@gmail.com</a></p></div><div class="footer-disclaimer" role="note">
             <b>Aviso:</b> Nosso papel é exclusivamente indicar as melhores oportunidades. Não comercializamos nem enviamos produtos; todo o processo de compra e entrega é feito diretamente pelas plataformas parceiras. <a href="#aviso" data-open-aviso>Leia o aviso completo →</a>
           </div>
           <div class="legal">
@@ -1240,7 +1240,7 @@
           PRODUCTS[p.id] = p;
           PRODUCT_LINKS[p.id] = { insta: p.instaLink || null, buy: p.buyLink || null };
         });
-        var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews.slice(0, 6)); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights(manualHighlights.length ? manualHighlights : allNews.slice(6)); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }), '#achadinhos .hgrid');
+        (data.products || []).sort(function(a, b){ var oa = (a.order == null ? 999 : a.order), ob = (b.order == null ? 999 : b.order); return oa - ob; }); var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews.slice(0, 6)); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights(manualHighlights.length ? manualHighlights : allNews.slice(6)); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }), '#achadinhos .hgrid');
         applySiteTexts(SITE);
         init();
       }).catch(function(err){
@@ -1659,8 +1659,8 @@
         }
 
         // ---------- Cards flutuantes: promoção / comparativo ----------
-        var promoWrap = document.getElementById('promoWrap');
-        var promoCards = promoWrap ? Array.prototype.slice.call(promoWrap.querySelectorAll('[data-promo-card]')) : [];
+        var promoWrap = document.getElementById('promoWrap'); function offerCard(id){ var p = PRODUCTS[id]; if(!p) return null; var c = document.createElement('article'); c.className = 'promo-card'; c.setAttribute('data-promo-card', 'oferta-' + id); c.innerHTML = OFFER_HTML.replace('{IMG}', p.img).replace('{NAME}', p.short).replace('{PRICE}', p.price).replace('{BUY}', PRODUCT_LINKS[id] ? PRODUCT_LINKS[id].buy : ''); return c; } var OFFER_HTML = '<button type="button" class="promo-close" data-close-promo aria-label="Fechar card">&times;</button><div class="promo-media"><img src="{IMG}" alt=""></div><div class="promo-body"><span class="promo-badge">Oferta</span><h3>{NAME}</h3><div class="promo-price">{PRICE}</div><div class="promo-actions"><a class="btn" href="{BUY}" target="_blank" rel="noopener">Comprar</a></div></div>';
+        ['redroadr11','kabumk800','galaxys25','philco-pac12000qf5','electrolux-sp12f','midea-mph12crv1','hisense-ap12cwbrnps01'].forEach(function(id, i){ var c = offerCard(id); if(!c) return; promoWrap.insertBefore(c, promoWrap.querySelector('.promo-dots')); var d = document.createElement('button'); d.type = 'button'; d.setAttribute('data-promo-dot', String(2 + i)); d.setAttribute('aria-label', 'Oferta ' + (i + 1) + ': ' + PRODUCTS[id].short); promoWrap.querySelector('.promo-dots').appendChild(d); }); var promoCards = promoWrap ? Array.prototype.slice.call(promoWrap.querySelectorAll('[data-promo-card]')) : [];
         var promoDots = promoWrap ? Array.prototype.slice.call(promoWrap.querySelectorAll('[data-promo-dot]')) : [];
         var promoIndex = 0, promoTimer = null, promoClosed = false;
         try { promoClosed = sessionStorage.getItem('thishop_promo_closed') === '1'; } catch (e) { promoClosed = false; }
@@ -1706,7 +1706,7 @@
               if (e.target.closest('a, button')) return;
               var kind = card.getAttribute('data-promo-card');
               if (kind === 'galaxy') openCompare('galaxy', true);
-              else if (kind === 'robos') openCompare('robos', true);
+              else if (kind === 'robos') openCompare('robos', true); else if (kind && kind.indexOf('oferta-') === 0) openProduct(kind.slice(7), true);
             });
           });
         }
