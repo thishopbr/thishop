@@ -23,12 +23,12 @@
       "video": null,
       "poster": null,
       "caption": "As 7 pelúcias dos Looney Tunes da nova coleção do Giraffas, todas com gancho para usar como chaveiro.",
-      "price": "Combo GiraKids a partir de R$ 39,90",
-      "priceNote": "Brinde avulso: R$ 29,90. Promoção dos restaurantes Giraffas — não há venda online por aqui.",
-      "noBuy": true,
+      "price": "R$ 17,16 a R$ 39,84",
+      "priceNote": "Na Shopee: R$ 17,16 a R$ 39,84. Nos restaurantes Giraffas, Combo GiraKids a partir de R$ 39,90; brinde avulso: R$ 29,90.",
+      "noBuy": false,
       "isPromo": false,
       "buyLabel": null,
-      "buyLink": null,
+      "buyLink": "https://s.shopee.com.br/7VIe4ntLMe",
       "instaLink": "https://www.instagram.com/p/DgrDC2ty5zJ/",
       "rowLink": "#produto/giraffas",
       "excerpt": "A nova coleção do Giraffas traz 7 pelúcias dos Looney Tunes para colecionar: Papa-Léguas, Wile E. Coyote, Patolino, Frajola, Pernalonga, Piu-Piu e Taz — todas com gancho para usar como chaveiro. Combo GiraKids: a partir de R$ 39,90. Brinde avulso: R$ 29,90.",
@@ -72,7 +72,7 @@
         },
         {
           "label": "Onde conseguir",
-          "value": "Nos restaurantes Giraffas"
+          "value": "Nos restaurantes Giraffas e na Shopee"
         },
         {
           "label": "Post no Instagram",
@@ -83,17 +83,17 @@
         "Informações do post do Thiago no Instagram, de 8 de dezembro de 2026: os 7 personagens da coleção, o formato de chaveiro e os preços do Combo GiraKids e do brinde avulso."
       ],
       "cmpSub": null,
-      "stickyText": "Combo GiraKids a partir de R$ 39,90 · Brinde avulso R$ 29,90",
+      "stickyText": "R$ 17,16 a R$ 39,84 na Shopee",
       "trustList": [
-        "A coleção está disponível nos restaurantes Giraffas — não há venda online por aqui",
+        "A coleção também está à venda na Shopee: R$ 17,16 a R$ 39,84",
         "Combo GiraKids: a partir de R$ 39,90",
         "Brinde avulso: R$ 29,90",
         "Veja todos os detalhes no post do Instagram"
       ],
-      "disclaimerNote": "Este conteúdo é apenas uma indicação — a coleção é uma promoção dos restaurantes Giraffas, sem venda online por aqui.",
+      "disclaimerNote": "Este conteúdo é apenas uma indicação — a coleção é uma promoção dos restaurantes Giraffas, também à venda na Shopee.",
       "howTitleText": "Como conseguir",
       "howHtml": "<p>1. Vá a um restaurante <b>Giraffas</b>.<br />2. Peça o <b>Combo GiraKids</b> — a partir de <b>R$ 39,90</b> — para garantir a sua pelúcia, ou leve o <b>brinde avulso</b> por <b>R$ 29,90</b>.<br />3. Escolha o seu personagem entre os 7 da coleção.</p><p style=\"font-size:13px\">São 7 pelúcias para colecionar, todas com gancho para usar como chaveiro.</p>",
-      "howNoteText": "Promoção nos restaurantes Giraffas — sem venda online por aqui",
+      "howNoteText": "Promoção nos restaurantes Giraffas — também à venda na Shopee",
       "noBuyHeadline": null
     },
     {
