@@ -1608,8 +1608,8 @@
           var isCocaFeed = box.querySelector('[data-prod="cocanatal"]');
           var isPinsFeed = box.querySelector('[data-prod="pinsfestval"]');
           var isGiraffasFeed = box.querySelector('[data-prod="giraffas"]');
-          var iskohll-adventoFeed = box.querySelector('[data-prod="kohll-advento"]');
-          var n=document.createElement('span'); n.className='buy-note'; n.textContent= isCocaFeed ? 'Brinde da promoção — o botão leva só para consultar as lojas participantes' : (isPinsFeed ? 'Venda só nas lojas físicas do Festval — sem venda online' : (isGiraffasFeed ? 'Promoção nos restaurantes Giraffas — sem venda online por aqui' : (iskohll-adventoFeed ? 'Assista ao reel completo no Instagram' : 'Este conteúdo é apenas uma indicação')));
+          var isKohllFeed = box.querySelector('[data-prod="kohll-advento"]');
+          var n=document.createElement('span'); n.className='buy-note'; n.textContent= isCocaFeed ? 'Brinde da promoção — o botão leva só para consultar as lojas participantes' : (isPinsFeed ? 'Venda só nas lojas físicas do Festval — sem venda online' : (isGiraffasFeed ? 'Promoção nos restaurantes Giraffas — sem venda online por aqui' : (isKohllFeed ? 'Assista ao reel completo no Instagram' : 'Este conteúdo é apenas uma indicação')));
           box.after(n);
         });
         document.querySelectorAll('.ficha .factions').forEach(function(box){
