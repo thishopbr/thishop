@@ -888,7 +888,7 @@
   },
   {
    "id": "kabumk800",
-   "order": 21,
+   "order": 18.05,
    "name": "Robô Aspirador Kabum Smart K800 Pro 13.000 Pa — Preto 127 V",
    "short": "Kabum Smart K800 Pro",
    "title": "Robô Aspirador Kabum Smart K800 Pro: 13.000 Pa e base automática",
@@ -1001,7 +1001,7 @@
   },
   {
    "id": "redroadr11",
-   "order": 22,
+   "order": 18.18,
    "name": "Robô Aspirador Redroad R11 20.000 Pa — 3 em 1, App e Voz",
    "short": "Redroad R11",
    "title": "Robô Aspirador Redroad R11: 20.000 Pa, 3 em 1, app e voz",
@@ -1306,7 +1306,7 @@
   },
   {
    "id": "philco-pac12000qf5",
-   "order": 23,
+   "order": 18.11,
    "name": "Ar-Condicionado Portátil 12000 BTUs Philco Quente/Frio PAC12000QF5",
    "short": "Philco PAC12000QF5 — 12000 BTUs Quente/Frio",
    "title": "Ar-Condicionado Portátil 12000 BTUs Philco Quente/Frio PAC12000QF5",
@@ -1428,7 +1428,7 @@
   },
   {
    "id": "electrolux-sp12f",
-   "order": 24,
+   "order": 18.19,
    "name": "Ar-Condicionado Portátil 12000 BTUs Electrolux Frio com Wi-Fi SP12F",
    "short": "Electrolux SP12F — 12000 BTUs Frio com Wi-Fi",
    "title": "Ar-Condicionado Portátil 12000 BTUs Electrolux Frio com Wi-Fi SP12F",
@@ -1807,7 +1807,7 @@
   },
   {
    "id": "midea-mph12crv1",
-   "order": 25,
+   "order": 18.21,
    "name": "Ar Condicionado Portátil Springer Midea 12.000 Btus Frio MPH-12CRV1",
    "short": "Springer Midea MPH-12CRV1 — 12000 BTUs Frio",
    "title": "Ar Condicionado Portátil Springer Midea 12.000 Btus Frio MPH-12CRV1",
@@ -1925,7 +1925,7 @@
   },
   {
    "id": "hisense-ap12cwbrnps01",
-   "order": 26,
+   "order": 18.02,
    "name": "Ar-Condicionado Portátil Wi-Fi Hisense AP-12CWBRNPS01, 12.000 BTUs, Frio, 127V",
    "short": "Hisense AP-12CWBRNPS01 — 12000 BTUs Frio com Wi-Fi",
    "title": "Ar-Condicionado Portátil Wi-Fi Hisense AP-12CWBRNPS01, 12.000 BTUs, Frio, 127V",
@@ -3420,7 +3420,7 @@
   },
   {
    "id": "ventilador-britania-bvt450",
-   "order": 18.1,
+   "order": 18.17,
    "name": "Ventilador de Coluna Britânia BVT450 Maxx Force 160 W — Preto 220 V",
    "short": "Britânia BVT450 Maxx Force",
    "title": "Ventilador de coluna Britânia BVT450: 160 W e hélice de 6 pás",
@@ -3630,7 +3630,7 @@
   },
   {
    "id": "ventilador-britania-bvt400",
-   "order": 18.05,
+   "order": 18.07,
    "name": "Ventilador Britânia Maxx Force BVT400 Mesa e Parede 150 W — 6 pás 40 cm",
    "short": "Britânia BVT400 Maxx Force",
    "title": "Ventilador Britânia BVT400: 150 W, hélice de 40 cm, mesa e parede",
@@ -3734,7 +3734,7 @@
   },
   {
    "id": "ventilador-britania-bvt301",
-   "order": 18.06,
+   "order": 18.16,
    "name": "Ventilador Britânia Maxx Force BVT301 60 W — 30 cm, 6 pás, preto",
    "short": "Britânia BVT301 Maxx Force",
    "title": "Ventilador Britânia BVT301: 60 W, 30 cm, mesa e parede",
@@ -4029,6 +4029,810 @@
     "lancamentos",
     "colecionaveis"
    ]
+  },
+  {
+   "id": "fini-tubes-pink-lemonade",
+   "order": 18.01,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Fini Tubes Desenrola Pink Lemonade 80 g",
+   "short": "Fini Tubes Pink Lemonade",
+   "title": "Fini Tubes Pink Lemonade 80 g: azedinho e refrescante",
+   "cat": "Doces e balas",
+   "catLabel": "Doces e balas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/fini-tubes-pink-lemonade-45.jpg",
+   "alt": "Embalagem do Fini Tubes Desenrola sabor pink lemonade, 80 g",
+   "thumbAlt": "Embalagem do Fini Tubes Desenrola sabor pink lemonade, 80 g",
+   "video": null,
+   "poster": null,
+   "caption": "Regaliz em tiras sabor pink lemonade, azedinho e refrescante, em embalagem de 80 g.",
+   "price": "R$ 7,77",
+   "priceNote": "R$ 7,77 na loja oficial FiniStore. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/7pvVoMql2O",
+   "instaLink": null,
+   "rowLink": "#produto/fini-tubes-pink-lemonade",
+   "excerpt": "Regaliz em tiras sabor pink lemonade, azedinho e refrescante, em embalagem de 80 g.",
+   "lead": "O Tubes Desenrola Pink Lemonade é o regaliz em tiras da Fini com sabor de limonada rosa: azedinho, refrescante e feito para desenrolar e esticar.",
+   "about": [
+    "Embalagem de 80 g da loja oficial FiniStore, com nota 4,9 em 338 avaliações."
+   ],
+   "high": [
+    "Sabor pink lemonade, azedinho e refrescante",
+    "Tiras para desenrolar e esticar",
+    "Embalagem de 80 g",
+    "Loja oficial FiniStore, nota 4,9 (338 avaliações)"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Fini Tubes Desenrola Pink Lemonade"
+    },
+    {
+     "label": "Peso",
+     "value": "80 g"
+    },
+    {
+     "label": "Loja",
+     "value": "FiniStore (oficial)"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "moca-brigadeirao-3-passos",
+   "order": 18.03,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Moça Brigadeirão em 3 Passos 500 ml — Nestlé",
+   "short": "Moça Brigadeirão 3 Passos",
+   "title": "Moça Brigadeirão em 3 Passos 500 ml: pronto sem adicionar ingredientes",
+   "cat": "Sobremesas",
+   "catLabel": "Sobremesas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/moca-brigadeirao-3-passos-45.jpg",
+   "alt": "Embalagem do Moça Brigadeirão em 3 Passos, 500 ml",
+   "thumbAlt": "Embalagem do Moça Brigadeirão em 3 Passos, 500 ml",
+   "video": null,
+   "poster": null,
+   "caption": "Brigadeirão pronto para preparar: aquecer, colocar na forma e gelar. Rende 8 fatias.",
+   "price": "R$ 34,90",
+   "priceNote": "R$ 34,90 na loja Daki. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/AKcqmuveT8",
+   "instaLink": null,
+   "rowLink": "#produto/moca-brigadeirao-3-passos",
+   "excerpt": "Brigadeirão pronto para preparar: aquecer, colocar na forma e gelar. Rende 8 fatias.",
+   "lead": "O Moça Brigadeirão em 3 Passos já vem pronto para preparar, sem adicionar nenhum ingrediente: é só aquecer, colocar na forma e levar à geladeira.",
+   "about": [
+    "Embalagem de 500 ml que rende 8 fatias de 70 g, cremoso e com sabor intenso de chocolate."
+   ],
+   "high": [
+    "Pronto em 3 passos, sem adicionar ingredientes",
+    "Embalagem de 500 ml, rende 8 fatias",
+    "Cremoso, com sabor intenso de chocolate"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Moça Brigadeirão em 3 Passos"
+    },
+    {
+     "label": "Conteúdo",
+     "value": "500 ml"
+    },
+    {
+     "label": "Rendimento",
+     "value": "8 fatias de 70 g"
+    },
+    {
+     "label": "Loja",
+     "value": "Daki"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "fini-marsh-fondue",
+   "order": 18.04,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Fini Marsh Fondue Baunilha 80 g",
+   "short": "Fini Marsh Fondue",
+   "title": "Fini Marsh Fondue 80 g: marshmallow de baunilha para fondue",
+   "cat": "Doces e balas",
+   "catLabel": "Doces e balas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/fini-marsh-fondue-45.jpg",
+   "alt": "Embalagem do Fini Marsh Fondue sabor baunilha, 80 g",
+   "thumbAlt": "Embalagem do Fini Marsh Fondue sabor baunilha, 80 g",
+   "video": null,
+   "poster": null,
+   "caption": "Marshmallow de baunilha no tamanho ideal para fondue e bebidas quentes, 80 g.",
+   "price": "R$ 7,77",
+   "priceNote": "R$ 7,77 na loja oficial FiniStore. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/6AnHpNZ5HO",
+   "instaLink": null,
+   "rowLink": "#produto/fini-marsh-fondue",
+   "excerpt": "Marshmallow de baunilha no tamanho ideal para fondue e bebidas quentes, 80 g.",
+   "lead": "O Marsh Fondue da Fini é o marshmallow de baunilha no formato e tamanho ideais para mergulhar no fondue ou acompanhar bebidas quentes.",
+   "about": [
+    "Embalagem de 80 g da loja oficial FiniStore, com nota 5,0 em 503 avaliações."
+   ],
+   "high": [
+    "Sabor baunilha, tamanho ideal para fondue",
+    "Vai bem em bebidas quentes e receitas",
+    "Embalagem de 80 g",
+    "Loja oficial FiniStore, nota 5,0 (503 avaliações)"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Fini Marsh Fondue Baunilha"
+    },
+    {
+     "label": "Peso",
+     "value": "80 g"
+    },
+    {
+     "label": "Loja",
+     "value": "FiniStore (oficial)"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "moca-pudim-3-passos",
+   "order": 18.06,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Moça Pudim em 3 Passos 500 ml — Nestlé",
+   "short": "Moça Pudim 3 Passos",
+   "title": "Moça Pudim em 3 Passos 500 ml: pronto sem adicionar ingredientes",
+   "cat": "Sobremesas",
+   "catLabel": "Sobremesas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/moca-pudim-3-passos-45.jpg",
+   "alt": "Embalagem do Moça Pudim em 3 Passos, 500 ml",
+   "thumbAlt": "Embalagem do Moça Pudim em 3 Passos, 500 ml",
+   "video": null,
+   "poster": null,
+   "caption": "Pudim pronto para preparar: aquecer, colocar na forma e gelar. Rende 8 fatias.",
+   "price": "R$ 34,90",
+   "priceNote": "R$ 34,90 na loja Daki. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/2BH93krBy2",
+   "instaLink": null,
+   "rowLink": "#produto/moca-pudim-3-passos",
+   "excerpt": "Pudim pronto para preparar: aquecer, colocar na forma e gelar. Rende 8 fatias.",
+   "lead": "O Moça Pudim em 3 Passos já vem pronto para preparar, sem adicionar nenhum ingrediente: é só aquecer, colocar na forma e levar à geladeira.",
+   "about": [
+    "Embalagem de 500 ml que rende 8 fatias de 70 g, com o sabor tradicional de Leite Moça."
+   ],
+   "high": [
+    "Pronto em 3 passos, sem adicionar ingredientes",
+    "Embalagem de 500 ml, rende 8 fatias",
+    "Sabor tradicional de Leite Moça"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Moça Pudim em 3 Passos"
+    },
+    {
+     "label": "Conteúdo",
+     "value": "500 ml"
+    },
+    {
+     "label": "Rendimento",
+     "value": "8 fatias de 70 g"
+    },
+    {
+     "label": "Loja",
+     "value": "Daki"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "moocream-protein-avela",
+   "order": 18.08,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "MooCream Protein — Creme de Avelã com Cacau 250 g",
+   "short": "MooCream Protein Avelã",
+   "title": "MooCream Protein: creme de avelã com 20 g de proteína e zero açúcar",
+   "cat": "Doces e balas",
+   "catLabel": "Doces e balas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/moocream-protein-avela-45.jpg",
+   "alt": "Potes do creme proteico de avelã MooCream Protein",
+   "thumbAlt": "Potes do creme proteico de avelã MooCream Protein",
+   "video": null,
+   "poster": null,
+   "caption": "Creme proteico de avelã com cacau: 20 g de proteína por porção e zero adição de açúcar.",
+   "price": "R$ 71,18",
+   "priceNote": "R$ 71,18 na loja Mattos Distribuição. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/8po2zxSbzR",
+   "instaLink": null,
+   "rowLink": "#produto/moocream-protein-avela",
+   "excerpt": "Creme proteico de avelã com cacau: 20 g de proteína por porção e zero adição de açúcar.",
+   "lead": "O MooCream Protein é o creme de avelã com cacau da Barion pensado para quem treina: 20 g de proteína por porção, zero adição de açúcar e textura cremosa fácil de espalhar.",
+   "about": [
+    "Vai bem no café da manhã, no lanche, em receitas ou puro, direto da colher. Pote de 250 g."
+   ],
+   "high": [
+    "20 g de proteína por porção",
+    "Zero adição de açúcar",
+    "Avelã com cacau, textura cremosa",
+    "Pote de 250 g"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "MooCream Protein — Creme de Avelã com Cacau"
+    },
+    {
+     "label": "Peso",
+     "value": "250 g"
+    },
+    {
+     "label": "Loja",
+     "value": "Mattos Distribuição"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "cacau-show-copo-mickey",
+   "order": 18.09,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Cacau Show Copo Mickey Mouse com Bombons — Edição Natal",
+   "short": "Copo Mickey Cacau Show",
+   "title": "Cacau Show Copo Mickey Mouse com bombons de brigadeiro — Natal",
+   "cat": "Colecionáveis de Natal",
+   "catLabel": "Colecionáveis de Natal",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/cacau-show-copo-mickey-45.jpg",
+   "alt": "Copo temático do Mickey Mouse da Cacau Show com bombons, edição de Natal",
+   "thumbAlt": "Copo temático do Mickey Mouse da Cacau Show com bombons, edição de Natal",
+   "video": null,
+   "poster": null,
+   "caption": "Copo colecionável do Mickey Mouse com bombons ao leite sabor brigadeiro, edição de Natal.",
+   "price": "R$ 123,31 no Pix",
+   "priceNote": "R$ 123,31 no Pix (R$ 129,80) na loja Nostalgia Coleções. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/2qWpqjUJZW",
+   "instaLink": null,
+   "rowLink": "#produto/cacau-show-copo-mickey",
+   "excerpt": "Copo colecionável do Mickey Mouse com bombons ao leite sabor brigadeiro, edição de Natal.",
+   "lead": "Edição de Natal da Cacau Show: copo temático do Mickey Mouse acompanhado de bombons de chocolate ao leite sabor brigadeiro.",
+   "about": [
+    "Item colecionável para fãs da Disney, com nota 5,0 na loja Nostalgia Coleções."
+   ],
+   "high": [
+    "Copo colecionável Mickey Mouse",
+    "Bombons ao leite sabor brigadeiro",
+    "Edição especial de Natal",
+    "Nota 5,0 dos compradores"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Cacau Show Copo Mickey Mouse com Bombons"
+    },
+    {
+     "label": "Edição",
+     "value": "Natal"
+    },
+    {
+     "label": "Loja",
+     "value": "Nostalgia Coleções"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "moca-brigadeiro-lata",
+   "order": 18.1,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Moça Brigadeiro Lata 385 g — Nestlé Doceria",
+   "short": "Moça Brigadeiro Lata",
+   "title": "Moça Brigadeiro em lata 385 g: pronto para colher, recheio e cobertura",
+   "cat": "Sobremesas",
+   "catLabel": "Sobremesas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/moca-brigadeiro-lata-45.jpg",
+   "alt": "Lata do Moça Brigadeiro da linha Nestlé Doceria, 385 g",
+   "thumbAlt": "Lata do Moça Brigadeiro da linha Nestlé Doceria, 385 g",
+   "video": null,
+   "poster": null,
+   "caption": "Sobremesa sabor brigadeiro pronta para comer de colher ou usar como recheio e cobertura.",
+   "price": "R$ 28,49",
+   "priceNote": "R$ 28,49 na loja Nino_Shop. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/115BfjNbVQ",
+   "instaLink": null,
+   "rowLink": "#produto/moca-brigadeiro-lata",
+   "excerpt": "Sobremesa sabor brigadeiro pronta para comer de colher ou usar como recheio e cobertura.",
+   "lead": "Da linha Moça Doceria, o brigadeiro em lata já vem pronto: é só abrir e comer de colher, ou usar como recheio e cobertura de bolos, tortas e cupcakes.",
+   "about": [
+    "Lata de 385 g, com nota 4,9 em 570 avaliações na loja Nino_Shop."
+   ],
+   "high": [
+    "Pronto para consumir, direto da lata",
+    "Recheio e cobertura de bolos e doces",
+    "Lata de 385 g",
+    "Nota 4,9 (570 avaliações)"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Moça Brigadeiro — Nestlé Doceria"
+    },
+    {
+     "label": "Peso",
+     "value": "385 g"
+    },
+    {
+     "label": "Loja",
+     "value": "Nino_Shop"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "cacau-show-mickey-lata",
+   "order": 18.12,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Cacau Show Mickey e Minnie — Lata Colecionável de Natal com Mini Panetone",
+   "short": "Lata Mickey e Minnie Cacau Show",
+   "title": "Cacau Show lata Mickey ou Minnie com mini panetone — Natal",
+   "cat": "Colecionáveis de Natal",
+   "catLabel": "Colecionáveis de Natal",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/cacau-show-mickey-lata-45.jpg",
+   "alt": "Latas colecionáveis Mickey e Minnie da Cacau Show com mini panetone",
+   "thumbAlt": "Latas colecionáveis Mickey e Minnie da Cacau Show com mini panetone",
+   "video": null,
+   "poster": null,
+   "caption": "Mini panetone em lata colecionável no formato do Mickey ou da Minnie, edição de Natal.",
+   "price": "R$ 69,80",
+   "priceNote": "R$ 69,80 cada modelo, na loja Nostalgia Coleções. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/5LEApEELwL",
+   "instaLink": null,
+   "rowLink": "#produto/cacau-show-mickey-lata",
+   "excerpt": "Mini panetone em lata colecionável no formato do Mickey ou da Minnie, edição de Natal.",
+   "lead": "Edição de Natal da Cacau Show: mini panetone com gotas e cobertura de chocolate ao leite dentro de uma lata colecionável no formato do Mickey ou da Minnie — você escolhe o modelo.",
+   "about": [
+    "Nota 5,0 na loja Nostalgia Coleções."
+   ],
+   "high": [
+    "Lata colecionável em formato Mickey ou Minnie",
+    "Mini panetone com gotas de chocolate ao leite",
+    "Cobertura de chocolate ao leite",
+    "Edição especial de Natal"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Cacau Show Lata Mickey e Minnie com Mini Panetone"
+    },
+    {
+     "label": "Modelos",
+     "value": "Mickey ou Minnie"
+    },
+    {
+     "label": "Loja",
+     "value": "Nostalgia Coleções"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "bt21-lip-oil",
+   "order": 18.13,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "BT21 Lip Oil 4,5 ml + Chaveiro Exclusivo — Cia. Beauty",
+   "short": "BT21 Lip Oil",
+   "title": "BT21 Lip Oil com chaveiro do personagem — 7 sabores",
+   "cat": "Beleza",
+   "catLabel": "Beleza",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/bt21-lip-oil-45.jpg",
+   "alt": "Lip oils BT21 da Cia. Beauty com chaveiros dos personagens",
+   "thumbAlt": "Lip oils BT21 da Cia. Beauty com chaveiros dos personagens",
+   "video": null,
+   "poster": null,
+   "caption": "Lip oil BT21 com chaveiro exclusivo: 7 personagens e sabores, com D-pantenol e karité.",
+   "price": "R$ 51,99",
+   "priceNote": "R$ 51,99 (antes R$ 65,99) na loja Compre.Batom. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/1W1SGL7RgS",
+   "instaLink": null,
+   "rowLink": "#produto/bt21-lip-oil",
+   "excerpt": "Lip oil BT21 com chaveiro exclusivo: 7 personagens e sabores, com D-pantenol e karité.",
+   "lead": "O lip oil BT21 da Cia. Beauty vem com o chaveiro exclusivo do personagem e tem 7 opções de personagem e sabor: Chimmy (limão siciliano), Cooky (morango), Koya (pera), Mang (uva), RJ (laranja), Shooky (cereja) e Tata (maçã).",
+   "about": [
+    "Fórmula com D-pantenol, manteiga de karité e ácido hialurônico. Frasco de 4,5 ml, nota 5,0 em 87 avaliações."
+   ],
+   "high": [
+    "7 personagens e sabores",
+    "Chaveiro do personagem incluso",
+    "D-pantenol, manteiga de karité e ácido hialurônico",
+    "Nota 5,0 (87 avaliações)"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "BT21 Lip Oil — Cia. Beauty"
+    },
+    {
+     "label": "Conteúdo",
+     "value": "4,5 ml"
+    },
+    {
+     "label": "Loja",
+     "value": "Compre.Batom"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "loccitane-moca-pudim",
+   "order": 18.14,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "L'Occitane au Brésil × Nestlé Moça — Linha Pudim",
+   "short": "L'Occitane × Moça Pudim",
+   "title": "L'Occitane au Brésil × Moça Pudim: spray, hidratante e sabonete líquido",
+   "cat": "Beleza",
+   "catLabel": "Beleza",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/loccitane-moca-pudim-45.jpg",
+   "alt": "Produtos da linha Pudim L'Occitane au Brésil com Nestlé Moça",
+   "thumbAlt": "Produtos da linha Pudim L'Occitane au Brésil com Nestlé Moça",
+   "video": null,
+   "poster": null,
+   "caption": "Linha Compotas Corporais Pudim: caramelo cremoso, leite condensado e baunilha.",
+   "price": "a partir de R$ 75,90",
+   "priceNote": "Spray perfumado 100 ml R$ 123,41 no Pix, hidratante 200 ml R$ 104,41 no Pix e sabonete líquido R$ 75,90, na loja Aura Provence. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/qllSnmn84",
+   "instaLink": null,
+   "rowLink": "#produto/loccitane-moca-pudim",
+   "excerpt": "Linha Compotas Corporais Pudim: caramelo cremoso, leite condensado e baunilha.",
+   "lead": "A linha Compotas Corporais Pudim junta a L'Occitane au Brésil com a Nestlé Moça numa fragrância de sobremesa: caramelo cremoso, leite condensado e baunilha.",
+   "about": [
+    "No anúncio: spray perfumado de 100 ml, hidratante corporal de 200 ml e sabonete líquido. Nota 5,0 em 22 avaliações."
+   ],
+   "high": [
+    "Fragrância de caramelo, leite condensado e baunilha",
+    "Spray perfumado 100 ml",
+    "Hidratante corporal 200 ml",
+    "Sabonete líquido"
+   ],
+   "specs": [
+    {
+     "label": "Linha",
+     "value": "Compotas Corporais Pudim — L'Occitane au Brésil × Nestlé Moça"
+    },
+    {
+     "label": "Loja",
+     "value": "Aura Provence"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "fini-marshmallow-cafe-caramelo",
+   "order": 18.15,
+   "inNews": false,
+   "inHighlights": false,
+   "name": "Marshmallow Recheado Fini Café e Caramelo 70 g",
+   "short": "Fini Marshmallow Café e Caramelo",
+   "title": "Fini Marshmallow Recheado Café e Caramelo 70 g",
+   "cat": "Doces e balas",
+   "catLabel": "Doces e balas",
+   "catClass": "bas",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "categories": [
+    "achadinhos"
+   ],
+   "date": "11 de dez. de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": null,
+   "launch": null,
+   "stat": "Achadinho",
+   "img": "assets/fini-marshmallow-cafe-caramelo-45.jpg",
+   "alt": "Pacotes do marshmallow recheado Fini sabores café e caramelo, 70 g",
+   "thumbAlt": "Pacotes do marshmallow recheado Fini sabores café e caramelo, 70 g",
+   "video": null,
+   "poster": null,
+   "caption": "Marshmallow em formato torção com recheio cremoso de café ou caramelo, 70 g.",
+   "price": "R$ 14,99",
+   "priceNote": "Café ou caramelo R$ 14,99 cada; um de cada R$ 21,99, na loja Empório da Tita. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": "https://s.shopee.com.br/AKcqlxkhPZ",
+   "instaLink": null,
+   "rowLink": "#produto/fini-marshmallow-cafe-caramelo",
+   "excerpt": "Marshmallow em formato torção com recheio cremoso de café ou caramelo, 70 g.",
+   "lead": "Da linha Fini Marshmallows Recheados, os sabores café e caramelo vêm em formato torção com recheio cremoso, em embalagem de 70 g.",
+   "about": [
+    "Dá para escolher um sabor ou o kit com um de cada. Nota 4,8 na loja Empório da Tita."
+   ],
+   "high": [
+    "Recheio cremoso de café ou caramelo",
+    "Formato torção, embalagem de 70 g",
+    "Opção kit com um de cada"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Marshmallow Recheado Fini Café e Caramelo"
+    },
+    {
+     "label": "Peso",
+     "value": "70 g"
+    },
+    {
+     "label": "Loja",
+     "value": "Empório da Tita"
+    }
+   ],
+   "sources": [
+    "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+   ],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
   }
  ]
 }
