@@ -644,7 +644,7 @@
       .deal-price small{ font-size:11px; font-weight:700; color:var(--ink-faint); }
       .deal-actions{ display:flex; gap:7px; margin-top:8px; flex-wrap:wrap; }
       .deal-actions .btn{ padding:7px 12px; min-height:32px; font-size:12.5px; }
-      .deal-dots{ display:none; }
+      .deal-dots{ display:none; } /* Limites de exibição: Comparativos no máximo 6 e Ofertas no máximo 10 cards */ #comparativo .cmp-card:nth-of-type(n+7){ display:none; } #dealCarousel .deal-card:nth-of-type(n+11){ display:none !important; } #dealCarousel .deal-dots button:nth-child(n+11){ display:none; }
       .deal-dots button{
         width:9px; height:9px; min-height:9px; border-radius:50%;
         border:1px solid rgba(20,46,31,.45); background:#fff; padding:0; cursor:pointer;
@@ -1197,7 +1197,7 @@
         });
         ul.innerHTML = html;
         var countEl = document.querySelector('.sec-label .count');
-        if (countEl && countEl.firstChild) countEl.firstChild.nodeValue = String(list.length);
+        if (countEl && countEl.firstChild) countEl.firstChild.nodeValue = String(Math.min(8, list.length));
       }
       function newsTime(p){ var s = String(p.newsDate || p.date || ''); var m = s.match(/(\d{1,2})\s+de\s+([a-zç]+)\.?\s+de\s+(\d{4})/i); var months = {jan:0, janeiro:0, fev:1, fevereiro:1, mar:2, 'março':2, abr:3, abril:3, mai:4, maio:4, jun:5, junho:5, jul:6, julho:6, ago:7, agosto:7, set:8, setembro:8, out:9, outubro:9, nov:10, novembro:10, dez:11, dezembro:11}; if(m){ var mo = months[m[2].toLowerCase().replace('.', '')]; if(mo != null) return new Date(+m[3], mo, +m[1]).getTime(); } var m2 = s.match(/([a-zç]+)\.?\s+de\s+(\d{4})/i); if(m2){ var mo2 = months[m2[1].toLowerCase().replace('.', '')]; if(mo2 != null) return new Date(+m2[2], mo2, 1).getTime(); } return 0; } function normCat(s){ return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); } function hasCat(p, k){ var v = []; if(p.catKey !== undefined) v = v.concat(p.catKey); if(p.newsCatKey !== undefined) v = v.concat(p.newsCatKey); if(p.categories !== undefined) v = v.concat(p.categories); for(var i = 0; i < v.length; i++){ if(normCat(v[i]) === k) return true; } return false; } function renderHighlights(list, sel){ var box = document.querySelector(sel || '#destaques .hgrid'); if(!box) return; var html = ''; list.forEach(function(p){ var href = p.instaLink || p.rowLink || ('#produto/' + p.id); var ext = (href.charAt(0) !== '#') ? ' target="_blank" rel="noopener"' : ''; html += '<a class="hcard" href="' + escHtml(href) + '"' + ext + '><img src="' + escHtml(p.img || '') + '" alt="' + escHtml(p.thumbAlt || p.alt || '') + '" loading="lazy"><h3>' + escHtml(p.title || '') + '</h3></a>'; }); box.innerHTML = html; } function applySiteTexts(site){
         if(!site) return;
@@ -1233,7 +1233,7 @@
           PRODUCTS[p.id] = p;
           PRODUCT_LINKS[p.id] = { insta: p.instaLink || null, buy: p.buyLink || null };
         });
-        (data.products || []).sort(function(a, b){ var oa = (a.order == null ? 999 : a.order), ob = (b.order == null ? 999 : b.order); return oa - ob; }); var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews.slice(0, 6)); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights(manualHighlights.length ? manualHighlights : allNews.slice(6)); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }), '#achadinhos .hgrid');
+        (data.products || []).sort(function(a, b){ var oa = (a.order == null ? 999 : a.order), ob = (b.order == null ? 999 : b.order); return oa - ob; }); var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights((manualHighlights.length ? manualHighlights : allNews.slice(8)).slice(0, 16)); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }).slice(0, 16), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }).slice(0, 12), '#achadinhos .hgrid');
         applySiteTexts(SITE);
         init();
       }).catch(function(err){
@@ -1241,7 +1241,7 @@
         var ul = document.getElementById('newsList');
         if (ul) ul.innerHTML = '<li><p class="exc">Não foi possível carregar os produtos. Tente recarregar a página.</p></li>';
       });
-      function init(){
+      function init(){ /* Limites de exibição: Comparativos no máximo 6 e Ofertas no máximo 10 cards (remove o excedente antes dos carrosséis) */ Array.prototype.slice.call(document.querySelectorAll('#comparativo .cmp-card')).slice(6).forEach(function(card){ card.remove(); }); Array.prototype.slice.call(document.querySelectorAll('#dealCarousel .deal-card')).slice(10).forEach(function(card){ card.remove(); }); Array.prototype.slice.call(document.querySelectorAll('#dealCarousel .deal-dots button')).slice(10).forEach(function(dot){ dot.remove(); });
 
         // ---------- Carrossel de destaques ----------
         var slides = Array.prototype.slice.call(document.querySelectorAll('.hero .slide'));
@@ -1276,13 +1276,13 @@
           items.forEach(function (li) {
             var okCat = filter === 'all' || li.getAttribute('data-cat') === filter;
             var okQ = !query || li.textContent.toLowerCase().indexOf(query) !== -1;
-            var show = okCat && okQ;
+            var show = okCat && okQ && visible < 8;
             li.hidden = !show;
             if (show) visible++;
           });
           empty.classList.toggle('show', visible === 0);
         }
-        function setFilter(f) {
+        apply();  function setFilter(f) {
           filter = f;
           tabs.forEach(function (t) { t.setAttribute('aria-pressed', String(t.getAttribute('data-filter') === f)); });
           apply();
