@@ -1,6 +1,100 @@
 {
  "products": [
   {
+   "id": "casa-suica-havanna",
+   "order": -3,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Casa Suíça × Havanna — Mini Panettone Dulce de Leche 130 g",
+   "short": "Mini Panettone Casa Suíça × Havanna",
+   "title": "Casa Suíça e Havanna lançam mini panettone de doce de leite para o Natal",
+   "cat": "Lançamento / Colecionável",
+   "catLabel": "Lançamento / Colecionável",
+   "catClass": "col",
+   "newsCatClass": "col",
+   "catKey": "colecionaveis",
+   "newsCatKey": "colecionaveis",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "11 de dezembro de 2026",
+   "newsDate": "11 de dez. de 2026",
+   "postLabel": "Post no Instagram: 11 de dezembro de 2026",
+   "launch": "Natal de 2026",
+   "stat": "Instagram",
+   "img": "assets/casa-suica-havanna-45.jpg",
+   "alt": "Arte da caixa vermelha e amarela do Mini Panettone Dulce de Leche Casa Suíça × Havanna, de 130 g, em cenário de Natal",
+   "thumbAlt": "Arte do Mini Panettone Dulce de Leche Casa Suíça × Havanna",
+   "video": null,
+   "poster": null,
+   "caption": "A caixinha vermelha e amarela do mini panettone de doce de leite da parceria Casa Suíça × Havanna.",
+   "price": "R$ 22,90 a R$ 25,90",
+   "priceNote": "Preços vistos entre R$ 22,90 e R$ 25,90 em supermercados, conferidos em 11 de dezembro de 2026. O valor pode variar por loja.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg0TK8hhuhf/",
+   "rowLink": "#produto/casa-suica-havanna",
+   "excerpt": "A Casa Suíça se juntou à Havanna num mini panettone de 130 g recheado com o clássico doce de leite argentino. Massa fofinha, recheio generoso e tamanho ideal para presentear neste Natal.",
+   "lead": "Dois clássicos do fim de ano na mesma caixinha: a Casa Suíça, marca do Grupo Marilan, se uniu à argentina Havanna para lançar um mini panettone recheado com doce de leite.",
+   "about": [
+    "O Mini Panettone Dulce de Leche tem 130 g — formato individual, pensado para presentear ou para aquela pausa de Natal sem precisar abrir um panettone inteiro. Por dentro, a massa macia tradicional da Casa Suíça vem recheada com o doce de leite que fez a fama da Havanna, em quantidade generosa: ao partir, o recheio escorre.",
+    "A edição especial de Natal de 2026 chega aos supermercados de todo o Brasil e às lojas de fábrica do Grupo Marilan em São Paulo. Nos mercados, o preço tem sido visto entre R$ 22,90 e R$ 25,90, variando conforme a loja.",
+    "Quem já provou aprovou: a massa é fofinha e úmida, e o equilíbrio entre panettone e recheio surpreende desde a primeira mordida. Para quem coleciona os lançamentos gastronômicos de fim de ano, é parada obrigatória — e some rápido da gôndola."
+   ],
+   "high": [
+    "Parceria Casa Suíça (Grupo Marilan) × Havanna",
+    "Mini panettone individual de 130 g",
+    "Recheio do clássico doce de leite argentino Havanna",
+    "Massa macia e úmida, bem recheado",
+    "Preços vistos entre R$ 22,90 e R$ 25,90"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Mini Panettone Dulce de Leche Casa Suíça × Havanna"
+    },
+    {
+     "label": "Peso",
+     "value": "130 g"
+    },
+    {
+     "label": "Recheio",
+     "value": "Doce de leite Havanna"
+    },
+    {
+     "label": "Preço visto",
+     "value": "Entre R$ 22,90 e R$ 25,90, conforme a loja"
+    },
+    {
+     "label": "Onde encontrar",
+     "value": "Supermercados de todo o Brasil e lojas de fábrica do Grupo Marilan em São Paulo"
+    },
+    {
+     "label": "Edição",
+     "value": "Especial de Natal 2026, por tempo limitado"
+    }
+   ],
+   "sources": [
+    "Informações do lançamento Casa Suíça × Havanna conferidas em 11 de dezembro de 2026: mini panettone de 130 g com doce de leite, distribuição em supermercados de todo o Brasil e preços vistos entre R$ 22,90 e R$ 25,90."
+   ],
+   "cmpSub": null,
+   "stickyText": "Entre R$ 22,90 e R$ 25,90 nos supermercados",
+   "trustList": [
+    "Mini panettone de 130 g bem recheado",
+    "Doce de leite clássico da Havanna",
+    "Edição especial de Natal 2026",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O mini panettone está chegando aos <b>supermercados de todo o Brasil</b> e às <b>lojas de fábrica do Grupo Marilan em São Paulo</b>, com preços vistos entre <b>R$ 22,90 e R$ 25,90</b>.</p><p>É uma <b>edição especial de Natal</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Natal 2026, enquanto durarem os estoques.",
+   "noBuyHeadline": "Nos supermercados, entre R$ 22,90 e R$ 25,90"
+  },
+  {
    "id": "starbucks-bearista-natal",
    "order": -2,
    "inNews": true,
@@ -2523,7 +2617,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>A coleção foi anunciada em <b>10 de dezembro de 2026</b>. <b>Preço e disponibilidade no Brasil ainda não foram confirmados</b> nas fontes.</p><p>O destaque é o copo verde-água com tampa em domo e um diorama em miniatura de pista de corrida com um carrinho Hot Wheels.</p>",
    "howNoteText": "Preço e disponibilidade no Brasil ainda não foram confirmados.",
-   "noBuyHeadline": "Preço ainda não divulgado"
+   "noBuyHeadline": "Preço ainda não divulgado",
+   "inHighlights": true
   },
   {
    "id": "tres-coracoes-hp",
