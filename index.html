@@ -735,11 +735,11 @@
       <nav class="mainnav" aria-label="Seções do site">
         <ul>
           <li><a class="home" href="#" aria-label="Início"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></a></li>
-          <li><a href="#noticias" data-navfilter="lancamentos"><span class="c-lanc">Lançamentos</span><span class="caret">▸</span></a></li>
-          <li><a href="#colecionaveis"><span class="c-col">Colecionáveis</span><span class="caret">▸</span></a></li>
-          <li><a href="#achadinhos"><span class="c-ach">Achadinhos</span><span class="caret">▸</span></a></li>
+          <li><a href="#categoria/lancamentos"><span class="c-lanc">Lançamentos</span><span class="caret">▸</span></a></li>
+          <li><a href="#categoria/colecionaveis"><span class="c-col">Colecionáveis</span><span class="caret">▸</span></a></li>
+          <li><a href="#categoria/achadinhos"><span class="c-ach">Achadinhos</span><span class="caret">▸</span></a></li>
           
-          <li><a href="#ofertas">Ofertas<span class="caret">▸</span></a></li>
+          <li><a href="#categoria/ofertas">Ofertas<span class="caret">▸</span></a></li>
           <li><a href="#comparativo">Comparativos</a></li>
           <li><a href="#seguir">Redes sociais</a></li>
         </ul>
@@ -749,10 +749,10 @@
       <div class="subnav" aria-label="Veja também">
         <span class="see">Veja Também</span>
         <a href="#ofertas">Guias de Compra</a>
-        <a href="#ofertas">Ofertas</a>
+        <a href="#categoria/ofertas">Ofertas</a>
         <a href="#ofertas">Preços</a>
         <a href="#videos">Destaques no Instagram</a>
-        <a href="#destaques">Destaques</a>
+        <a href="#categoria/destaques">Destaques</a>
         
       </div>
 
@@ -1078,6 +1078,13 @@
         </section>
       </div>
 
+      <!-- Página da categoria (todos os produtos, sem limite) -->
+      <section class="product-page" id="categoryPage" hidden aria-labelledby="catTitle">
+        <button type="button" class="pp-back" id="catBack">← Voltar para a página inicial</button>
+        <div class="sec-label"><h2 id="catTitle"></h2></div>
+        <section class="highlights"><div class="hgrid" id="catGrid"></div></section>
+      </section>
+
       <!-- Página do produto -->
       <section class="product-page" id="productPage" hidden aria-labelledby="ppTitle">
         <button type="button" class="pp-back" id="ppBack">← Voltar para todos os produtos</button>
@@ -1239,8 +1246,8 @@
               <b>Seções</b>
               <a href="#noticias">Últimas novidades</a>
               <a href="#videos">Posts em destaque</a>
-              <a href="#ofertas">Ofertas</a>
-              <a href="#destaques">Destaques</a>
+              <a href="#categoria/ofertas">Ofertas</a>
+              <a href="#categoria/destaques">Destaques</a>
             </div>
             <div>
               <b>Redes</b>
@@ -1249,8 +1256,8 @@
             </div>
             <div>
               <b>Comprar</b>
-              <a href="#ofertas">Ofertas &amp; onde comprar</a>
-              <a href="#achadinhos">Achadinhos em destaque</a>
+              <a href="#categoria/ofertas">Ofertas &amp; onde comprar</a>
+              <a href="#categoria/achadinhos">Achadinhos em destaque</a>
               <a href="#aviso" data-open-aviso>Como funciona / Aviso importante</a>
             </div>
           </div>
@@ -1517,29 +1524,73 @@
           document.title = (isPromo || noBuy) ? (p.name + ' | ThiShop') : (p.name + ' — Comprar | ThiShop'); var _metaDesc=document.querySelector('meta[name="description"]'); if(_metaDesc){var _descText=p.name+' — '+(p.excerpt||p.lead||'');_metaDesc.setAttribute('content',_descText.length>160?_descText.slice(0,157)+'...':_descText);}
           document.getElementById('comparePage').hidden = true; document.getElementById('stickyCompare').classList.remove('show'); currentCompare = null;
           var avEl0 = document.getElementById('avisoPage'); if (avEl0) avEl0.hidden = true; currentAviso = false;
-          innerEl.hidden = true; pageEl.hidden = false; stickyEl.classList.add('show');
+          innerEl.hidden = true; pageEl.hidden = false; stickyEl.classList.add('show'); document.getElementById('categoryPage').hidden = true;
           window.scrollTo(0,0);
           if(push !== false){ try{ history.pushState({prod:id}, '', '#produto/' + id); }catch(e){ location.hash = 'produto/' + id; } }
         }
         function closeProduct(push){
           currentProd = null;
-          pageEl.hidden = true; stickyEl.classList.remove('show'); innerEl.hidden = false;
+          pageEl.hidden = true; stickyEl.classList.remove('show'); innerEl.hidden = false; document.getElementById('categoryPage').hidden = true; currentCat = null;
           var avEl1 = document.getElementById('avisoPage'); if (avEl1) avEl1.hidden = true; currentAviso = false;
           document.getElementById('comparePage').hidden = true; document.getElementById('stickyCompare').classList.remove('show'); currentCompare = null;
           document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos'; var _metaDesc=document.querySelector('meta[name="description"]'); if(_metaDesc)_metaDesc.setAttribute('content','ThiShop (thishop.com.br): Todas as novidades e lançamentos de mercado em um único lugar — Burger King × Angry Birds 3, Fini Marsh Mix Sonhos, chaveiros Baly, Monster Aloha POG, Starbucks × Hot Wheels e Cappuccino 3 Corações × Harry Potter.');
           window.scrollTo(0,0);
           if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
         }
+        // ---------- Página da categoria: todos os produtos, sem limite ----------
+        var CATEGORIES = {
+          lancamentos: { title: 'Lançamentos', buy: false, pick: function(p){ return hasCat(p, 'lancamentos'); } },
+          colecionaveis: { title: 'Colecionáveis', buy: false, pick: function(p){ return hasCat(p, 'colecionaveis'); } },
+          achadinhos: { title: 'Achadinhos', buy: true, pick: function(p){ return hasCat(p, 'achadinhos'); } },
+          destaques: { title: 'Destaques', buy: false, pick: function(p){ return !!p.inHighlights; } },
+          ofertas: { title: 'Ofertas & onde comprar', buy: true, pick: null }
+        };
+        var currentCat = null;
+        function openCategory(key, push){
+          var cat = CATEGORIES[key]; if(!cat || !PRODUCTS) return;
+          var list;
+          if(key === 'ofertas'){
+            var ids = [];
+            document.querySelectorAll('[data-deal-card]').forEach(function(c){ var id = c.getAttribute('data-deal-open'); if(id && ids.indexOf(id) < 0) ids.push(id); });
+            list = ids.map(function(id){ return PRODUCTS[id]; }).filter(Boolean);
+          } else {
+            list = Object.keys(PRODUCTS).map(function(id){ return PRODUCTS[id]; }).filter(cat.pick).sort(function(a,b){ return (a.order||0) - (b.order||0); });
+          }
+          currentCat = key;
+          document.getElementById('catTitle').textContent = cat.title;
+          renderHighlights(list, '#catGrid', cat.buy);
+          innerEl.hidden = true; pageEl.hidden = true;
+          document.getElementById('comparePage').hidden = true;
+          document.getElementById('categoryPage').hidden = false;
+          document.title = cat.title + ' — ThiShop';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({cat:key}, '', '#categoria/' + key); }catch(e){ location.hash = 'categoria/' + key; } }
+        }
+        function closeCategory(push){
+          currentCat = null;
+          document.getElementById('categoryPage').hidden = true;
+          innerEl.hidden = false;
+          document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos';
+          window.scrollTo(0,0);
+          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+        }
+        document.getElementById('catBack').addEventListener('click', function(){ closeCategory(true); });
+        document.querySelectorAll('a[href^="#categoria/"]').forEach(function(a){
+          a.addEventListener('click', function(e){ e.preventDefault(); openCategory(a.getAttribute('href').slice(11), true); });
+        });
         document.getElementById('ppBack').addEventListener('click', function(){ closeProduct(true); });
         document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
         window.addEventListener('popstate', function(){
           if(location.hash === '#aviso'){ openAviso(false); return; }
+          var mcat = location.hash.match(/categoria\/([\w-]+)/);
+          if(mcat && CATEGORIES[mcat[1]]){ openCategory(mcat[1], false); return; }
           var mc = location.hash.match(/comparativo\/([\w-]+)/);
           if(mc && COMPARISONS[mc[1]]){ openCompare(mc[1], false); return; }
           var m = location.hash.match(/produto\/([\w-]+)/);
           if(m && PRODUCTS[m[1]]) openProduct(m[1], false);
           else if(currentAviso) closeAviso(false);
           else if(currentCompare) closeCompare(false);
+          else if(currentCat) closeCategory(false);
           else if(currentProd) closeProduct(false);
         });
         // ---------- Comparativos ----------
@@ -1752,7 +1803,9 @@
         // Abrir direto por link #produto/...
         var initialC = location.hash.match(/comparativo\/([\w-]+)/);
         var initial = location.hash.match(/produto\/([\w-]+)/);
+        var initialCat = location.hash.match(/categoria\/([\w-]+)/);
         if(location.hash === '#aviso') openAviso(false);
+        else if(initialCat && CATEGORIES[initialCat[1]]) openCategory(initialCat[1], false);
         else if(initialC && COMPARISONS[initialC[1]]) openCompare(initialC[1], false);
         else if(initial && PRODUCTS[initial[1]]) openProduct(initial[1], false);
 
