@@ -523,7 +523,7 @@
       "noBuy": false,
       "isPromo": false,
       "buyLabel": null,
-      "buyLink": "https://meli.la/2RHA22A",
+      "buyLink": "https://meli.la/1aU5BtE",
       "instaLink": null,
       "rowLink": "#produto/galaxys26",
       "excerpt": "Tela de 6,3 polegadas, bateria de 4.300 mAh e 256 GB já na versão de entrada. Veja a página completa do aparelho e o comparativo item por item com o Galaxy S25.",
@@ -625,7 +625,7 @@
       "noBuy": false,
       "isPromo": false,
       "buyLabel": null,
-      "buyLink": "https://meli.la/2NDxryQ",
+      "buyLink": "https://meli.la/18BD1e5",
       "instaLink": null,
       "rowLink": "#produto/galaxys25",
       "excerpt": "O topo de linha compacto da geração anterior: tela de 6,2 polegadas, chip Snapdragon 8 Elite e o mesmo conjunto de câmeras do S26 — hoje na faixa de R$ 3.000 a R$ 3.500.",
@@ -1110,90 +1110,6 @@
       "noBuyHeadline": null
     },
     {
-      "id": "colgate",
-      "order": 18,
-      "inHighlights": true,
-      "name": "Colgate × Harry Potter — Edição Especial",
-      "short": "Colgate × Harry Potter",
-      "title": "Colgate × Harry Potter chega às farmácias e supermercados",
-      "cat": "Lançamentos",
-      "catLabel": "Lançamentos",
-      "catClass": "lanc",
-      "newsCatClass": "lanc",
-      "catKey": "lancamentos",
-      "newsCatKey": "lancamentos",
-      "date": "12 de fevereiro de 2026",
-      "newsDate": "12 de fev. de 2026",
-      "postLabel": "Post no Instagram: 12 de fevereiro de 2026",
-      "launch": "escovas noticiadas a partir de 1º de abril de 2026",
-      "stat": "Instagram",
-      "img": "assets/colgate-harry-potter.jpg",
-      "alt": "Pasta de dente Colgate edição Harry Potter com o castelo de Hogwarts",
-      "thumbAlt": "Pasta de dente Colgate edição Harry Potter com o castelo de Hogwarts",
-      "video": null,
-      "poster": null,
-      "caption": "Colgate edição Harry Potter, com tubo e caixa trazendo o castelo de Hogwarts.",
-      "price": null,
-      "priceNote": "Confira o preço atualizado pelo botão Comprar. Valores conferidos em farmácias em dezembro de 2026 estão na descrição abaixo.",
-      "noBuy": false,
-      "isPromo": false,
-      "buyLabel": null,
-      "buyLink": "https://s.shopee.com.br/1BOVESrEIa",
-      "instaLink": "https://www.instagram.com/p/DUrJ8OyD3-N/",
-      "rowLink": "https://www.instagram.com/p/DUrJ8OyD3-N/",
-      "excerpt": "A edição especial de Harry Potter chegou às prateleiras, com tubo e caixa trazendo o castelo de Hogwarts.",
-      "lead": "Escova e pasta de dente viraram item de fã: a linha Colgate de Harry Potter levou Hogwarts para a pia do banheiro. O post do Thiago é de 12 de fevereiro de 2026; no Brasil, as escovas da linha foram noticiadas a partir de 1º de abril de 2026 — datas diferentes, a do post e a da chegada da linha.",
-      "about": [
-        "A linha brasileira tem três frentes. Para crianças a partir de 6 anos: a escova infantil ultramacia, com ventosa na base para ficar em pé na pia e cerdas em branco, dourado e preto. E o creme dental infantil Caldeirão Borbulhante, anticárie com flúor, no sabor Bubble Fruit.",
-        "Para os adultos, a escova macia de cerdas ultrafinas: segundo a marca, são mais de 7.500 cerdas — cerca de três vezes uma escova comum da Colgate — com cabo preto ou dourado e relevo temático. A linha é uma parceria oficial entre Colgate-Palmolive e Warner Bros. Discovery.",
-        "Preços conferidos em farmácias em dezembro de 2026 (mudam conforme o vendedor): o creme dental infantil de 100 g aparecia entre R$ 17,99 e R$ 24,99; a escova infantil, R$ 23,99 a unidade e R$ 36,99 o pacote com duas; a escova adulta macia com duas unidades, entre R$ 34,95 e R$ 36,99; e um kit com duas escovas infantis, protetor de cerdas e gel dental de 100 g, R$ 46,35.",
-        "Um aviso para quem procura brinde colecionável: na linha vendida no Brasil não foi encontrado nenhum brinquedo ou figura de brinde. Caixas de presente com itens da linha apareceram em ações para imprensa e criadores, fora da venda comum."
-      ],
-      "high": [
-        "Escova infantil ultramacia com ventosa",
-        "Creme dental Caldeirão Borbulhante — sabor Bubble Fruit",
-        "Escova adulta com mais de 7.500 cerdas ultrafinas",
-        "Parceria Colgate-Palmolive × Warner Bros. Discovery"
-      ],
-      "specs": [
-        {
-          "label": "Produto",
-          "value": "Linha Colgate × Harry Potter"
-        },
-        {
-          "label": "Escova infantil",
-          "value": "Ultramacia, com ventosa, para 6 anos ou mais"
-        },
-        {
-          "label": "Creme dental infantil",
-          "value": "Caldeirão Borbulhante, sabor Bubble Fruit, 100 g, com flúor"
-        },
-        {
-          "label": "Escova adulta",
-          "value": "Macia, cerdas ultrafinas (mais de 7.500), cabo preto ou dourado"
-        },
-        {
-          "label": "Chegada da linha ao Brasil",
-          "value": "Escovas noticiadas a partir de 1º de abril de 2026"
-        },
-        {
-          "label": "Post no Instagram",
-          "value": "12 de fevereiro de 2026"
-        }
-      ],
-      "sources": [
-        "Fontes: página oficial da linha no Brasil (colgate.com.br/harry-potter), anúncio global da Colgate-Palmolive, notícia de lançamento do GKPB (1º de abril de 2026) e preços em farmácias online (São João, Venâncio, Nissei e Drogal), conferidos em 7 de dezembro de 2026."
-      ],
-      "cmpSub": null,
-      "stickyText": null,
-      "trustList": null,
-      "disclaimerNote": null,
-      "howTitleText": null,
-      "howHtml": null,
-      "howNoteText": null,
-      "noBuyHeadline": null
-    },
-    {
       "id": "philco-pac12000qf5",
       "order": 23,
       "name": "Ar-Condicionado Portátil 12000 BTUs Philco Quente/Frio PAC12000QF5",
@@ -1221,7 +1137,7 @@
       "noBuy": false,
       "isPromo": false,
       "buyLabel": null,
-      "buyLink": "https://meli.la/1ADxPTU",
+      "buyLink": "https://meli.la/15END6u",
       "instaLink": null,
       "rowLink": "#produto/philco-pac12000qf5",
       "excerpt": "Ar-condicionado portátil Philco de 12000 BTUs, quente e frio, com 6 modos, controle remoto e kit de instalação. R$ 4.269 na Lojas Benoit.",
@@ -1723,7 +1639,7 @@
       "noBuy": false,
       "isPromo": false,
       "buyLabel": null,
-      "buyLink": "https://meli.la/1r8vM9d",
+      "buyLink": "https://meli.la/1ekP8Jf",
       "instaLink": null,
       "rowLink": "#produto/midea-mph12crv1",
       "excerpt": "Ar-condicionado portátil Springer Midea de 12000 BTUs, só frio, com 4 velocidades, timer e modo dormir. R$ 3.399 com frete grátis.",
@@ -1945,7 +1861,7 @@
       "postLabel": "Post no Instagram: 10 de dezembro de 2026",
       "launch": null,
       "stat": "Lançamento",
-      "img": "assets/engov-go-principal.png",
+      "img": "assets/engov-go-logo-45.jpg",
       "alt": "Arte oficial do Engov Go: as duas caixas do pré-drink mastigável, Tropical Ice (verde e laranja) e Tutti-Frutti Ice (rosa e roxa)",
       "thumbAlt": "Engov Go — pré-drink mastigável, caixas Tropical Ice e Tutti-Frutti Ice",
       "images": [
@@ -2083,7 +1999,7 @@
       "postLabel": "Post no Instagram: 8 de dezembro de 2026",
       "launch": "vendas a partir de 12 de dezembro de 2026",
       "stat": "Instagram",
-      "img": "assets/lacta-biscoff-principal.png",
+      "img": "assets/lacta-biscoff-logo-45.jpg",
       "alt": "Arte oficial Lacta × Lotus Biscoff com as quatro barras: Laka Biscoff e Lacta ao leite Biscoff",
       "thumbAlt": "Lacta × Lotus Biscoff — Laka Biscoff e Lacta ao leite Biscoff",
       "video": null,
@@ -2700,7 +2616,8 @@
       "howTitleText": "Como conseguir",
       "howHtml": "<p>Os bonecos estão à venda no <b>site oficial da Líder Brinquedos</b> por <b>R$ 129,90</b>.</p><p>Indicado para +3 anos, conforme a caixa. Veja as fotos de cada boneco na galeria Mais fotos.</p>",
       "howNoteText": "À venda no site oficial da Líder Brinquedos por R$ 129,90.",
-      "noBuyHeadline": "À venda no site oficial da Líder Brinquedos"
+      "noBuyHeadline": "À venda no site oficial da Líder Brinquedos",
+      "inHighlights": true
     },
     {
       "id": "colgate-efeito-wow",
@@ -3303,6 +3220,615 @@
       "howHtml": "<p>O Marsh Mix Sonhos está à venda desde <b>outubro de 2026</b> no <b>e-commerce oficial da Fini</b> e nos <b>principais canais de venda</b> do país.</p><p>São dois tamanhos: <b>70 g por R$ 7,77</b> e <b>200 g por R$ 12,93</b>.</p>",
       "howNoteText": "À venda no e-commerce oficial da Fini e nos principais canais de venda do país.",
       "noBuyHeadline": "À venda no e-commerce oficial da Fini"
+    },
+    {
+      "id": "ventilador-britania-bvt450",
+      "order": 18.1,
+      "name": "Ventilador de Coluna Britânia BVT450 Maxx Force 160 W — Preto 220 V",
+      "short": "Britânia BVT450 Maxx Force",
+      "title": "Ventilador de coluna Britânia BVT450: 160 W e hélice de 6 pás",
+      "cat": "Casa e conforto",
+      "catLabel": "Casa e conforto",
+      "catClass": "cmp",
+      "newsCatClass": "bas",
+      "catKey": "comparativos",
+      "newsCatKey": "achadinhos",
+      "date": "Comparativo ThiShop",
+      "newsDate": "11 de dez. de 2026",
+      "postLabel": null,
+      "launch": null,
+      "stat": "Comparativo",
+      "img": "assets/ventilador-britania-bvt450.jpg",
+      "alt": "Ventilador de coluna Britânia BVT450 preto, de frente, com hélice de 6 pás",
+      "thumbAlt": "Ventilador de coluna Britânia BVT450 preto, de frente, com hélice de 6 pás",
+      "video": null,
+      "poster": null,
+      "caption": "Britânia BVT450: coluna de 162,5 cm, hélice de 6 pás e motor de 160 W.",
+      "price": "R$ 226,01 no Pix",
+      "priceNote": "R$ 226,01 no Pix ou R$ 237,90 com outros métodos. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+      "noBuy": false,
+      "isPromo": false,
+      "buyLabel": null,
+      "buyLink": "https://s.shopee.com.br/AAJQ8NDFuD",
+      "instaLink": null,
+      "rowLink": "#produto/ventilador-britania-bvt450",
+      "excerpt": "Ventilador de coluna de 160 W com hélice de 6 pás, 3 velocidades e 162,5 cm de altura. Nota 4,9 de quem já comprou — mas atenção: este anúncio é do modelo 220 V.",
+      "lead": "Coluna alta, motor de 160 W e hélice de 6 pás: o BVT450 é o ventilador de coluna da linha Maxx Force Turbo da Britânia, feito para ventilar o quarto inteiro por cima dos móveis.",
+      "about": [
+        "O BVT450 é o ventilador de coluna da linha Maxx Force Turbo da Britânia: motor de 160 W, hélice de 6 pás de 40 cm e 3 velocidades. A coluna chega a 162,5 cm de altura, então ele sopra por cima da cama e do sofá, e a oscilação horizontal é automática, com botão na própria carcaça.",
+        "A inclinação vertical é ajustável por articulação, a grade segue as normas de segurança e tem um sistema novo de travamento entre a parte da frente e a de trás, além de porta-fio para guardar o cabo. Segundo o anúncio, o consumo e o ruído são baixos.",
+        "Atenção à voltagem: este anúncio é do modelo 220 V. Em cidades de rede 127 V, como Curitiba, ele só funciona com transformador — confira a voltagem da sua casa antes de comprar."
+      ],
+      "high": [
+        "Motor de 160 W — linha Maxx Force Turbo",
+        "Hélice de 6 pás de 40 cm",
+        "3 velocidades e oscilação horizontal automática",
+        "Altura de 162,5 cm",
+        "Nota 4,9 de quem já comprou (247 avaliações)",
+        "Garantia de 12 meses"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Ventilador de Coluna Britânia BVT450 Maxx Force Turbo"
+        },
+        {
+          "label": "Tipo",
+          "value": "De coluna"
+        },
+        {
+          "label": "Potência",
+          "value": "160 W"
+        },
+        {
+          "label": "Hélice",
+          "value": "6 pás de 40 cm"
+        },
+        {
+          "label": "Velocidades",
+          "value": "3"
+        },
+        {
+          "label": "Oscilação",
+          "value": "Horizontal automática, com inclinação vertical ajustável"
+        },
+        {
+          "label": "Voltagem",
+          "value": "220 V"
+        },
+        {
+          "label": "Cor",
+          "value": "Preto"
+        },
+        {
+          "label": "Dimensões",
+          "value": "162,5 × 48 × 45,5 cm (A × L × P)"
+        },
+        {
+          "label": "Peso",
+          "value": "5,74 kg"
+        },
+        {
+          "label": "Garantia",
+          "value": "12 meses contra defeitos de fabricação"
+        }
+      ],
+      "sources": [
+        "Dados e preço conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra.",
+        "Frete grátis com cupom nas condições exibidas no anúncio na data da conferência."
+      ],
+      "cmpSub": "160 W · 6 pás de 40 cm · 220 V · dez. de 2026",
+      "stickyText": null,
+      "trustList": null,
+      "disclaimerNote": null,
+      "howTitleText": null,
+      "howHtml": null,
+      "howNoteText": null,
+      "noBuyHeadline": null
+    },
+    {
+      "id": "ventilador-wap-flow-turbo",
+      "order": 18.2,
+      "name": "Ventilador de Coluna WAP Flow Turbo 180 W — 50 cm, 8 pás, 127 V",
+      "short": "WAP Flow Turbo",
+      "title": "Ventilador de coluna WAP Flow Turbo: 180 W, 8 pás e Silent Flow",
+      "cat": "Casa e conforto",
+      "catLabel": "Casa e conforto",
+      "catClass": "cmp",
+      "newsCatClass": "bas",
+      "catKey": "comparativos",
+      "newsCatKey": "achadinhos",
+      "date": "Comparativo ThiShop",
+      "newsDate": "11 de dez. de 2026",
+      "postLabel": null,
+      "launch": null,
+      "stat": "Comparativo",
+      "img": "assets/ventilador-wap-flow-turbo.jpg",
+      "alt": "Ventilador de coluna WAP Flow Turbo, de frente, com hélice de 8 pás",
+      "thumbAlt": "Ventilador de coluna WAP Flow Turbo, de frente, com hélice de 8 pás",
+      "video": null,
+      "poster": null,
+      "caption": "WAP Flow Turbo: 8 pás, 50 cm e tecnologia Silent Flow.",
+      "price": "R$ 284,05 no Pix",
+      "priceNote": "R$ 284,05 no Pix ou R$ 299,00 com outros métodos. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+      "noBuy": false,
+      "isPromo": false,
+      "buyLabel": null,
+      "buyLink": "https://s.shopee.com.br/8fUcLhz0lO",
+      "instaLink": null,
+      "rowLink": "#produto/ventilador-wap-flow-turbo",
+      "excerpt": "Ventilador de coluna de 180 W com 8 pás de 50 cm e tecnologia Silent Flow, para ventilar sem fazer barulho. Nota 4,8 com 2,5 mil avaliações.",
+      "lead": "Motor de 180 W, hélice de 8 pás e promessa de silêncio: o Flow Turbo é o ventilador de coluna da WAP para quem quer vento forte sem o barulho de turbina.",
+      "about": [
+        "O Flow Turbo é o ventilador de coluna da WAP com tecnologia Silent Flow, pensada para ventilar fazendo pouco barulho. O motor é de 180 W, a hélice tem 8 pás e 50 cm de diâmetro, e são 3 velocidades.",
+        "A altura é ajustável até 1,5 m, a oscilação horizontal vai até 90° e a inclinação é regulável. Ele tem selo Procel, pesa 3 kg na ficha técnica e vem com manual de instruções na caixa.",
+        "Na conferência de 11 de dezembro de 2026, só a variação 127 V estava disponível neste anúncio — a 220 V aparecia desabilitada. Confira a voltagem disponível e a da sua casa antes de comprar."
+      ],
+      "high": [
+        "Motor de 180 W com tecnologia Silent Flow",
+        "Hélice de 8 pás e 50 cm",
+        "3 velocidades e oscilação de até 90°",
+        "Altura ajustável até 1,5 m",
+        "Nota 4,8 com 2,5 mil avaliações",
+        "Garantia de 12 meses"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Ventilador de Coluna WAP Flow Turbo"
+        },
+        {
+          "label": "Tipo",
+          "value": "De coluna"
+        },
+        {
+          "label": "Potência",
+          "value": "180 W"
+        },
+        {
+          "label": "Hélice",
+          "value": "8 pás, 50 cm"
+        },
+        {
+          "label": "Velocidades",
+          "value": "3"
+        },
+        {
+          "label": "Oscilação",
+          "value": "Horizontal até 90°, inclinação regulável"
+        },
+        {
+          "label": "Voltagem",
+          "value": "127 V (220 V indisponível no anúncio em 11/12/2026)"
+        },
+        {
+          "label": "Altura",
+          "value": "Ajustável até 150 cm"
+        },
+        {
+          "label": "Peso",
+          "value": "3 kg"
+        },
+        {
+          "label": "Selo Procel",
+          "value": "Sim"
+        },
+        {
+          "label": "Garantia",
+          "value": "12 meses"
+        }
+      ],
+      "sources": [
+        "Dados e preço conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra.",
+        "Frete grátis com cupom nas condições exibidas no anúncio na data da conferência."
+      ],
+      "cmpSub": "180 W · 8 pás · 50 cm · dez. de 2026",
+      "stickyText": null,
+      "trustList": null,
+      "disclaimerNote": null,
+      "howTitleText": null,
+      "howHtml": null,
+      "howNoteText": null,
+      "noBuyHeadline": null
+    },
+    {
+      "id": "ventilador-britania-bvt400",
+      "order": 18.05,
+      "name": "Ventilador Britânia Maxx Force BVT400 Mesa e Parede 150 W — 6 pás 40 cm",
+      "short": "Britânia BVT400 Maxx Force",
+      "title": "Ventilador Britânia BVT400: 150 W, hélice de 40 cm, mesa e parede",
+      "cat": "Casa e conforto",
+      "catLabel": "Casa e conforto",
+      "catClass": "cmp",
+      "newsCatClass": "bas",
+      "catKey": "comparativos",
+      "newsCatKey": "achadinhos",
+      "date": "Comparativo ThiShop",
+      "newsDate": "11 de dez. de 2026",
+      "postLabel": null,
+      "launch": null,
+      "stat": "Comparativo",
+      "img": "assets/ventilador-britania-bvt400.jpg",
+      "alt": "Ventilador de mesa e parede Britânia BVT400 preto, de frente, com hélice de 6 pás",
+      "thumbAlt": "Ventilador de mesa e parede Britânia BVT400 preto, de frente, com hélice de 6 pás",
+      "video": null,
+      "poster": null,
+      "caption": "Britânia BVT400: 150 W, hélice de 40 cm e uso na mesa ou na parede.",
+      "price": "R$ 193,45",
+      "priceNote": "R$ 193,45 (antes R$ 284,90) ou 12x de R$ 19,15. Com cupom por seguir a loja, R$ 183,78. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+      "noBuy": false,
+      "isPromo": false,
+      "buyLabel": null,
+      "buyLink": "https://meli.la/1rSgApM",
+      "instaLink": null,
+      "rowLink": "#produto/ventilador-britania-bvt400",
+      "excerpt": "Ventilador 2 em 1 de mesa e parede com motor de 150 W e hélice de 6 pás de 40 cm. Nota 4,8 e mais de 1000 vendidos.",
+      "lead": "Mesa ou parede, você escolhe: o BVT400 é o ventilador 2 em 1 da linha Maxx Force da Britânia, com motor de 150 W e hélice grande de 40 cm para ventilar o ambiente inteiro.",
+      "about": [
+        "O BVT400 usa a tecnologia Maxx Force da Britânia: hélice de 6 pás com 40 cm e motor de 150 W, feita para jogar o vento longe. São 3 velocidades — suave, moderada e intensa — e oscilação horizontal automática, com botão na própria carcaça.",
+        "Ele é 2 em 1: funciona sobre a mesa ou a bancada e também preso na parede, liberando espaço. A inclinação vertical tem 3 posições, o motor tem fusível térmico contra superaquecimento e a grade tem sistema de travamento, além de porta-fio e alça para transportar.",
+        "No anúncio conferido, a voltagem é a escolher (127 V ou 220 V), a nota é 4,8 em 600 avaliações e já são mais de 1000 vendidos. Confira a voltagem da sua casa na hora de comprar."
+      ],
+      "high": [
+        "Motor de 150 W — tecnologia Maxx Force",
+        "Hélice de 6 pás de 40 cm",
+        "2 em 1: mesa, bancada ou parede",
+        "3 velocidades e oscilação horizontal automática",
+        "Nota 4,8 (600 avaliações) e +1000 vendidos",
+        "Garantia de 12 meses"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Ventilador Britânia Maxx Force BVT400"
+        },
+        {
+          "label": "Tipo",
+          "value": "Mesa e parede (2 em 1)"
+        },
+        {
+          "label": "Potência",
+          "value": "150 W"
+        },
+        {
+          "label": "Hélice",
+          "value": "6 pás de 40 cm"
+        },
+        {
+          "label": "Velocidades",
+          "value": "3 (suave, moderada e intensa)"
+        },
+        {
+          "label": "Oscilação",
+          "value": "Horizontal automática, inclinação vertical em 3 posições"
+        },
+        {
+          "label": "Voltagem",
+          "value": "127 V ou 220 V (escolha no anúncio)"
+        },
+        {
+          "label": "Cor",
+          "value": "Preto"
+        },
+        {
+          "label": "Dimensões",
+          "value": "61,5 × 45 × 33 cm (A × L × P)"
+        },
+        {
+          "label": "Peso",
+          "value": "2,88 kg"
+        },
+        {
+          "label": "Garantia",
+          "value": "12 meses"
+        }
+      ],
+      "sources": [
+        "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+      ],
+      "cmpSub": "150 W · 6 pás de 40 cm · mesa e parede · dez. de 2026",
+      "stickyText": null,
+      "trustList": null,
+      "disclaimerNote": null,
+      "howTitleText": null,
+      "howHtml": null,
+      "howNoteText": null,
+      "noBuyHeadline": null
+    },
+    {
+      "id": "ventilador-britania-bvt301",
+      "order": 18.06,
+      "name": "Ventilador Britânia Maxx Force BVT301 60 W — 30 cm, 6 pás, preto",
+      "short": "Britânia BVT301 Maxx Force",
+      "title": "Ventilador Britânia BVT301: 60 W, 30 cm, mesa e parede",
+      "cat": "Casa e conforto",
+      "catLabel": "Casa e conforto",
+      "catClass": "cmp",
+      "newsCatClass": "bas",
+      "catKey": "comparativos",
+      "newsCatKey": "achadinhos",
+      "date": "Comparativo ThiShop",
+      "newsDate": "11 de dez. de 2026",
+      "postLabel": null,
+      "launch": null,
+      "stat": "Comparativo",
+      "img": "assets/ventilador-britania-bvt301.jpg",
+      "alt": "Ventilador Britânia BVT301 preto, de frente, com hélice de 6 pás",
+      "thumbAlt": "Ventilador Britânia BVT301 preto, de frente, com hélice de 6 pás",
+      "video": null,
+      "poster": null,
+      "caption": "Britânia BVT301: compacto de 30 cm, 60 W e uso na mesa ou na parede.",
+      "price": "R$ 119",
+      "priceNote": "R$ 119 ou 12x de R$ 11,76. Preço conferido em 11 de dezembro de 2026 e pode mudar — confirme o valor atual pelo botão Comprar.",
+      "noBuy": false,
+      "isPromo": false,
+      "buyLabel": null,
+      "buyLink": "https://meli.la/1xZk4Rt",
+      "instaLink": null,
+      "rowLink": "#produto/ventilador-britania-bvt301",
+      "excerpt": "Ventilador compacto de 30 cm e 60 W, econômico e 2 em 1: vai na mesa ou na parede. Hélice de 6 pás e grade removível.",
+      "lead": "Pequeno no tamanho e na conta de luz: o BVT301 é o ventilador de 30 cm da linha Maxx Force da Britânia, com motor de 60 W e uso na mesa ou na parede.",
+      "about": [
+        "O BVT301 é o modelo compacto da linha Maxx Force: hélice de 6 pás com 30 cm, grade de 36 cm removível para limpar e motor de 60 W com classificação energética A — ventila gastando pouco. São 3 velocidades: suave, moderada e intensa.",
+        "Ele também é 2 em 1: fica sobre a mesa ou a bancada, ou preso na parede para liberar espaço, com oscilação horizontal automática e inclinação vertical ajustável. O motor tem proteção contra superaquecimento e as grades têm sistema de travamento.",
+        "No anúncio conferido, vendido pela Friopeças (loja oficial), a voltagem é a escolher (127 V ou 220 V). É um anúncio novo, com 1 vendido e sem nota exibida na conferência — confira a voltagem da sua casa na hora de comprar."
+      ],
+      "high": [
+        "Motor de 60 W — classificação energética A",
+        "Hélice de 6 pás de 30 cm",
+        "2 em 1: mesa, bancada ou parede",
+        "3 velocidades e grade removível",
+        "Compacto e leve: cerca de 1,7 kg",
+        "Garantia de 12 meses"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Ventilador Britânia Maxx Force BVT301"
+        },
+        {
+          "label": "Tipo",
+          "value": "Mesa e parede (2 em 1)"
+        },
+        {
+          "label": "Potência",
+          "value": "60 W"
+        },
+        {
+          "label": "Hélice",
+          "value": "6 pás de 30 cm (grade de 36 cm)"
+        },
+        {
+          "label": "Velocidades",
+          "value": "3 (suave, moderada e intensa)"
+        },
+        {
+          "label": "Oscilação",
+          "value": "Horizontal automática, inclinação vertical ajustável"
+        },
+        {
+          "label": "Voltagem",
+          "value": "127 V ou 220 V (escolha no anúncio)"
+        },
+        {
+          "label": "Cor",
+          "value": "Preto"
+        },
+        {
+          "label": "Dimensões",
+          "value": "55,8 × 36 × 30 cm (A × L × P)"
+        },
+        {
+          "label": "Peso",
+          "value": "Cerca de 1,7 kg"
+        },
+        {
+          "label": "Garantia",
+          "value": "12 meses"
+        }
+      ],
+      "sources": [
+        "Preço e dados do anúncio conferidos em 11 de dezembro de 2026. Preços podem mudar — confirme o valor atual na página de compra."
+      ],
+      "cmpSub": "60 W · 6 pás de 30 cm · mesa e parede · dez. de 2026",
+      "stickyText": null,
+      "trustList": null,
+      "disclaimerNote": null,
+      "howTitleText": null,
+      "howHtml": null,
+      "howNoteText": null,
+      "noBuyHeadline": null
+    },
+    {
+      "id": "dona-do-doce-kitkat",
+      "order": -1,
+      "inNews": true,
+      "inHighlights": true,
+      "name": "Dona do Doce × KitKat — Lata de Natal Gingerbread",
+      "short": "Lata Gingerbread Dona do Doce × KitKat",
+      "title": "Dona do Doce × KitKat: lata de Natal com gingerbread e pasta KitKat",
+      "cat": "Lançamento / Colecionável",
+      "catLabel": "Lançamento / Colecionável",
+      "catClass": "col",
+      "newsCatClass": "col",
+      "catKey": "colecionaveis",
+      "newsCatKey": "colecionaveis",
+      "categories": [
+        "lancamentos",
+        "colecionaveis"
+      ],
+      "date": "11 de dezembro de 2026",
+      "newsDate": "11 de dez. de 2026",
+      "postLabel": "Post no Instagram: 11 de dezembro de 2026",
+      "launch": "9 de dezembro de 2026",
+      "stat": "Instagram",
+      "img": "assets/dona-do-doce-kitkat-45.jpg",
+      "alt": "Arte da lata de Natal Dona do Doce × KitKat com bolachas gingerbread em formato de bonequinho e copinho de pasta de chocolate",
+      "thumbAlt": "Arte da lata de Natal Dona do Doce × KitKat com bolachas gingerbread em formato de bonequinho e copinho de pasta de chocolate",
+      "video": null,
+      "poster": null,
+      "caption": "A lata de Natal da Dona do Doce com KitKat: gingerbread de especiarias e copinho de pasta cremosa de chocolate.",
+      "price": "R$ 119",
+      "priceNote": "R$ 119 nas seis lojas da Dona do Doce e por delivery, enquanto durarem os estoques. Preço conferido em 11 de dezembro de 2026.",
+      "noBuy": true,
+      "isPromo": false,
+      "buyLabel": null,
+      "buyLink": null,
+      "instaLink": "https://www.instagram.com/p/Dgz6OLqBwp0/",
+      "rowLink": "#produto/dona-do-doce-kitkat",
+      "excerpt": "Edição de Natal: lata presenteável com 250 g de bolachas gingerbread de especiarias e copinho de 85 g de pasta cremosa feita com KitKat. R$ 119 nas lojas da Dona do Doce.",
+      "lead": "O Natal ganhou uma pausa em lata: a Dona do Doce Bolacharia Gourmet se juntou à KitKat numa edição especial que combina as bolachas gingerbread da casa com um copinho de pasta cremosa de chocolate.",
+      "about": [
+        "Dentro da lata vermelha de Natal vêm 250 g de bolachas doces com especiarias em formato de bonequinho de gengibre — os tradicionais gingerbread da bolacharia, com \"Feliz Natal\" gravado — e um copinho de 85 g com preparação à base da Pasta Cremosa KitKat, da Nestlé Professional, para mergulhar a bolacha.",
+        "A tampa traz o lema da collab: \"O dia pode esperar. Sua pausa, não.\" O lançamento teve ativação simultânea nas seis unidades da Dona do Doce no dia 9 de dezembro de 2026, marcando o início das vendas da edição de Natal.",
+        "A lata custa R$ 119 e está à venda nas seis lojas da Dona do Doce — São Caetano do Sul, Rua Oscar Freire, MorumbiShopping, Shopping Pátio Paulista, Shopping ABC e Grand Plaza Shopping — e por delivery, enquanto durarem os estoques."
+      ],
+      "high": [
+        "Lata presenteável de Natal Dona do Doce × KitKat",
+        "250 g de bolachas gingerbread de especiarias",
+        "Copinho de 85 g de pasta cremosa feita com KitKat",
+        "R$ 119 nas seis lojas e por delivery",
+        "Edição limitada, enquanto durarem os estoques"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Lata de Natal Dona do Doce × KitKat — Gingerbread"
+        },
+        {
+          "label": "Conteúdo",
+          "value": "250 g de bolacha doce com especiarias e 85 g de pasta sabor chocolate"
+        },
+        {
+          "label": "Bolachas",
+          "value": "Gingerbread em formato de bonequinho, com \"Feliz Natal\" gravado"
+        },
+        {
+          "label": "Pasta",
+          "value": "Preparação cremosa à base da Pasta Cremosa KitKat (Nestlé Professional)"
+        },
+        {
+          "label": "Preço",
+          "value": "R$ 119"
+        },
+        {
+          "label": "Onde encontrar",
+          "value": "Seis lojas da Dona do Doce e delivery, enquanto durarem os estoques"
+        },
+        {
+          "label": "Lançamento",
+          "value": "9 de dezembro de 2026"
+        },
+        {
+          "label": "Edição",
+          "value": "Especial de Natal 2026, limitada"
+        }
+      ],
+      "sources": [
+        "Informações do lançamento Dona do Doce × KitKat conferidas em 11 de dezembro de 2026: conteúdo da lata, preço de R$ 119, lojas participantes e venda enquanto durarem os estoques."
+      ],
+      "cmpSub": null,
+      "stickyText": "R$ 119 nas lojas da Dona do Doce",
+      "trustList": [
+        "Lata de Natal com gingerbread e pasta KitKat",
+        "250 g de bolachas + 85 g de pasta cremosa",
+        "R$ 119, enquanto durarem os estoques",
+        "Veja todos os detalhes no post do Instagram"
+      ],
+      "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+      "howTitleText": "Como conseguir",
+      "howHtml": "<p>A lata está à venda por <b>R$ 119</b> nas <b>seis lojas da Dona do Doce</b> — São Caetano do Sul, Rua Oscar Freire, MorumbiShopping, Shopping Pátio Paulista, Shopping ABC e Grand Plaza Shopping — e por <b>delivery</b>, enquanto durarem os estoques.</p><p>É uma edição especial de Natal, lançada em 9 de dezembro de 2026.</p>",
+      "howNoteText": "Edição limitada de Natal, enquanto durarem os estoques.",
+      "noBuyHeadline": "R$ 119 nas lojas da Dona do Doce"
+    },
+    {
+      "about": [
+        "São sete modelos colecionáveis inspirados no Grinch e no Max, em formatos de meia natalina, bola de neve e esfera, todos com cordãozinho para pendurar na árvore de Natal ou usar na decoração das festas. O lanche vem numa caixinha temática exclusiva do personagem.",
+        "A campanha começou em 1º de dezembro de 2026 nos restaurantes participantes de todo o Brasil, pelo balcão, Peça e Retire, Drive-Thru e Delivery, enquanto durarem os estoques.",
+        "Para os adultos, o menu temático traz o Big Mac BLT (com bacon e tomate), a maionese verde, a Sprite X sabor maçã verde e sobremesas de pistache — sundae e McShake — além de quatro modelos de meias natalinas do Grinch."
+      ],
+      "alt": "Arte das 7 pelúcias do Grinch e do Max do McLanche Feliz, em formato de enfeite de Natal, ao lado da caixinha temática verde",
+      "buyLabel": null,
+      "buyLink": null,
+      "caption": "As pelúcias do Grinch e do Max do McLanche Feliz, feitas para pendurar na árvore de Natal.",
+      "cat": "Lançamentos",
+      "catClass": "lanc",
+      "catKey": "lancamentos",
+      "catLabel": "Lançamentos",
+      "cmpSub": null,
+      "date": "11 de dezembro de 2026",
+      "disclaimerNote": "Este conteúdo é apenas uma indicação — preços vistos no app em dezembro de 2026 e que variam por restaurante.",
+      "excerpt": "O Grinch invadiu o McLanche Feliz: 7 pelúcias do Grinch e do Max em formato de enfeite de Natal, com caixinha temática. Campanha desde 1º de dezembro nos restaurantes participantes.",
+      "high": [
+        "7 pelúcias do Grinch e do Max no McLanche Feliz",
+        "Formatos de enfeite: meia, bola de neve e esfera",
+        "Caixinha temática exclusiva do Grinch",
+        "Menu adulto com Big Mac BLT e sobremesas de pistache",
+        "Desde 1º de dezembro, enquanto durarem os estoques"
+      ],
+      "howHtml": "<p>As pelúcias vêm no <b>McLanche Feliz</b>, a partir de <b>R$ 29,90</b>, ou avulsas por <b>R$ 16,90</b> — valores vistos no app do Méqui e que variam por restaurante.</p><p>A campanha está nos <b>restaurantes participantes de todo o Brasil</b> desde 1º de dezembro de 2026, pelo balcão, Peça e Retire, Drive-Thru e Delivery, enquanto durarem os estoques.</p>",
+      "howNoteText": "Edição de Natal, enquanto durarem os estoques.",
+      "howTitleText": "Como conseguir",
+      "id": "mcdonalds-grinch",
+      "img": "assets/mcdonalds-grinch-45.jpg",
+      "inHighlights": true,
+      "instaLink": "https://www.instagram.com/p/DgDAJ7ZFMha/",
+      "isPromo": false,
+      "launch": "1º de dezembro de 2026",
+      "lead": "Depois de anos de espera, o Grinch finalmente chegou ao McDonald's Brasil: o McLanche Feliz de Natal traz 7 pelúcias do personagem e do cachorrinho Max, feitas para pendurar na árvore.",
+      "name": "McDonald's × Grinch — 7 pelúcias no McLanche Feliz",
+      "newsCatClass": "lanc",
+      "newsCatKey": "lancamentos",
+      "newsDate": "11 de dez. de 2026",
+      "noBuy": true,
+      "noBuyHeadline": "A partir de R$ 29,90 no McLanche Feliz",
+      "order": 18,
+      "postLabel": "Post no Instagram: 22 de novembro de 2026",
+      "poster": null,
+      "price": "A partir de R$ 29,90",
+      "priceNote": "McLanche Feliz a partir de R$ 29,90 e brinquedo avulso por R$ 16,90, valores vistos no app do Méqui e que variam por restaurante. Conferido em 11 de dezembro de 2026.",
+      "rowLink": "#produto/mcdonalds-grinch",
+      "short": "Pelúcias Grinch no McLanche Feliz",
+      "sources": [
+        "Informações da campanha de Natal do McDonald's Brasil conferidas em 11 de dezembro de 2026: 7 pelúcias no McLanche Feliz, menu temático, meias natalinas e preços vistos no app, que variam por restaurante."
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Pelúcias Grinch e Max — McLanche Feliz"
+        },
+        {
+          "label": "Coleção",
+          "value": "7 modelos em formato de enfeite de Natal"
+        },
+        {
+          "label": "Preço",
+          "value": "McLanche Feliz a partir de R$ 29,90; brinquedo avulso R$ 16,90 (varia por restaurante)"
+        },
+        {
+          "label": "Onde encontrar",
+          "value": "Restaurantes McDonald's participantes em todo o Brasil"
+        },
+        {
+          "label": "Lançamento",
+          "value": "1º de dezembro de 2026"
+        },
+        {
+          "label": "Edição",
+          "value": "Especial de Natal 2026, enquanto durarem os estoques"
+        }
+      ],
+      "stat": "Instagram",
+      "stickyText": "McLanche Feliz a partir de R$ 29,90",
+      "thumbAlt": "Arte das 7 pelúcias do Grinch e do Max do McLanche Feliz, em formato de enfeite de Natal, ao lado da caixinha temática verde",
+      "title": "McDonald's × Grinch: 7 pelúcias de Natal no McLanche Feliz",
+      "trustList": [
+        "7 pelúcias do Grinch e do Max para a árvore de Natal",
+        "Caixinha temática exclusiva",
+        "Desde 1º de dezembro, enquanto durarem os estoques",
+        "Veja todos os detalhes no post do Instagram"
+      ],
+      "video": null
     }
   ]
 }
