@@ -560,8 +560,6 @@
       .cmp-row .cv .pname{ display:none; }
       .sticky-buy .sb-buy.altb{ background:#fff; }
       @media (max-width:620px){
-        .cmp-card{ grid-template-columns:1fr; }
-        .cmp-vs{ margin:0 auto; }
         .cmp-head{ grid-template-columns:1fr; }
         .cmp-head .ch-label{ display:none; }
         .cmp-prod + .cmp-prod{ border-left:none; border-top:1px solid var(--line-soft); }
@@ -652,13 +650,15 @@
         border:1px solid rgba(20,46,31,.45); background:#fff; padding:0; cursor:pointer;
       }
       .deal-dots button.on{ background:var(--green-dark); border-color:var(--green-dark); }@media(min-width:901px){.deal-carousel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}.deal-carousel .deal-card{display:flex;}.deal-card.on{animation:none;}.deal-dots{display:none;}}
-      @media (max-width:620px){
-        .deal-card{ padding:10px 12px; gap:10px; }
-        .deal-media{ flex-basis:60px; width:60px; }
-        .deal-media img{ width:60px; height:60px; }
-        .deal-body h3{ font-size:14px; }
-        .deal-price{ font-size:14.5px; }
-      }
+@media (max-width:620px){
+  .deal-carousel{ grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px; }
+  .deal-card{ flex-direction:column; align-items:center; text-align:center; padding:12px 10px; gap:8px; }
+  .deal-media{ flex-basis:auto; width:100%; }
+  .deal-media img{ width:100%; height:auto; aspect-ratio:4/5; object-fit:contain; }
+  .deal-body h3{ font-size:14px; }
+  .deal-price{ font-size:14.5px; }
+  .deal-actions{ justify-content:center; }
+}
       /* ---------- Aviso: nós só indicamos ---------- */
       .disclaimer-top{
         margin-top:16px; display:flex; gap:12px; align-items:flex-start;
