@@ -760,11 +760,18 @@
         <!-- Destaque principal -->
         <section class="hero" aria-label="Destaques">
           <div class="hero-frame" id="heroFrame">
-            <a class="slide on" href="#produto/dona-do-doce-kitkat">
+            <a class="slide on" href="#produto/starbucks-bearista-natal">
+              <img src="assets/starbucks-bearista-natal-45.jpg" alt="Arte com os cinco copos de urso Bearista de Natal da Starbucks" />
+              <span class="cap">
+                <span class="kick">Lançamento</span>
+                <h1>Starbucks Bearista de Natal — Copos de urso em caixa-surpresa</h1>
+              </span>
+            </a>
+            <a class="slide" href="#produto/dona-do-doce-kitkat">
               <img src="assets/dona-do-doce-kitkat-45.jpg" alt="Arte da lata de Natal Dona do Doce × KitKat com bolachas gingerbread em formato de bonequinho e copinho de pasta de chocolate" />
               <span class="cap">
                 <span class="kick">Lançamento</span>
-                <h1>Dona do Doce × KitKat — Lata de Natal Gingerbread</h1>
+                <h2>Dona do Doce × KitKat — Lata de Natal Gingerbread</h2>
               </span>
             </a>
             <a class="slide" href="#produto/bk-angry-birds">
@@ -774,17 +781,10 @@
                 <h2>Burger King × Angry Birds 3: O Filme — 8 pelúcias chaveiro</h2>
               </span>
             </a>
-            <a class="slide" href="#produto/bananinha-paraibuna-rochinha">
-              <img src="assets/bananinha-paraibuna-rochinha-45.jpg" alt="Arte do post com o picolé de Bananinha Paraibuna da Rochinha, bananadas e bananas sobre uma mesa de madeira" />
-              <span class="cap">
-                <span class="kick">Lançamento</span>
-                <h2>BANANINHA PARAIBUNA AGORA É sorvete DA ROCHINHA!</h2>
-              </span>
-            </a>
             <div class="hero-dots" role="group" aria-label="Trocar destaque">
-              <button type="button" class="on" data-slide="0" aria-label="Destaque 1: Dona do Doce × KitKat"></button>
-              <button type="button" data-slide="1" aria-label="Destaque 2: Burger King × Angry Birds 3"></button>
-              <button type="button" data-slide="2" aria-label="Destaque 3: Bananinha Paraibuna × Sorvetes Rochinha"></button>
+              <button type="button" class="on" data-slide="0" aria-label="Destaque 1: Starbucks Bearista de Natal"></button>
+              <button type="button" data-slide="1" aria-label="Destaque 2: Dona do Doce × KitKat"></button>
+              <button type="button" data-slide="2" aria-label="Destaque 3: Burger King × Angry Birds 3"></button>
             </div>
           </div>
         </section>
@@ -831,10 +831,10 @@
             <!-- Mais lidas -->
             <div class="side-box">
               <h3 class="side-title">Mais <span class="g">lidas</span></h3>
-              <ol class="ranked">
-                <li><span class="n">1</span><a href="https://www.instagram.com/p/DUrJ8OyD3-N/" target="_blank" rel="noopener">Colgate × Harry Potter<small>Lançamentos · 12 de fev. de 2026</small></a></li>
-                <li><span class="n">2</span><a href="https://www.instagram.com/p/DdRxQAzSSex/" target="_blank" rel="noopener">Burger King × Hello Kitty and Friends<small>Colecionáveis · 14 de set. de 2026</small></a></li>
-                <li><span class="n">3</span><a href="https://www.instagram.com/p/Dgm-hGoS9Qp/" target="_blank" rel="noopener">Fini Tubes Manga e Maracujá<small>Lançamento · 6 de dez. de 2026</small></a></li>                
+              <ol class="ranked" id="maisLidas">
+                <li><span class="n">1</span><a href="#produto/dona-do-doce-kitkat">Dona do Doce × KitKat — Lata de Natal Gingerbread<small>11 de dez. de 2026</small></a></li>
+                <li><span class="n">2</span><a href="#produto/monster-aloha-pog">Monster Energy Ultra Aloha POG<small>10 de dez. de 2026</small></a></li>
+                <li><span class="n">3</span><a href="#produto/hp-gokko">Bonecos Harry Potter GOKKO — Líder Brinquedos<small>10 de dez. de 2026</small></a></li>
               </ol>
             </div>
 <div class="side-cmp" id="sideCmp" aria-label="Comparativos"></div> </aside>
@@ -1331,7 +1331,8 @@
           PRODUCTS[p.id] = p;
           PRODUCT_LINKS[p.id] = { insta: p.instaLink || null, buy: p.buyLink || null };
         });
-        (data.products || []).sort(function(a, b){ var oa = (a.order == null ? 999 : a.order), ob = (b.order == null ? 999 : b.order); return oa - ob; }); var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights((manualHighlights.length ? manualHighlights : allNews.slice(8)).slice(0, 16)); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }).slice(0, 16), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }).slice(0, 12), '#achadinhos .hgrid');
+        (data.products || []).sort(function(a, b){ var oa = (a.order == null ? 999 : a.order), ob = (b.order == null ? 999 : b.order); return oa - ob; }); var allNews = (data.products || []).filter(function(p){ return p.instaLink || p.inNews; });  renderNewsList(allNews); var manualHighlights = (data.products || []).filter(function(p){ return p.inHighlights; }); renderHighlights((manualHighlights.length ? manualHighlights : allNews.slice(8)).slice(0, 16));
+        (function(){ var ml = document.getElementById('maisLidas'); if (!ml) return; var top = (manualHighlights.length ? manualHighlights : allNews.slice(8)).slice(0, 3); if (!top.length) return; ml.innerHTML = top.map(function(p, i){ return '<li><span class="n">' + (i + 1) + '</span><a href="#produto/' + p.id + '">' + p.name + '<small>' + (p.newsDate || p.date || '') + '</small></a></li>'; }).join(''); })(); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'colecionaveis'); }).slice(0, 16), '#colecionaveis .hgrid'); renderHighlights((data.products || []).filter(function(p){ return hasCat(p, 'achadinhos'); }).slice(0, 12), '#achadinhos .hgrid');
         applySiteTexts(SITE);
         init();
       }).catch(function(err){
