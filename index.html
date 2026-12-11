@@ -766,7 +766,7 @@
                 <h1>Krispy Kreme × Harry Potter — Donuts de Natal e Refreshers</h1>
               </span>
             </a>
-            <a class="slide" href="https://www.instagram.com/p/DgyVfhEy6CC/" target="_blank" rel="noopener">
+            <a class="slide" href="https://www.instagram.com/p/DgyVfhEy6CC/" target="_blank" rel="noopener" data-external>
               <img src="assets/engov-go-principal.png" alt="Embalagens de Engov Go sabor Tropical Ice e Tutti-Frutti Ice" />
               <span class="cap">
                 <span class="kick">Lançamento</span>
@@ -826,7 +826,7 @@
           <aside>
             <!-- Redes sociais -->
             <div class="side-box">
-              <h3 class="side-title">Siga o <span class="g">ThiShop</span></h3>
+              <h3 class="side-title">Siga <span class="g">@thiagomedeirosrn</span></h3>
               <div class="social-box">
                 <a class="cta-insta" href="https://www.instagram.com/thiagomedeirosrn" target="_blank" rel="noopener">Instagram <span class="handle">@thiagomedeirosrn</span></a>
                 <a href="https://www.tiktok.com/@thiprovaai" target="_blank" rel="noopener">TikTok <span class="handle">@thiprovaai</span></a>
@@ -1564,7 +1564,7 @@
           var info=card.querySelector('.info'); if(info) info.appendChild(hint); else card.appendChild(hint);
           bindClick(card, b.getAttribute('data-prod'));
         });
-        document.querySelectorAll('.hero .slide').forEach(function(s){ var id=instaToProd[s.getAttribute('href')]; if(id) bindClick(s,id); });
+        document.querySelectorAll('.hero .slide').forEach(function(s){ if(s.hasAttribute('data-external')) return; var href=s.getAttribute('href'); var id=instaToProd[href]; if(!id && href && href.indexOf('#produto/')===0) id=href.slice(9); if(id) bindClick(s,id); });
         document.querySelectorAll('.vtile, .hcard').forEach(function(s){
           var img=s.querySelector('img'); var id=img?imgToProd[img.getAttribute('src')]:null;
           if(!id) id=instaToProd[s.getAttribute('href')];
