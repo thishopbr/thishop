@@ -1555,7 +1555,7 @@
         function openCategory(key, push){
           var cat = CATEGORIES[key]; if(!cat || !PRODUCTS) return;
           var list;
-          if(key === 'ofertas'){
+          if(key === 'comparativos'){ list = []; } else if(key === 'ofertas'){
             var ids = [];
             document.querySelectorAll('[data-deal-card]').forEach(function(c){ var id = c.getAttribute('data-deal-open'); if(id && ids.indexOf(id) < 0) ids.push(id); });
             list = ids.map(function(id){ return PRODUCTS[id]; }).filter(Boolean);
