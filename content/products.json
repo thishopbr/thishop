@@ -1,6 +1,90 @@
 {
  "products": [
   {
+   "id": "fini-palitinhos-mochilas",
+   "order": -6,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Fini Palitinhos Azedinhos e Mochilas Azedinhas 80 g",
+   "short": "Fini Palitinhos e Mochilas",
+   "title": "Fini lança Palitinhos e Mochilas Azedinhas em novos formatos",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "12 de dezembro de 2026",
+   "newsDate": "12 de dez. de 2026",
+   "postLabel": "Post no Instagram: 12 de dezembro de 2026",
+   "launch": "Dezembro de 2026",
+   "stat": "Instagram",
+   "img": "assets/fini-palitinhos-mochilas-45.jpg",
+   "alt": "Arte dos pacotes Fini Palitinhos Azedinhos e Mochilas Azedinhas de 80 g",
+   "thumbAlt": "Pacotes Fini Palitinhos e Mochilas Azedinhas",
+   "video": null,
+   "poster": null,
+   "caption": "Os dois formatos novos da Fini: Palitinhos em mini picolé e Mochilas em mochilinha escolar.",
+   "price": null,
+   "priceNote": "Preço ainda não divulgado. Lançamento de dezembro de 2026, já chegando às lojas.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg3aUlqySJX/",
+   "rowLink": "#produto/fini-palitinhos-mochilas",
+   "excerpt": "A Fini não para: chegaram os Palitinhos Azedinhos, em formato de mini picolé, e as Mochilas Azedinhas, em formato de mochilinha escolar. Pacotes de 80 g.",
+   "lead": "A Fini não para! Dois formatos novos chegaram para quem ama aquele azedinho que faz a gente fechar o olho.",
+   "about": [
+    "Os Palitinhos Azedinhos vêm em pacote de 80 g com balas de gelatina em formato de mini picolé, no sabor limão com framboesa — a combinação cítrica e docinha na medida, com a cobertura azedinha clássica da marca.",
+    "Já as Mochilas Azedinhas, também de 80 g, trazem as gelatinas em formato de mochilinha escolar, em sabores sortidos: laranja com morango, limão com framboesa e maçã verde com amora. É o tipo de formato que vira coleção na hora.",
+    "Os dois lançamentos são de dezembro de 2026 e já estão chegando às lojas de doces e supermercados. Quem acompanha os lançamentos da Fini sabe: formato novo some rápido da prateleira."
+   ],
+   "high": [
+    "Palitinhos Azedinhos 80 g em formato de mini picolé",
+    "Sabor limão com framboesa",
+    "Mochilas Azedinhas 80 g em formato de mochilinha escolar",
+    "Sabores sortidos: laranja com morango, limão com framboesa e maçã verde com amora",
+    "Lançamento de dezembro de 2026"
+   ],
+   "specs": [
+    {
+     "label": "Produtos",
+     "value": "Fini Palitinhos Azedinhos e Fini Mochilas Azedinhas"
+    },
+    {
+     "label": "Peso",
+     "value": "80 g cada pacote"
+    },
+    {
+     "label": "Palitinhos",
+     "value": "Mini picolé, sabor limão com framboesa"
+    },
+    {
+     "label": "Mochilas",
+     "value": "Mochilinha escolar, sabores sortidos"
+    }
+   ],
+   "sources": [],
+   "cmpSub": null,
+   "stickyText": "Lançamento de dezembro de 2026",
+   "trustList": [
+    "Mini panettone de 130 g bem recheado",
+    "Doce de leite clássico da Havanna",
+    "Edição especial de Natal 2026",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O mini panettone está chegando aos <b>supermercados de todo o Brasil</b> e às <b>lojas de fábrica do Grupo Marilan em São Paulo</b>, com preços vistos entre <b>R$ 22,90 e R$ 25,90</b>.</p><p>É uma <b>edição especial de Natal</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Natal 2026, enquanto durarem os estoques.",
+   "noBuyHeadline": "Já chegando às lojas",
+   "images": []
+  },
+  {
    "id": "mcdonalds-uno-anime",
    "order": -5,
    "inNews": true,
@@ -3622,7 +3706,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>O Marsh Mix Sonhos está à venda desde <b>outubro de 2026</b> no <b>e-commerce oficial da Fini</b> e nos <b>principais canais de venda</b> do país.</p><p>São dois tamanhos: <b>70 g por R$ 7,77</b> e <b>200 g por R$ 12,93</b>.</p>",
    "howNoteText": "À venda no e-commerce oficial da Fini e nos principais canais de venda do país.",
-   "noBuyHeadline": "À venda no e-commerce oficial da Fini"
+   "noBuyHeadline": "À venda no e-commerce oficial da Fini",
+   "inHighlights": true
   },
   {
    "id": "ventilador-britania-bvt450",
