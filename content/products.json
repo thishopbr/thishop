@@ -1,6 +1,107 @@
 {
  "products": [
   {
+   "id": "mcdonalds-uno-anime",
+   "order": -5,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald's × UNO Anime — My Hero Academia, Boruto, Naruto e Spy x Family",
+   "short": "McDonald's × UNO Anime",
+   "title": "UNO e UNO Flip! de anime invadem o McLanche Feliz dos EUA",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "12 de dezembro de 2026",
+   "newsDate": "12 de dez. de 2026",
+   "postLabel": "Post no Instagram: 12 de dezembro de 2026",
+   "launch": "15 de dezembro de 2026 nos EUA",
+   "stat": "Instagram",
+   "img": "assets/mcdonalds-uno-anime-45.jpg",
+   "alt": "Arte dos baralhos UNO e UNO Flip! de My Hero Academia, Boruto, Naruto e Spy x Family do McLanche Feliz",
+   "thumbAlt": "Baralhos UNO Anime do McLanche Feliz",
+   "video": null,
+   "poster": null,
+   "caption": "Os baralhos UNO e UNO Flip! das quatro franquias de anime da campanha.",
+   "price": null,
+   "priceNote": "Campanha dos Estados Unidos, a partir de 15 de dezembro de 2026, em restaurantes participantes e enquanto durarem os estoques. Sem previsão para o Brasil.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg2xPDjlYky/",
+   "rowLink": "#produto/mcdonalds-uno-anime",
+   "excerpt": "O McLanche Feliz dos EUA vai distribuir baralhos UNO e UNO Flip! de My Hero Academia, Boruto, Naruto e Spy x Family a partir de 15 de dezembro.",
+   "lead": "Já imaginou tirar um \"+4\" com a cara do seu personagem favorito? O McDonald's dos Estados Unidos juntou UNO com quatro franquias de anime no McLanche Feliz.",
+   "about": [
+    "A campanha UNO x Anime chega aos restaurantes participantes dos EUA em 15 de dezembro de 2026: cada McLanche Feliz acompanha um mini baralho temático, enquanto durarem os estoques. As franquias são My Hero Academia, Boruto, Naruto e Spy x Family, com personagens como Deku, Bakugo, Naruto, Sakura, Boruto, Sarada, Anya e Loid nas cartas e nas caixinhas.",
+    "Além do UNO clássico, a coleção inclui versões UNO Flip!, aquela em que o baralho vira e o jogo muda de lado. A campanha já passou por outros países ao longo de 2026, como Alemanha e Japão, com formações um pouco diferentes em cada lugar.",
+    "Por enquanto, é uma campanha americana, sem previsão de chegada ao Brasil. Para quem coleciona brindes de fast-food e curte anime, é daquelas coleções que fazem a gente torcer para o Méqui trazer para cá também."
+   ],
+   "high": [
+    "Quatro franquias: My Hero Academia, Boruto, Naruto e Spy x Family",
+    "Baralhos UNO e UNO Flip! colecionáveis",
+    "Um baralho por McLanche Feliz",
+    "A partir de 15 de dezembro de 2026 nos EUA",
+    "Sem previsão para o Brasil"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Mini baralhos UNO e UNO Flip! temáticos de anime"
+    },
+    {
+     "label": "Franquias",
+     "value": "My Hero Academia, Boruto, Naruto e Spy x Family"
+    },
+    {
+     "label": "Onde",
+     "value": "McDonald's dos Estados Unidos, restaurantes participantes"
+    },
+    {
+     "label": "Quando",
+     "value": "A partir de 15 de dezembro de 2026, enquanto durarem os estoques"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Attractions Magazine",
+     "url": "https://attractionsmagazine.com/mcdonalds-uno-anime-happy-meal-us/"
+    }
+   ],
+   "cmpSub": null,
+   "stickyText": "A partir de 15 de dezembro nos EUA",
+   "trustList": [
+    "Mini panettone de 130 g bem recheado",
+    "Doce de leite clássico da Havanna",
+    "Edição especial de Natal 2026",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O mini panettone está chegando aos <b>supermercados de todo o Brasil</b> e às <b>lojas de fábrica do Grupo Marilan em São Paulo</b>, com preços vistos entre <b>R$ 22,90 e R$ 25,90</b>.</p><p>É uma <b>edição especial de Natal</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Natal 2026, enquanto durarem os estoques.",
+   "noBuyHeadline": "Campanha dos EUA, sem previsão para o Brasil",
+   "images": [
+    {
+     "src": "assets/mcdonalds-uno-anime-personagens-45.jpg",
+     "alt": "Deku, Naruto, Boruto e Anya nas cartas da campanha UNO x Anime",
+     "cap": "Os quatro protagonistas da campanha"
+    },
+    {
+     "src": "assets/mcdonalds-uno-anime-poster-45.jpg",
+     "alt": "Pôster da campanha UNO x Anime com Naruto, Anya, Boruto e Deku",
+     "cap": "Pôster oficial da campanha"
+    }
+   ]
+  },
+  {
    "id": "fini-carnaval-azedinho",
    "order": -4,
    "inNews": true,
