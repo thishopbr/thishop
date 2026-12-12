@@ -1,6 +1,115 @@
 {
  "products": [
   {
+   "id": "fini-carnaval-azedinho",
+   "order": -4,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Fini Carnaval Azedinho — Bloco, Desfile, Trio e Ritmo 35 g",
+   "short": "Fini Carnaval Azedinho",
+   "title": "Fini entra no clima de Carnaval com quatro pacotinhos azedinhos",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "12 de dezembro de 2026",
+   "newsDate": "12 de dez. de 2026",
+   "postLabel": "Post no Instagram: 12 de dezembro de 2026",
+   "launch": "Carnaval de 2027",
+   "stat": "Instagram",
+   "img": "assets/fini-carnaval-azedinho-45.jpg",
+   "alt": "Arte dos quatro pacotinhos Fini de Carnaval — Bloco, Desfile, Trio e Ritmo Azedinho — em cenário de festa com máscara e confetes",
+   "thumbAlt": "Pacotinhos Fini Bloco, Desfile, Trio e Ritmo Azedinho",
+   "video": null,
+   "poster": null,
+   "caption": "Os quatro pacotinhos da linha de Carnaval da Fini: Bloco, Desfile, Trio e Ritmo Azedinho.",
+   "price": null,
+   "priceNote": null,
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg2JaL4lArL/",
+   "rowLink": "#produto/fini-carnaval-azedinho",
+   "excerpt": "A Fini já entrou no clima de Carnaval: são quatro pacotinhos de gelatina azedinha — Bloco, Desfile, Trio e Ritmo — de 35 g, nos sabores kiwi, morango e tangerina.",
+   "lead": "Nem chegou o Natal direito e a Fini já está de olho no Carnaval: a marca lançou quatro pacotinhos de gelatina azedinha em clima de folia.",
+   "about": [
+    "São quatro versões colecionáveis de 35 g: Bloco Azedinho, Desfile Azedinho, Trio Azedinho e Ritmo Azedinho. Cada embalagem traz uma cena diferente da festa — do bloco de rua ao trio elétrico — e as balas vêm nos sabores kiwi, morango e tangerina, com aquela cobertura azedinha que é marca registrada da Fini.",
+    "O formato pequeno é pensado para acompanhar a folia: cabe no bolso, na pochete e na bolsa de quem vai pular Carnaval, e também funciona como lembrancinha para montar kits de festa.",
+    "A novidade chega às prateleiras de supermercados e lojas de doces para a temporada de Carnaval de 2027. Como toda edição temática da Fini, deve ficar disponível por tempo limitado — quem coleciona os pacotinhos da marca já pode começar a caça aos quatro."
+   ],
+   "high": [
+    "Quatro pacotinhos: Bloco, Desfile, Trio e Ritmo Azedinho",
+    "Balas de gelatina azedinhas de 35 g",
+    "Sabores kiwi, morango e tangerina",
+    "Embalagens temáticas de Carnaval, colecionáveis",
+    "Edição para a temporada de Carnaval de 2027"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Gelatinas Fini Bloco, Desfile, Trio e Ritmo Azedinho"
+    },
+    {
+     "label": "Peso",
+     "value": "35 g cada pacotinho"
+    },
+    {
+     "label": "Sabores",
+     "value": "Kiwi, morango e tangerina"
+    },
+    {
+     "label": "Tipo",
+     "value": "Balas de gelatina azedinhas"
+    },
+    {
+     "label": "Edição",
+     "value": "Temática de Carnaval"
+    }
+   ],
+   "sources": [],
+   "images": [
+    {
+     "src": "assets/fini-bloco-azedinho-45.jpg",
+     "alt": "Pacotinho rosa Fini Bloco Azedinho em cenário de Carnaval",
+     "cap": "Bloco Azedinho"
+    },
+    {
+     "src": "assets/fini-desfile-azedinho-45.jpg",
+     "alt": "Pacotinho azul Fini Desfile Azedinho em cenário de Carnaval",
+     "cap": "Desfile Azedinho"
+    },
+    {
+     "src": "assets/fini-trio-azedinho-45.jpg",
+     "alt": "Pacotinho verde-água Fini Trio Azedinho em cenário de Carnaval",
+     "cap": "Trio Azedinho"
+    },
+    {
+     "src": "assets/fini-ritmo-azedinho-45.jpg",
+     "alt": "Pacotinho laranja Fini Ritmo Azedinho em cenário de Carnaval",
+     "cap": "Ritmo Azedinho"
+    }
+   ],
+   "cmpSub": null,
+   "stickyText": "Nos supermercados e lojas de doces",
+   "trustList": [
+    "Quatro pacotinhos colecionáveis de 35 g",
+    "Sabores kiwi, morango e tangerina",
+    "Edição temática de Carnaval",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — disponibilidade conferida no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>Os pacotinhos de Carnaval da Fini chegam aos <b>supermercados e lojas de doces</b> para a temporada de <b>Carnaval de 2027</b>.</p><p>É uma <b>edição temática</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Carnaval, enquanto durarem os estoques.",
+   "noBuyHeadline": "Nos supermercados e lojas de doces"
+  },
+  {
    "id": "casa-suica-havanna",
    "order": -3,
    "inNews": true,
@@ -124,10 +233,10 @@
    "caption": "Os cinco ursinhos Bearista de Natal da Starbucks: Aspen, Goldie, Bunny, Joy e Reiny, em caixa-surpresa.",
    "price": "R$ 280 a R$ 290",
    "priceNote": "Entre R$ 280 e R$ 290, a partir de 15 de dezembro de 2026, em lojas selecionadas da Starbucks no Brasil, enquanto durarem os estoques.",
-   "noBuy": true,
+   "noBuy": false,
    "isPromo": false,
-   "buyLabel": null,
-   "buyLink": null,
+   "buyLabel": "Comprar",
+   "buyLink": "https://s.shopee.com.br/LpVFJmVeT",
    "instaLink": "https://www.instagram.com/p/Dg0N5Uoyx7d/",
    "rowLink": "#produto/starbucks-bearista-natal",
    "excerpt": "Os copos de urso mais cobiçados da Starbucks chegam ao Brasil em caixa-surpresa: são 5 modelos natalinos de vidro, incluindo o raríssimo Goldie dourado. A partir de 15 de dezembro, entre R$ 280 e R$ 290.",
