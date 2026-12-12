@@ -29,7 +29,7 @@
    "poster": null,
    "caption": "Os quatro pacotinhos da linha de Carnaval da Fini: Bloco, Desfile, Trio e Ritmo Azedinho.",
    "price": null,
-   "priceNote": null,
+   "priceNote": "Preço ainda não divulgado. A novidade chega para a temporada de Carnaval de 2027.",
    "noBuy": true,
    "isPromo": false,
    "buyLabel": null,
@@ -231,27 +231,27 @@
    "video": null,
    "poster": null,
    "caption": "Os cinco ursinhos Bearista de Natal da Starbucks: Aspen, Goldie, Bunny, Joy e Reiny, em caixa-surpresa.",
-   "price": "R$ 280 a R$ 290",
-   "priceNote": "Entre R$ 280 e R$ 290, a partir de 15 de dezembro de 2026, em lojas selecionadas da Starbucks no Brasil, enquanto durarem os estoques.",
+   "price": null,
+   "priceNote": null,
    "noBuy": false,
    "isPromo": false,
    "buyLabel": "Comprar",
    "buyLink": "https://s.shopee.com.br/LpVFJmVeT",
    "instaLink": "https://www.instagram.com/p/Dg0N5Uoyx7d/",
    "rowLink": "#produto/starbucks-bearista-natal",
-   "excerpt": "Os copos de urso mais cobiçados da Starbucks chegam ao Brasil em caixa-surpresa: são 5 modelos natalinos de vidro, incluindo o raríssimo Goldie dourado. A partir de 15 de dezembro, entre R$ 280 e R$ 290.",
+   "excerpt": "Os copos de urso mais cobiçados da Starbucks chegam ao Brasil em caixa-surpresa: são 5 modelos natalinos de vidro, incluindo o raríssimo Goldie dourado. A partir de 15 de dezembro.",
    "lead": "Prepare a sorte: os ursinhos Bearista de Natal da Starbucks desembarcam no Brasil em formato blind box, a caixa-surpresa em que você só descobre qual modelo tirou depois de abrir.",
    "about": [
     "A coleção Bearista Glass Cold Cup – Surprise Box Edition reúne cinco copos de vidro soprado à mão em formato de urso, cada um com sua personalidade natalina: Aspen, o esquiador; Reiny, a rena que ama filmes clássicos de Natal; Bunny, o coelhinho da neve cujo copo muda de cor com bebida gelada; Joy, a patinadora colecionadora de globos de neve; e Goldie, o urso dourado, o modelo raro e mais difícil de encontrar da coleção.",
     "Cada caixa acompanha um cartão de personalidade do personagem, com a tradição natalina dele e a bebida favorita na Starbucks. Lá fora, a coleção foi lançada em 10 de novembro de 2026 em lojas selecionadas, por US$ 39,95, com limite de duas caixas por cliente — e virou um dos itens mais disputados da temporada.",
-    "No Brasil, os ursinhos chegam a partir de 15 de dezembro de 2026, em lojas selecionadas da Starbucks, com preço entre R$ 280 e R$ 290, enquanto durarem os estoques. Como é caixa-surpresa, completar os cinco — principalmente o Goldie — vai depender da sorte (e de chegar cedo)."
+    "No Brasil, os ursinhos chegam a partir de 15 de dezembro de 2026, em lojas selecionadas da Starbucks, enquanto durarem os estoques. Como é caixa-surpresa, completar os cinco — principalmente o Goldie — vai depender da sorte (e de chegar cedo)."
    ],
    "high": [
     "5 modelos natalinos em caixa-surpresa (blind box)",
     "Goldie dourado é o modelo raro da coleção",
     "Bunny muda de cor com bebida gelada",
     "Copo de vidro soprado à mão + cartão de personalidade",
-    "A partir de 15 de dezembro, entre R$ 280 e R$ 290"
+    "A partir de 15 de dezembro"
    ],
    "specs": [
     {
@@ -271,10 +271,6 @@
      "value": "Cartão de personalidade do personagem"
     },
     {
-     "label": "Preço no Brasil",
-     "value": "Entre R$ 280 e R$ 290"
-    },
-    {
      "label": "Onde encontrar",
      "value": "Lojas selecionadas da Starbucks no Brasil"
     },
@@ -288,10 +284,10 @@
     }
    ],
    "sources": [
-    "Informações da coleção Bearista de Natal conferidas em 11 de dezembro de 2026: cinco personagens, copo de vidro soprado à mão, lançamento no exterior em 10 de novembro de 2026 e chegada ao Brasil a partir de 15 de dezembro, entre R$ 280 e R$ 290, em lojas selecionadas."
+    "Informações da coleção Bearista de Natal conferidas em 11 de dezembro de 2026: cinco personagens, copo de vidro soprado à mão, lançamento no exterior em 10 de novembro de 2026 e chegada ao Brasil a partir de 15 de dezembro, em lojas selecionadas."
    ],
    "cmpSub": null,
-   "stickyText": "A partir de 15 de dezembro, entre R$ 280 e R$ 290",
+   "stickyText": "A partir de 15 de dezembro nas lojas Starbucks",
    "trustList": [
     "5 ursinhos natalinos em caixa-surpresa",
     "Goldie dourado é o raro da coleção",
@@ -300,7 +296,7 @@
    ],
    "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
    "howTitleText": "Como conseguir",
-   "howHtml": "<p>Os copos Bearista de Natal chegam ao Brasil a partir de <b>15 de dezembro de 2026</b>, em <b>lojas selecionadas da Starbucks</b>, com preço entre <b>R$ 280 e R$ 290</b>, enquanto durarem os estoques.</p><p>É <b>caixa-surpresa</b>: você só descobre qual dos cinco ursinhos tirou ao abrir — o dourado <b>Goldie</b> é o modelo raro.</p>",
+   "howHtml": "<p>Os copos Bearista de Natal chegam ao Brasil a partir de <b>15 de dezembro de 2026</b>, em <b>lojas selecionadas da Starbucks</b>, enquanto durarem os estoques.</p><p>É <b>caixa-surpresa</b>: você só descobre qual dos cinco ursinhos tirou ao abrir — o dourado <b>Goldie</b> é o modelo raro.</p>",
    "howNoteText": "Edição limitada de Natal, enquanto durarem os estoques.",
    "noBuyHeadline": "A partir de 15 de dezembro nas lojas Starbucks"
   },
