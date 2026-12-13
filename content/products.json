@@ -1,6 +1,87 @@
 {
  "products": [
   {
+   "id": "minimark-pixar-cinemark",
+   "order": -9,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Minimark Pixar Cinemark — 7 colecionáveis surpresa",
+   "short": "Minimark Pixar Cinemark",
+   "title": "Revelado: próximo Minimark da Cinemark é da Pixar, com 7 colecionáveis",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "13 de dezembro de 2026",
+   "newsDate": "13 de dez. de 2026",
+   "postLabel": "Post no Instagram: 13 de dezembro de 2026",
+   "launch": "Vendas a partir de 24 de dezembro de 2026",
+   "stat": "Instagram",
+   "img": "assets/minimark-pixar-cinemark-45.jpg",
+   "alt": "Arte do Minimark Pixar da Cinemark com Woody, Buzz Lightyear e Jessie",
+   "thumbAlt": "Minimark Pixar da Cinemark com Woody, Buzz e Jessie",
+   "video": null,
+   "poster": null,
+   "caption": "Os três primeiros Minimark Pixar revelados: Woody, Buzz Lightyear e Jessie.",
+   "price": null,
+   "priceNote": "Preço ainda não divulgado. Vendas a partir de 24 de dezembro de 2026, edição exclusiva e limitada, nos cinemas Cinemark.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg5sItmSSXx/",
+   "rowLink": "#produto/minimark-pixar-cinemark",
+   "excerpt": "A Cinemark revelou: o próximo Minimark é da Pixar! São 7 colecionáveis exclusivos surpresa na base do copo — Woody, Buzz Lightyear e Jessie já foram mostrados.",
+   "lead": "Revelado! O próximo Minimark da Cinemark é da Pixar, e a coleção já começou com três clássicos de Toy Story.",
+   "about": [
+    "A Cinemark mostrou os três primeiros colecionáveis da nova edição do Minimark, o copo com miniatura surpresa na base: Woody, Buzz Lightyear e Jessie, o trio mais querido de Toy Story.",
+    "Ao todo serão 7 colecionáveis exclusivos da Pixar. Os outros quatro ainda não foram revelados — a Cinemark promete mostrar os próximos em breve, e a gente fica de olho para atualizar aqui.",
+    "As vendas começam em 24 de dezembro de 2026, em edição exclusiva e limitada. Quem coleciona Minimark sabe: os personagens mais procurados somem nos primeiros dias."
+   ],
+   "high": [
+    "7 colecionáveis exclusivos surpresa da Pixar",
+    "Woody, Buzz Lightyear e Jessie já revelados",
+    "Outros 4 personagens ainda serão mostrados",
+    "Vendas a partir de 24 de dezembro de 2026",
+    "Edição exclusiva e limitada da Cinemark"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Minimark Pixar — Cinemark"
+    },
+    {
+     "label": "Personagens",
+     "value": "7 no total; Woody, Buzz e Jessie revelados"
+    },
+    {
+     "label": "Vendas",
+     "value": "A partir de 24 de dezembro de 2026"
+    }
+   ],
+   "sources": [],
+   "cmpSub": null,
+   "stickyText": "Vendas a partir de 24 de dezembro de 2026",
+   "trustList": [
+    "Mini panettone de 130 g bem recheado",
+    "Doce de leite clássico da Havanna",
+    "Edição especial de Natal 2026",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O mini panettone está chegando aos <b>supermercados de todo o Brasil</b> e às <b>lojas de fábrica do Grupo Marilan em São Paulo</b>, com preços vistos entre <b>R$ 22,90 e R$ 25,90</b>.</p><p>É uma <b>edição especial de Natal</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Natal 2026, enquanto durarem os estoques.",
+   "noBuyHeadline": "Chega em 24 de dezembro de 2026 nos cinemas Cinemark",
+   "images": []
+  },
+  {
    "id": "coca-cola-promo-pratos",
    "order": -8,
    "inHighlights": false,
