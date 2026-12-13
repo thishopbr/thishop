@@ -1,6 +1,98 @@
 {
  "products": [
   {
+   "id": "monster-protein-energy",
+   "order": -7,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Monster + Protein Energy — Chocolate e Vanilla",
+   "short": "Monster + Protein Energy",
+   "title": "Monster com proteína? Novo energético tem 30 g de proteína por lata",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "13 de dezembro de 2026",
+   "newsDate": "13 de dez. de 2026",
+   "postLabel": "Post no Instagram: 13 de dezembro de 2026",
+   "launch": "Março de 2027 nos EUA",
+   "stat": "Instagram",
+   "img": "assets/monster-protein-energy-45.jpg",
+   "alt": "Arte das latas slim Monster + Protein Energy nos sabores Chocolate e Vanilla",
+   "thumbAlt": "Latas Monster + Protein Energy Chocolate e Vanilla",
+   "video": null,
+   "poster": null,
+   "caption": "As latas slim do Monster + Protein Energy: Chocolate e Vanilla.",
+   "price": null,
+   "priceNote": "Produto ainda não lançado: chega aos Estados Unidos em março de 2027. Preço não divulgado e sem previsão para o Brasil.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg5TYpdytdJ/",
+   "rowLink": "#produto/monster-protein-energy",
+   "excerpt": "A Monster entrou de vez no mundo fitness: o Monster + Protein Energy junta 30 g de proteína com 160 mg de cafeína numa lata slim de 325 ml, nos sabores Chocolate e Vanilla.",
+   "lead": "Monster com proteína?! A marca de energéticos anunciou uma bebida que mistura o mundo fitness com o pré-treino na mesma lata.",
+   "about": [
+    "O Monster + Protein Energy vem em lata slim de 11 oz (325 ml) com 30 g de proteína completa por unidade — número de shake proteico pronto, não de energético comum. Para completar o pacote, são 160 mg de cafeína, 6 g de fibra prebiótica, zero açúcar e entre 170 e 190 calorias por lata.",
+    "Os sabores de estreia são Chocolate e Vanilla, em visual bem diferente das latas tradicionais da Monster: fundo claro, letras grandes e cara de produto de academia.",
+    "O lançamento está marcado para março de 2027 nos Estados Unidos. Ainda não há preço divulgado nem previsão de chegada ao Brasil — mas, pelo tamanho da novidade, é o tipo de produto que a gente fica de olho para trazer qualquer atualização."
+   ],
+   "high": [
+    "30 g de proteína completa por lata",
+    "160 mg de cafeína e 6 g de fibra prebiótica",
+    "Zero açúcar, 170 a 190 calorias",
+    "Sabores Chocolate e Vanilla, lata slim de 325 ml",
+    "Lançamento nos EUA em março de 2027"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Monster + Protein Energy"
+    },
+    {
+     "label": "Sabores",
+     "value": "Chocolate e Vanilla"
+    },
+    {
+     "label": "Lata",
+     "value": "Slim, 11 oz (325 ml)"
+    },
+    {
+     "label": "Proteína",
+     "value": "30 g por lata"
+    },
+    {
+     "label": "Cafeína",
+     "value": "160 mg"
+    },
+    {
+     "label": "Lançamento",
+     "value": "Março de 2027, nos Estados Unidos"
+    }
+   ],
+   "sources": [],
+   "cmpSub": null,
+   "stickyText": "Lançamento em março de 2027 nos EUA",
+   "trustList": [
+    "Mini panettone de 130 g bem recheado",
+    "Doce de leite clássico da Havanna",
+    "Edição especial de Natal 2026",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O mini panettone está chegando aos <b>supermercados de todo o Brasil</b> e às <b>lojas de fábrica do Grupo Marilan em São Paulo</b>, com preços vistos entre <b>R$ 22,90 e R$ 25,90</b>.</p><p>É uma <b>edição especial de Natal</b>, por tempo limitado.</p>",
+   "howNoteText": "Edição de Natal 2026, enquanto durarem os estoques.",
+   "noBuyHeadline": "Ainda não lançado — chega em março de 2027 nos EUA",
+   "images": []
+  },
+  {
    "id": "fini-palitinhos-mochilas",
    "order": -6,
    "inNews": true,
@@ -665,7 +757,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>O <b>picolé</b> está em mais de <b>3 mil pontos de venda</b> — mercados e empórios selecionados e os <b>carrinhos de praia da Rochinha</b> — por <b>R$ 17,50</b> (preço sugerido).</p><p>O <b>sorvete de massa</b> é exclusivo das <b>23 lojas da Rochinha</b> em São Paulo, Paraná e Santa Catarina, a partir de <b>R$ 19,90</b> (100 g, no potinho ou na casquinha).</p>",
    "howNoteText": "Picolé em mais de 3 mil pontos de venda; sorvete de massa só nas lojas da Rochinha (SP, PR e SC).",
-   "noBuyHeadline": "À venda em mercados e empórios selecionados e nas lojas da Rochinha"
+   "noBuyHeadline": "À venda em mercados e empórios selecionados e nas lojas da Rochinha",
+   "inHighlights": true
   },
   {
    "id": "italac",
