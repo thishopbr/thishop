@@ -1,6 +1,94 @@
 {
  "products": [
   {
+   "id": "coca-cola-promo-pratos",
+   "order": -8,
+   "inHighlights": false,
+   "name": "Coca-Cola Promo Pratos — Prato de Sobremesa de Natal",
+   "short": "Coca-Cola Promo Pratos",
+   "title": "Promo Pratos da Coca-Cola troca compra por prato de sobremesa de Natal",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "date": "13 de dezembro de 2026",
+   "newsDate": "13 de dez. de 2026",
+   "postLabel": null,
+   "launch": "11 a 24 de dezembro de 2026",
+   "stat": "Instagram",
+   "img": "assets/coca-cola-promo-pratos-45.jpg",
+   "alt": "Arte da promoção Promo Pratos da Coca-Cola com o prato de sobremesa de Natal",
+   "thumbAlt": "Prato de sobremesa de Natal da Promo Pratos Coca-Cola",
+   "video": null,
+   "poster": null,
+   "caption": "O prato de sobremesa de Natal da promoção Promo Pratos da Coca-Cola.",
+   "price": null,
+   "priceNote": "Brinde da promoção — não está à venda. Você ganha o prato comprando R$ 30 ou mais em Coca-Cola Original ou Zero Açúcar PET 1 L, 1,5 L ou 2 L na mesma nota, em loja participante.",
+   "noBuy": false,
+   "isPromo": true,
+   "buyLabel": "Consultar lojas participantes",
+   "buyLink": "https://promopratos.com.br/",
+   "instaLink": null,
+   "rowLink": "#produto/coca-cola-promo-pratos",
+   "excerpt": "De 11 a 24 de dezembro, comprando R$ 30 ou mais em Coca-Cola PET nas lojas participantes, você troca a nota por 1 prato de sobremesa de Natal. São 7 mil pratos.",
+   "lead": "A Coca-Cola entrou no clima de Natal com a Promo Pratos: comprou, trocou, levou um prato de sobremesa natalino para casa.",
+   "about": [
+    "Funciona assim: de 11 a 24 de dezembro de 2026, comprando R$ 30 ou mais em Coca-Cola Original ou Zero Açúcar nas garrafas PET de 1 L, 1,5 L ou 2 L, na mesma nota fiscal, você troca por 1 prato de sobremesa de Natal direto no balcão da loja participante.",
+    "A promoção vale só em cidades e lojas participantes do Paraná, Santa Catarina, Rio Grande do Sul e São Paulo. São 7 mil pratos no total, enquanto durarem os estoques — ou seja, quem deixar para a véspera pode ficar sem.",
+    "Antes de sair de casa, vale conferir se a sua loja participa: no site oficial da promoção dá para buscar os estabelecimentos participantes por cidade. É só tocar no botão aqui da matéria."
+   ],
+   "high": [
+    "De 11 a 24 de dezembro de 2026",
+    "Compre R$ 30 ou mais em Coca-Cola PET 1 L, 1,5 L ou 2 L",
+    "Troque por 1 prato de sobremesa de Natal no balcão",
+    "Lojas participantes em PR, SC, RS e SP",
+    "7 mil pratos, enquanto durarem os estoques"
+   ],
+   "specs": [
+    {
+     "label": "Promoção",
+     "value": "Promo Pratos Coca-Cola"
+    },
+    {
+     "label": "Período",
+     "value": "11 a 24 de dezembro de 2026"
+    },
+    {
+     "label": "Como participar",
+     "value": "R$ 30 ou mais em Coca-Cola Original ou Zero PET na mesma nota"
+    },
+    {
+     "label": "Brinde",
+     "value": "1 prato de sobremesa de Natal"
+    },
+    {
+     "label": "Onde",
+     "value": "Lojas participantes em PR, SC, RS e SP"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Site oficial da promoção",
+     "url": "https://promopratos.com.br/"
+    }
+   ],
+   "cmpSub": null,
+   "stickyText": "Consultar lojas participantes",
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": "<p>Confira se a sua loja participa antes de comprar: busque os <b>estabelecimentos participantes</b> no site oficial da promoção.</p><p><a class=\"btn\" href=\"https://promopratos.com.br/\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block\">🔎 Buscar lojas participantes</a></p><p>Comprando <b>R$ 30 ou mais</b> em Coca-Cola Original ou Zero Açúcar PET de 1 L, 1,5 L ou 2 L na mesma nota, você troca por <b>1 prato de sobremesa de Natal</b> no balcão da loja, de <b>11 a 24 de dezembro de 2026</b>, enquanto durarem os estoques.</p>",
+   "howNoteText": null,
+   "noBuyHeadline": null,
+   "inNews": true,
+   "categories": [
+    "lancamentos"
+   ],
+   "images": []
+  },
+  {
    "id": "monster-protein-energy",
    "order": -7,
    "inNews": true,
@@ -2735,7 +2823,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>A coleção ainda não começou: <b>preço e data de início não foram divulgados</b> pelo Burger King. Quando a rede confirmar as informações, atualizamos a matéria.</p><p>O filme Angry Birds 3: O Filme estreia nos cinemas do Brasil em 1º de janeiro de 2027.</p>",
    "howNoteText": "Preço e data de início da coleção ainda não foram divulgados.",
-   "noBuyHeadline": "Preço ainda não divulgado"
+   "noBuyHeadline": "Preço ainda não divulgado",
+   "inHighlights": true
   },
   {
    "id": "baly-chaveiros",
