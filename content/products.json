@@ -1,6 +1,85 @@
 {
  "products": [
   {
+   "id": "starbucks-pave-frappuccino",
+   "order": -10,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Starbucks Pavê Frappuccino",
+   "short": "Starbucks Pavê Frappuccino",
+   "title": "É pavê ou pacumê? Starbucks lança Pavê Frappuccino de Natal",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "14 de dezembro de 2026",
+   "newsDate": "14 de dez. de 2026",
+   "postLabel": "Post no Instagram: 14 de dezembro de 2026",
+   "launch": "Nas lojas desde 8 de dezembro de 2026",
+   "stat": "Instagram",
+   "img": "assets/starbucks-pave-frappuccino-45.jpg",
+   "alt": "Arte do Pavê Frappuccino da Starbucks com chantilly, calda de chocolate e Chocotube",
+   "thumbAlt": "Copo do Pavê Frappuccino da Starbucks",
+   "video": null,
+   "poster": null,
+   "caption": "O Pavê Frappuccino: chantilly de baunilha, calda de chocolate, granulado e um Chocotube por cima.",
+   "price": null,
+   "priceNote": "A Starbucks não divulgou preço oficial — o valor pode variar conforme a loja. Já está nas lojas desde 8 de dezembro de 2026, por tempo limitado.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dg5cc6YSM8l/",
+   "rowLink": "#produto/starbucks-pave-frappuccino",
+   "excerpt": "A Starbucks entrou no clima de Natal e transformou a sobremesa mais clássica da ceia brasileira em bebida: chegou o Pavê Frappuccino.",
+   "lead": "É pavê ou pacumê? Agora é pabebê! A Starbucks lançou o Pavê Frappuccino, inspirado na sobremesa mais clássica da ceia brasileira.",
+   "about": [
+    "A bebida vem com base de mocha, camadas de chantilly de baunilha, calda de chocolate, granulado e um Chocotube por cima — referência direta à bolacha do pavê. Dá para pedir na versão com café ou só creme.",
+    "O Pavê Frappuccino já está nas lojas desde 8 de dezembro de 2026, por tempo limitado e enquanto durarem os estoques. É item de Natal: quem quiser provar, melhor não deixar para depois da ceia."
+   ],
+   "high": [
+    "Inspirado no pavê, clássico da ceia brasileira",
+    "Base de mocha com chantilly de baunilha",
+    "Calda de chocolate, granulado e Chocotube",
+    "Versão com café ou só creme",
+    "Nas lojas desde 8 de dezembro, por tempo limitado"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Pavê Frappuccino — Starbucks"
+    },
+    {
+     "label": "Versões",
+     "value": "Com café ou só creme"
+    },
+    {
+     "label": "Disponibilidade",
+     "value": "Desde 8 de dezembro de 2026, por tempo limitado"
+    }
+   ],
+   "sources": [],
+   "cmpSub": null,
+   "stickyText": "Nas lojas desde 8 de dezembro, por tempo limitado",
+   "trustList": [
+    "Inspirado no pavê da ceia brasileira",
+    "Base de mocha e chantilly de baunilha",
+    "Com café ou só creme",
+    "Veja todos os detalhes no post do Instagram"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O Pavê Frappuccino já está nas <b>lojas Starbucks desde 8 de dezembro de 2026</b>, por tempo limitado e enquanto durarem os estoques.</p><p>A Starbucks não divulgou preço oficial, então o valor pode variar conforme a loja.</p>",
+   "howNoteText": "Item de Natal, por tempo limitado.",
+   "noBuyHeadline": "Já nas lojas Starbucks, por tempo limitado",
+   "images": []
+  },
+  {
    "id": "minimark-pixar-cinemark",
    "order": -9,
    "inNews": true,
@@ -652,7 +731,7 @@
    "id": "starbucks-bearista-natal",
    "order": -2,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Starbucks Bearista de Natal — Copos de urso em caixa-surpresa",
    "short": "Copos Bearista de Natal da Starbucks",
    "title": "Starbucks traz os copos Bearista de Natal em caixa-surpresa ao Brasil",
