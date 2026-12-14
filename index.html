@@ -1318,7 +1318,7 @@
         var countEl = document.querySelector('.sec-label .count');
         if (countEl && countEl.firstChild) countEl.firstChild.nodeValue = String(Math.min(8, list.length));
       }
-      function newsTime(p){ var s = String(p.newsDate || p.date || ''); var m = s.match(/(\d{1,2})\s+de\s+([a-zç]+)\.?\s+de\s+(\d{4})/i); var months = {jan:0, janeiro:0, fev:1, fevereiro:1, mar:2, 'março':2, abr:3, abril:3, mai:4, maio:4, jun:5, junho:5, jul:6, julho:6, ago:7, agosto:7, set:8, setembro:8, out:9, outubro:9, nov:10, novembro:10, dez:11, dezembro:11}; if(m){ var mo = months[m[2].toLowerCase().replace('.', '')]; if(mo != null) return new Date(+m[3], mo, +m[1]).getTime(); } var m2 = s.match(/([a-zç]+)\.?\s+de\s+(\d{4})/i); if(m2){ var mo2 = months[m2[1].toLowerCase().replace('.', '')]; if(mo2 != null) return new Date(+m2[2], mo2, 1).getTime(); } return 0; } function normCat(s){ return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); } function hasCat(p, k){ var v = []; if(p.catKey !== undefined) v = v.concat(p.catKey); if(p.newsCatKey !== undefined) v = v.concat(p.newsCatKey); if(p.categories !== undefined) v = v.concat(p.categories); for(var i = 0; i < v.length; i++){ if(normCat(v[i]) === k) return true; } return false; } function renderHighlights(list, sel, buy){ var box = document.querySelector(sel || '#destaques .hgrid'); if(!box) return; var html = ''; list.forEach(function(p){ var href = p.instaLink || p.rowLink || ('#produto/' + p.id); var ext = (href.charAt(0) !== '#') ? ' target="_blank" rel="noopener"' : ''; var btn = (buy && p.buyLink && !p.noBuy) ? '<a class="btn hcard-buy" data-prod="' + escHtml(p.id) + '" data-kind="buy" href="' + escHtml(p.buyLink) + '" target="_blank" rel="noopener">' + escHtml(p.buyLabel || 'Comprar') + '</a>' : ''; html += '<div class="hcard"><a href="' + escHtml(href) + '"' + ext + '><img src="' + escHtml(p.img || '') + '" alt="' + escHtml(p.thumbAlt || p.alt || '') + '" loading="lazy"><h3>' + escHtml(p.title || '') + '</h3></a>' + btn + '</div>'; }); box.innerHTML = html; } function applySiteTexts(site){
+      function newsTime(p){ var s = String(p.newsDate || p.date || ''); var m = s.match(/(\d{1,2})\s+de\s+([a-zç]+)\.?\s+de\s+(\d{4})/i); var months = {jan:0, janeiro:0, fev:1, fevereiro:1, mar:2, 'março':2, abr:3, abril:3, mai:4, maio:4, jun:5, junho:5, jul:6, julho:6, ago:7, agosto:7, set:8, setembro:8, out:9, outubro:9, nov:10, novembro:10, dez:11, dezembro:11}; if(m){ var mo = months[m[2].toLowerCase().replace('.', '')]; if(mo != null) return new Date(+m[3], mo, +m[1]).getTime(); } var m2 = s.match(/([a-zç]+)\.?\s+de\s+(\d{4})/i); if(m2){ var mo2 = months[m2[1].toLowerCase().replace('.', '')]; if(mo2 != null) return new Date(+m2[2], mo2, 1).getTime(); } return 0; } function normCat(s){ return String(s == null ? '' : s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); } function hasCat(p, k){ var v = []; if(p.catKey !== undefined) v = v.concat(p.catKey); if(p.newsCatKey !== undefined) v = v.concat(p.newsCatKey); if(p.categories !== undefined) v = v.concat(p.categories); for(var i = 0; i < v.length; i++){ if(normCat(v[i]) === k) return true; } return false; } function renderHighlights(list, sel, buy){ var box = document.querySelector(sel || '#destaques .hgrid'); if(!box) return; var html = ''; list.forEach(function(p){ var href = buy ? (p.instaLink || p.rowLink || ('#produto/' + p.id)) : ('#produto/' + p.id); var ext = (href.charAt(0) !== '#') ? ' target="_blank" rel="noopener"' : ''; var btn = (buy && p.buyLink && !p.noBuy) ? '<a class="btn hcard-buy" data-prod="' + escHtml(p.id) + '" data-kind="buy" href="' + escHtml(p.buyLink) + '" target="_blank" rel="noopener">' + escHtml(p.buyLabel || 'Comprar') + '</a>' : ''; html += '<div class="hcard"><a href="' + escHtml(href) + '"' + ext + '><img src="' + escHtml(p.img || '') + '" alt="' + escHtml(p.thumbAlt || p.alt || '') + '" loading="lazy"><h3>' + escHtml(p.title || '') + '</h3></a>' + btn + '</div>'; }); box.innerHTML = html; } function applySiteTexts(site){
         if(!site) return;
         if (site.pageTitle) document.title = site.pageTitle;
         var tag = document.querySelector('.masthead .tag'); if (tag && site.logoTag) tag.textContent = site.logoTag;
@@ -1564,7 +1564,7 @@
           comparativos: { title: 'Comparativos: qual vale mais a pena?', buy: false, pick: null }
         };
         var currentCat = null;
-        function openCategory(key, push){
+        function openCategory(key, push, keepY){
           var cat = CATEGORIES[key]; if(!cat || !PRODUCTS) return;
           var list;
           if(key === 'comparativos'){ list = []; } else if(key === 'ofertas'){
@@ -1595,7 +1595,7 @@
           document.getElementById('comparePage').hidden = true;
           document.getElementById('categoryPage').hidden = false;
           document.title = cat.title + ' — ThiShop';
-          window.scrollTo(0,0);
+          window.scrollTo(0, keepY || 0);
           if(push !== false){ try{ history.pushState({cat:key}, '', '#categoria/' + key); }catch(e){ location.hash = 'categoria/' + key; } }
         }
         function closeCategory(push){
@@ -1608,7 +1608,7 @@
         }
         document.getElementById('catBack').addEventListener('click', function(){ closeCategory(true); });
         document.querySelectorAll('a[href^="#categoria/"]').forEach(function(a){
-          a.addEventListener('click', function(e){ e.preventDefault(); openCategory(a.getAttribute('href').slice(11), true); });
+          a.addEventListener('click', function(e){ e.preventDefault(); openCategory(a.getAttribute('href').slice(11), true, a.classList.contains('veja-mais') ? window.scrollY : 0); });
         });
         document.getElementById('ppBack').addEventListener('click', function(){ closeProduct(true); });
         document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
