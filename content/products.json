@@ -86,7 +86,7 @@
    "inHighlights": false,
    "name": "Minimark Pixar Cinemark — 7 colecionáveis surpresa",
    "short": "Minimark Pixar Cinemark",
-   "title": "Revelado: próximo Minimark da Cinemark é da Pixar, com 7 colecionáveis",
+   "title": "Agora só falta 1: Minimark Pixar já tem 6 colecionáveis revelados",
    "cat": "Colecionáveis",
    "catLabel": "Colecionáveis",
    "catClass": "col",
@@ -103,11 +103,11 @@
    "launch": "Vendas a partir de 24 de dezembro de 2026",
    "stat": "Instagram",
    "img": "assets/minimark-pixar-cinemark-45.jpg",
-   "alt": "Arte do Minimark Pixar da Cinemark com Woody, Buzz Lightyear e Jessie",
-   "thumbAlt": "Minimark Pixar da Cinemark com Woody, Buzz e Jessie",
+   "alt": "Arte do Minimark Pixar da Cinemark com os 6 colecionáveis revelados",
+   "thumbAlt": "Minimark Pixar da Cinemark, 6 revelados",
    "video": null,
    "poster": null,
-   "caption": "Os três primeiros Minimark Pixar revelados: Woody, Buzz Lightyear e Jessie.",
+   "caption": "Os 6 Minimark Pixar já revelados — falta só 1 para fechar a coleção.",
    "price": null,
    "priceNote": "Preço ainda não divulgado. Vendas a partir de 24 de dezembro de 2026, edição exclusiva e limitada, nos cinemas Cinemark.",
    "noBuy": true,
@@ -116,17 +116,17 @@
    "buyLink": null,
    "instaLink": "https://www.instagram.com/p/Dg5sItmSSXx/",
    "rowLink": "#produto/minimark-pixar-cinemark",
-   "excerpt": "A Cinemark revelou: o próximo Minimark é da Pixar! São 7 colecionáveis exclusivos surpresa na base do copo — Woody, Buzz Lightyear e Jessie já foram mostrados.",
-   "lead": "Revelado! O próximo Minimark da Cinemark é da Pixar, e a coleção já começou com três clássicos de Toy Story.",
+   "excerpt": "A Cinemark revelou mais três Minimark Pixar: Mike Wazowski, de Monstros S.A., e Tristeza e Ansiedade, de Divertida Mente. Com Woody, Buzz Lightyear e Jessie, já são 6 dos 7 colecionáveis surpresa.",
+   "lead": "Falta só um! A Cinemark revelou mais três colecionáveis do Minimark Pixar e a coleção está quase completa.",
    "about": [
-    "A Cinemark mostrou os três primeiros colecionáveis da nova edição do Minimark, o copo com miniatura surpresa na base: Woody, Buzz Lightyear e Jessie, o trio mais querido de Toy Story.",
-    "Ao todo serão 7 colecionáveis exclusivos da Pixar. Os outros quatro ainda não foram revelados — a Cinemark promete mostrar os próximos em breve, e a gente fica de olho para atualizar aqui.",
-    "As vendas começam em 24 de dezembro de 2026, em edição exclusiva e limitada. Quem coleciona Minimark sabe: os personagens mais procurados somem nos primeiros dias."
+    "Depois de Woody, Buzz Lightyear e Jessie, de Toy Story, a Cinemark mostrou mais três personagens: Mike Wazowski, de Monstros S.A., e Tristeza e Ansiedade, de Divertida Mente. Já são 6 dos 7 colecionáveis exclusivos surpresa da base do copo.",
+    "Falta só um personagem para fechar a coleção — e o chute do Thiago é Carros, com o Relâmpago McQueen. Será?",
+    "As vendas começam em 24 de dezembro de 2026, nos cinemas Cinemark, em edição exclusiva e limitada. O preço ainda não foi divulgado. Quem coleciona Minimark sabe: os personagens mais procurados somem nos primeiros dias."
    ],
    "high": [
     "7 colecionáveis exclusivos surpresa da Pixar",
-    "Woody, Buzz Lightyear e Jessie já revelados",
-    "Outros 4 personagens ainda serão mostrados",
+    "6 já revelados: Woody, Buzz, Jessie, Mike Wazowski, Tristeza e Ansiedade",
+    "Falta só 1 personagem para fechar a coleção",
     "Vendas a partir de 24 de dezembro de 2026",
     "Edição exclusiva e limitada da Cinemark"
    ],
@@ -137,7 +137,7 @@
     },
     {
      "label": "Personagens",
-     "value": "7 no total; Woody, Buzz e Jessie revelados"
+     "value": "7 no total; 6 revelados, falta 1"
     },
     {
      "label": "Vendas",
@@ -149,7 +149,7 @@
    "stickyText": "Vendas a partir de 24 de dezembro de 2026",
    "trustList": [
     "7 colecionáveis exclusivos surpresa da Pixar",
-    "Woody, Buzz Lightyear e Jessie já revelados",
+    "6 revelados, falta só 1",
     "Vendas a partir de 24 de dezembro de 2026",
     "Veja todos os detalhes no post do Instagram"
    ],
