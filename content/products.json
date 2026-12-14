@@ -1,6 +1,96 @@
 {
  "products": [
   {
+   "id": "balde-era-do-gelo-mundo-de-lava",
+   "order": -11,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Balde de Pipoca Iceberg — A Era do Gelo: Mundo de Lava",
+   "short": "Balde Era do Gelo",
+   "title": "Balde de pipoca iceberg de A Era do Gelo: Mundo de Lava chega em janeiro",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "14 de dezembro de 2026",
+   "newsDate": "14 de dez. de 2026",
+   "postLabel": null,
+   "launch": "Bombonieres a partir de 4 de janeiro de 2027",
+   "stat": "Instagram",
+   "img": "assets/balde-era-do-gelo-mundo-de-lava-45.jpg",
+   "alt": "Arte do balde de pipoca em formato de iceberg de A Era do Gelo: Mundo de Lava, com Manny, Diego e Sid",
+   "thumbAlt": "Balde iceberg de A Era do Gelo: Mundo de Lava",
+   "video": null,
+   "poster": null,
+   "caption": "O balde em formato de iceberg, com Manny, Diego e Sid integrados à peça.",
+   "price": null,
+   "priceNote": "Preço ainda não divulgado. O balde chega às bombonieres dos cinemas a partir de 4 de janeiro de 2027.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/balde-era-do-gelo-mundo-de-lava",
+   "excerpt": "A Era do Gelo: Mundo de Lava vai ganhar um balde de pipoca em formato de iceberg, com Manny, Diego e Sid. Chega às bombonieres em 4 de janeiro de 2027.",
+   "lead": "O gelo vai derreter — e a pipoca vai dentro de um iceberg! A Era do Gelo: Mundo de Lava ganhou um balde temático daqueles que viram peça de coleção.",
+   "about": [
+    "O balde tem formato de iceberg, com Manny, Diego e Sid integrados à peça. Foi desenvolvido pela Global Products em parceria com a Tritec, empresas por trás dos colecionáveis de bomboniere que a gente sempre fica de olho.",
+    "Ele chega às bombonieres dos cinemas a partir de 4 de janeiro de 2027, antes mesmo da estreia do filme, marcada para 28 de janeiro de 2027 nos cinemas brasileiros.",
+    "O sexto filme da franquia leva a turma a uma aventura no Mundo Perdido, com dinossauros e lava — e o Scrat aparece com Baby Scrat e Jurassic Scrat. O preço do balde ainda não foi divulgado."
+   ],
+   "high": [
+    "Balde em formato de iceberg",
+    "Manny, Diego e Sid integrados à peça",
+    "Nas bombonieres a partir de 4 de janeiro de 2027",
+    "Filme estreia em 28 de janeiro de 2027 no Brasil",
+    "Preço ainda não divulgado"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Balde de pipoca iceberg — A Era do Gelo: Mundo de Lava"
+    },
+    {
+     "label": "Desenvolvimento",
+     "value": "Global Products em parceria com a Tritec"
+    },
+    {
+     "label": "Bombonieres",
+     "value": "A partir de 4 de janeiro de 2027"
+    },
+    {
+     "label": "Estreia do filme",
+     "value": "28 de janeiro de 2027 no Brasil"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Marcas Mais",
+     "url": "https://marcasmais.com.br/ultimas/noticias/marketing/a-era-do-gelo-mundo-de-lava-ganha-balde-de-pipoca-tematico-desenvolvido-pela-global-products-em-parceria-com-a-tritec/"
+    }
+   ],
+   "cmpSub": null,
+   "stickyText": "Nas bombonieres a partir de 4 de janeiro de 2027",
+   "trustList": [
+    "Balde em formato de iceberg",
+    "Manny, Diego e Sid na peça",
+    "Bombonieres a partir de 4 de janeiro de 2027",
+    "Filme estreia em 28 de janeiro de 2027"
+   ],
+   "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>O balde chega às <b>bombonieres dos cinemas a partir de 4 de janeiro de 2027</b>, antes da estreia do filme, em 28 de janeiro.</p><p>O preço ainda não foi divulgado.</p>",
+   "howNoteText": "Edição de bomboniere, enquanto durarem os estoques.",
+   "noBuyHeadline": "Chega às bombonieres em 4 de janeiro de 2027",
+   "images": []
+  },
+  {
    "id": "starbucks-pave-frappuccino",
    "order": -10,
    "inNews": true,
@@ -638,7 +728,7 @@
    "id": "casa-suica-havanna",
    "order": -3,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Casa Suíça × Havanna — Mini Panettone Dulce de Leche 130 g",
    "short": "Mini Panettone Casa Suíça × Havanna",
    "title": "Casa Suíça e Havanna lançam mini panettone de doce de leite para o Natal",
