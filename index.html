@@ -172,6 +172,9 @@
         padding:0; cursor:pointer;
       }
       .hero-dots button.on{ background:var(--green); border-color:var(--green); }
+      .hero-arrow{ position:absolute; top:50%; transform:translateY(-50%); z-index:4; width:42px; height:42px; border-radius:50%; border:1px solid rgba(255,255,255,.5); background:rgba(0,0,0,.45); color:#fff; font-size:26px; line-height:1; cursor:pointer; display:flex; align-items:center; justify-content:center; padding:0 0 3px; }
+      .hero-arrow:hover{ background:var(--green); border-color:var(--green); }
+      .hero-prev{ left:10px; } .hero-next{ right:10px; }
 
       /* ---------- Layout principal ---------- */
       .layout{
@@ -787,6 +790,8 @@
                 <span class="sub">6 revelados, falta só 1: quem será o último?</span>
               </span>
             </a>
+            <button type="button" class="hero-arrow hero-prev" aria-label="Banner anterior">&#8249;</button>
+            <button type="button" class="hero-arrow hero-next" aria-label="Próximo banner">&#8250;</button>
             <div class="hero-dots" role="group" aria-label="Trocar destaque">
               <button type="button" class="on" data-slide="0" aria-label="Destaque 1: Balde Iceberg Era do Gelo"></button>
               <button type="button" data-slide="1" aria-label="Destaque 2: Starbucks Pavê Frappuccino"></button>
@@ -1376,6 +1381,10 @@
         dots.forEach(function (d) {
           d.addEventListener('click', function () { stop(); go(parseInt(d.getAttribute('data-slide'), 10)); play(); });
         });
+        var heroPrev = document.querySelector('.hero-prev');
+        var heroNext = document.querySelector('.hero-next');
+        if (heroPrev) heroPrev.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); stop(); go(current - 1); play(); });
+        if (heroNext) heroNext.addEventListener('click', function (e) { e.preventDefault(); e.stopPropagation(); stop(); go(current + 1); play(); });
         var frame = document.getElementById('heroFrame');
         frame.addEventListener('mouseenter', stop);
         frame.addEventListener('mouseleave', play); var heroDrag = false, heroSx = 0, heroMoved = 0, heroCaptured = false; frame.addEventListener('pointerdown', function (e) { heroDrag = true; heroSx = e.clientX; heroMoved = 0; heroCaptured = false; }); frame.addEventListener('dragstart', function (e) { e.preventDefault(); }); frame.addEventListener('pointermove', function (e) { if (heroDrag) { heroMoved = Math.max(heroMoved, Math.abs(e.clientX - heroSx)); if (heroMoved > 10 && !heroCaptured) { heroCaptured = true; try { frame.setPointerCapture(e.pointerId); } catch (_) {} } } }); frame.addEventListener('pointerup', function (e) { if (!heroDrag) return; heroDrag = false; heroCaptured = false; var dx = e.clientX - heroSx; if (dx < -40) { stop(); go(current + 1); play(); } else if (dx > 40) { stop(); go(current - 1); play(); } }); frame.addEventListener('pointercancel', function () { heroDrag = false; heroCaptured = false; }); frame.addEventListener('click', function (e) { if (heroMoved > 10) { e.preventDefault(); e.stopPropagation(); } }, true);
