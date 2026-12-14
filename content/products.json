@@ -30,26 +30,28 @@
    "poster": null,
    "caption": "O balde em formato de iceberg, com Manny, Diego e Sid integrados à peça.",
    "price": null,
-   "priceNote": "Preço ainda não divulgado. O balde chega às bombonieres dos cinemas a partir de 4 de janeiro de 2027.",
+   "priceNote": "Preço e cinemas participantes ainda não divulgados. Por enquanto, só as imagens e informações do fabricante, a Global Products. Vendas a partir de 4 de janeiro de 2027.",
    "noBuy": true,
    "isPromo": false,
    "buyLabel": null,
    "buyLink": null,
    "instaLink": null,
    "rowLink": "#produto/balde-era-do-gelo-mundo-de-lava",
-   "excerpt": "A Era do Gelo: Mundo de Lava vai ganhar um balde de pipoca em formato de iceberg, com Manny, Diego e Sid. Chega às bombonieres em 4 de janeiro de 2027.",
+   "excerpt": "Manny, Diego e Sid escondidos dentro de um iceberg: esse é o balde de pipoca de A Era do Gelo: Mundo de Lava, que chega às bombonieres em 4 de janeiro de 2027.",
    "lead": "O gelo vai derreter — e a pipoca vai dentro de um iceberg! A Era do Gelo: Mundo de Lava ganhou um balde temático daqueles que viram peça de coleção.",
    "about": [
-    "O balde tem formato de iceberg, com Manny, Diego e Sid integrados à peça. Foi desenvolvido pela Global Products em parceria com a Tritec, empresas por trás dos colecionáveis de bomboniere que a gente sempre fica de olho.",
-    "Ele chega às bombonieres dos cinemas a partir de 4 de janeiro de 2027, antes mesmo da estreia do filme, marcada para 28 de janeiro de 2027 nos cinemas brasileiros.",
-    "O sexto filme da franquia leva a turma a uma aventura no Mundo Perdido, com dinossauros e lava — e o Scrat aparece com Baby Scrat e Jurassic Scrat. O preço do balde ainda não foi divulgado."
+    "A ideia é simples e genial: o balde tem formato de iceberg translúcido e, dentro dele, como se estivessem congelados, aparecem Manny, Diego e Sid. É o tipo de peça que você descobre aos poucos enquanto come a pipoca — o personagem escondido no gelo vira a surpresa do combo.",
+    "O projeto é da Global Products, empresa de produtos licenciados do ecossistema Biosphera.ntwk, em parceria com a Tritec. Segundo a designer de produtos Alice Fogliatto, a proposta foi transformar elementos marcantes da animação em um produto diferenciado, com uma interação lúdica antes de chegar à surpresa. Já Danilo Fernandes, head de Experience da Global Products, destaca a exclusividade para a experiência nos cinemas.",
+    "As vendas começam em 4 de janeiro de 2027 nas bombonieres, antes mesmo da estreia do filme, marcada para 28 de janeiro de 2027 nos cinemas brasileiros. A divulgação vai passar pelos canais digitais das redes exibidoras participantes e por ações com influenciadores.",
+    "Por enquanto, só temos as imagens e as informações do fabricante: ainda não foram divulgados nem o preço do balde, nem quais redes de cinema vão vender. Assim que saírem os cinemas participantes e o valor, a gente atualiza aqui.",
+    "E o filme? A Era do Gelo: Mundo de Lava é o sexto da franquia e leva a manada de volta ao Mundo Perdido, agora cheio de dinossauros e rios de lava. Manny, Ellie, Diego, Sid e Buck retornam, e o Scrat aparece acompanhado do Baby Scrat e do Jurassic Scrat. Nos Estados Unidos, a estreia é em 5 de fevereiro de 2027."
    ],
    "high": [
-    "Balde em formato de iceberg",
-    "Manny, Diego e Sid integrados à peça",
+    "Balde em formato de iceberg translúcido",
+    "Manny, Diego e Sid escondidos como se estivessem congelados",
     "Nas bombonieres a partir de 4 de janeiro de 2027",
     "Filme estreia em 28 de janeiro de 2027 no Brasil",
-    "Preço ainda não divulgado"
+    "Preço e cinemas participantes ainda não divulgados"
    ],
    "specs": [
     {
@@ -58,7 +60,7 @@
     },
     {
      "label": "Desenvolvimento",
-     "value": "Global Products em parceria com a Tritec"
+     "value": "Global Products (Biosphera.ntwk) em parceria com a Tritec"
     },
     {
      "label": "Bombonieres",
@@ -66,10 +68,18 @@
     },
     {
      "label": "Estreia do filme",
-     "value": "28 de janeiro de 2027 no Brasil"
+     "value": "28 de janeiro de 2027 no Brasil; 5 de fevereiro de 2027 nos EUA"
+    },
+    {
+     "label": "Preço e cinemas",
+     "value": "Ainda não divulgados"
     }
    ],
    "sources": [
+    {
+     "label": "Marcas pelo Mundo",
+     "url": "https://marcaspelomundo.com.br/anunciantes/a-era-do-gelo-ganha-balde-de-pipoca-em-formato-de-iceberg-para-estreia-nos-cinemas/"
+    },
     {
      "label": "Marcas Mais",
      "url": "https://marcasmais.com.br/ultimas/noticias/marketing/a-era-do-gelo-mundo-de-lava-ganha-balde-de-pipoca-tematico-desenvolvido-pela-global-products-em-parceria-com-a-tritec/"
@@ -79,13 +89,13 @@
    "stickyText": "Nas bombonieres a partir de 4 de janeiro de 2027",
    "trustList": [
     "Balde em formato de iceberg",
-    "Manny, Diego e Sid na peça",
+    "Manny, Diego e Sid escondidos no gelo",
     "Bombonieres a partir de 4 de janeiro de 2027",
-    "Filme estreia em 28 de janeiro de 2027"
+    "Preço e cinemas ainda não divulgados"
    ],
    "disclaimerNote": "Este conteúdo é apenas uma indicação — preço e disponibilidade conferidos no lançamento, em dezembro de 2026.",
    "howTitleText": "Como conseguir",
-   "howHtml": "<p>O balde chega às <b>bombonieres dos cinemas a partir de 4 de janeiro de 2027</b>, antes da estreia do filme, em 28 de janeiro.</p><p>O preço ainda não foi divulgado.</p>",
+   "howHtml": "<p>As vendas começam em <b>4 de janeiro de 2027</b> nas bombonieres, antes da estreia do filme, em 28 de janeiro.</p><p>Por enquanto, só temos as imagens e as informações do fabricante, a <b>Global Products</b>: <b>preço e cinemas participantes ainda não foram divulgados</b>. Assim que saírem, atualizamos aqui.</p>",
    "howNoteText": "Edição de bomboniere, enquanto durarem os estoques.",
    "noBuyHeadline": "Chega às bombonieres em 4 de janeiro de 2027",
    "images": []
