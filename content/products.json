@@ -528,7 +528,7 @@
    "id": "mcdonalds-uno-anime",
    "order": -5,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "McDonald's × UNO Anime — My Hero Academia, Boruto, Naruto e Spy x Family",
    "short": "McDonald's × UNO Anime",
    "title": "UNO e UNO Flip! de anime invadem o McLanche Feliz dos EUA",
@@ -5653,6 +5653,108 @@
     {
      "label": "MDPR — anúncio da colaboração no Japão",
      "url": "https://mdpr.jp/news/detail/4893200"
+    }
+   ],
+   "images": [],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "samsung-bts-pins",
+   "order": -13,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "ARMYS, CORRAM: Samsung vai dar 20 pacotes exclusivos de pins do BTS de graça!",
+   "short": "Samsung × BTS Pins",
+   "title": "Samsung vai dar 20 pacotes exclusivos de pins do BTS de graça em São Paulo",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "15 de dezembro de 2026",
+   "newsDate": "15 de dez. de 2026",
+   "postLabel": "",
+   "launch": "Ação de 17 a 20 de dezembro de 2026, em 22 lojas Samsung de São Paulo",
+   "stat": "São Paulo",
+   "img": "assets/samsung-bts-pins-45.jpg",
+   "alt": "Arte da ação Samsung × BTS, com os sete integrantes e os pins colecionáveis das cidades da turnê ARIRANG",
+   "thumbAlt": "Pacote de pins do BTS da ação Samsung",
+   "video": null,
+   "poster": null,
+   "caption": "O BTS Pin Special Package reúne os pins das cidades da turnê ARIRANG — incluindo São Paulo.",
+   "price": null,
+   "priceNote": "De graça: são 20 pacotes do BTS Pin Special Package sorteados por concurso cultural, sem precisar comprar nada. Ação só em São Paulo, de 17 a 20 de dezembro de 2026.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/samsung-bts-pins",
+   "excerpt": "A Samsung vai presentear 20 fãs com o BTS Pin Special Package, o pacote exclusivo de pins das cidades da turnê ARIRANG. Para concorrer, basta visitar uma das 22 lojas participantes em São Paulo e postar no Instagram — sem comprar nada.",
+   "lead": "ARMY, essa é daquelas que não dá para deixar passar: a Samsung vai dar, de graça, 20 pacotes exclusivos de pins do BTS para fãs que participarem da ação SAM Loja Samsung, em São Paulo.",
+   "about": [
+    "O prêmio é o BTS Pin Special Package, um pacote especial com pins das cidades por onde passa a turnê ARIRANG — e sim, São Paulo está entre elas. É item de colecionador, daqueles que não se compra em loja: só 20 pacotes serão entregues, um para cada vencedor do concurso.",
+    "Para participar, o caminho é simples e não exige compra nenhuma, nem ter um Galaxy, nem ingresso de show. Entre 17 e 20 de dezembro de 2026, é só ir a uma das 22 lojas Samsung participantes na capital paulista, fotografar ou gravar um vídeo mostrando a loja e o painel ou totem da ação, e responder à pergunta: “Por que você merece ganhar o BTS Pin Special Package?”.",
+    "Depois, poste o conteúdo no feed ou nos Reels, com o perfil público, marcando @samsungbrasil e usando as hashtags #SAM_LojaSamsung e #BTS_WorldTour_Arirang, identificando qual loja você visitou. Vale para maiores de 18 anos, com um post por CPF e por perfil.",
+    "As respostas serão avaliadas nos dias 22 e 23 de dezembro, e os 20 vencedores serão divulgados em 30 de dezembro no X da Samsung Brasil, além de avisados pelo Instagram — quem ganhar tem 72 horas para responder. O envio do pacote é gratuito, em até 30 dias.",
+    "As lojas participantes são: Shopping Villa-Lobos, Shopping Eldorado, Bourbon Shopping São Paulo, Mooca Plaza Shopping, Shopping Metrô Santa Cruz, Shopping Vila Olímpia, Shopping Metrô Itaquera, Shopping Anália Franco, Morumbi Shopping, Shopping Metrô Tucuruvi, Tietê Plaza Shopping, Shopping Center Norte, Shopping Campo Limpo, Shopping Metrô Tatuapé, Santana Parque Shopping, Shopping Cidade São Paulo, Shopping Pátio Paulista, Morumbi Town Shopping, Shopping Frei Caneca, Shopping Aricanduva, Shopping Interlagos, Shopping Ibirapuera. Se você é ARMY e mora em São Paulo (ou vai estar por lá nesses dias), já escolhe a loja mais perto e prepara a resposta mais criativa que conseguir — são só 20 pacotes para a cidade inteira."
+   ],
+   "high": [
+    "20 pacotes exclusivos BTS Pin Special Package, de graça",
+    "Pins das cidades da turnê ARIRANG, incluindo São Paulo",
+    "De 17 a 20/12/2026, em 22 lojas Samsung de São Paulo",
+    "Sem compra, sem Galaxy e sem ingresso: é concurso cultural no Instagram",
+    "Vencedores divulgados em 30/12, com envio gratuito"
+   ],
+   "specs": [
+    {
+     "label": "Prêmio",
+     "value": "BTS Pin Special Package — 20 pacotes, um por vencedor"
+    },
+    {
+     "label": "Quando",
+     "value": "17 a 20 de dezembro de 2026"
+    },
+    {
+     "label": "Onde",
+     "value": "22 lojas Samsung participantes em São Paulo (SP)"
+    },
+    {
+     "label": "Como participar",
+     "value": "Visitar a loja, fotografar/gravar a loja e o painel/totem, responder “Por que você merece ganhar o BTS Pin Special Package?” e postar no feed ou Reels (perfil público) marcando @samsungbrasil com #SAM_LojaSamsung e #BTS_WorldTour_Arirang"
+    },
+    {
+     "label": "Quem pode",
+     "value": "Maiores de 18 anos; 1 post por CPF/perfil; sem compra"
+    },
+    {
+     "label": "Avaliação",
+     "value": "22 e 23 de dezembro de 2026"
+    },
+    {
+     "label": "Resultado",
+     "value": "30 de dezembro de 2026, no X da Samsung Brasil; vencedores avisados pelo Instagram, com 72h para responder"
+    },
+    {
+     "label": "Entrega",
+     "value": "Envio gratuito em até 30 dias"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Portal G — Samsung distribui pins colecionáveis do BTS de graça em São Paulo",
+     "url": "https://www.portalg.com.br/2026/12/samsung-bts-pins-colecionaveis-gratis-sao-paulo.html"
     }
    ],
    "images": [],
