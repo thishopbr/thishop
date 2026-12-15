@@ -724,7 +724,7 @@
 
       <!-- Cabeçalho -->
       <header class="masthead">
-        <a class="logo" href="#" aria-label="ThiShop — thishop.com.br">
+        <a class="logo" href="/" aria-label="ThiShop — thishop.com.br">
           <img src="assets/logo-thishop.png" alt="ThiShop — Lançamentos e achados por Thiago Medeiros" />
           
         </a>
@@ -739,7 +739,7 @@
       <!-- Navegação principal -->
       <nav class="mainnav" aria-label="Seções do site">
         <ul>
-          <li><a class="home" href="#" aria-label="Início"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></a></li>
+          <li><a class="home" href="/" aria-label="Início"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3 2 12h3v8h6v-6h2v6h6v-8h3L12 3z"/></svg></a></li>
           <li><a href="#categoria/lancamentos"><span class="c-lanc">Lançamentos</span><span class="caret">▸</span></a></li>
           <li><a href="#categoria/colecionaveis"><span class="c-col">Colecionáveis</span><span class="caret">▸</span></a></li>
           <li><a href="#categoria/achadinhos"><span class="c-ach">Achadinhos</span><span class="caret">▸</span></a></li>
@@ -1551,7 +1551,7 @@
           document.getElementById('comparePage').hidden = true; document.getElementById('stickyCompare').classList.remove('show'); currentCompare = null;
           document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos'; var _metaDesc=document.querySelector('meta[name="description"]'); if(_metaDesc)_metaDesc.setAttribute('content','ThiShop (thishop.com.br): Todas as novidades e lançamentos de mercado em um único lugar — Burger King × Angry Birds 3, Fini Marsh Mix Sonhos, chaveiros Baly, Monster Aloha POG, Starbucks × Hot Wheels e Cappuccino 3 Corações × Harry Potter.');
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+          if(push !== false){ try{ history.pushState({}, '', '/'); }catch(e){} }
         }
         // ---------- Página da categoria: todos os produtos, sem limite ----------
         var CATEGORIES = {
@@ -1595,7 +1595,7 @@
           document.getElementById('categoryPage').hidden = false;
           document.title = cat.title + ' — ThiShop';
           window.scrollTo(0, keepY || 0);
-          if(push !== false){ try{ history.pushState({cat:key}, '', '#categoria/' + key); }catch(e){ location.hash = 'categoria/' + key; } }
+          if(push !== false){ try{ history.pushState({cat:key}, '', '/#categoria/' + key); }catch(e){ location.hash = 'categoria/' + key; } }
         }
         function closeCategory(push){
           currentCat = null;
@@ -1603,7 +1603,7 @@
           innerEl.hidden = false;
           document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos';
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+          if(push !== false){ try{ history.pushState({}, '', '/'); }catch(e){} }
         }
         document.getElementById('catBack').addEventListener('click', function(){ closeCategory(true); });
         document.querySelectorAll('a[href^="#categoria/"]').forEach(function(a){
@@ -1617,14 +1617,14 @@
           if(navigator.share){ navigator.share({ title: title, url: url }).catch(function(){}); }
           else if(navigator.clipboard){ navigator.clipboard.writeText(url); this.textContent = '✓ Link copiado!'; var b=this; setTimeout(function(){ b.textContent='🔗 Compartilhar'; },2000); }
         });
-        document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
+        document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); try{ history.replaceState({}, '', '/'); }catch(e){} setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
         window.addEventListener('popstate', function(){
           if(location.hash === '#aviso'){ openAviso(false); return; }
           var mcat = location.hash.match(/categoria\/([\w-]+)/);
           if(mcat && CATEGORIES[mcat[1]]){ openCategory(mcat[1], false); return; }
           var mc = location.hash.match(/comparativo\/([\w-]+)/);
           if(mc && COMPARISONS[mc[1]]){ openCompare(mc[1], false); return; }
-          var m = location.hash.match(/produto\/([\w-]+)/);
+          var m = location.hash.match(/produto\/([\w-]+)/) || location.pathname.match(/\/p\/([\w-]+)\.html/);
           if(m && PRODUCTS[m[1]]) openProduct(m[1], false);
           else if(currentAviso) closeAviso(false);
           else if(currentCompare) closeCompare(false);
@@ -1741,7 +1741,7 @@
           innerEl.hidden = true; pageEl.hidden = true; stickyEl.classList.remove('show');
           cmpPageEl.hidden = false; stickyCmpEl.classList.add('show');
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({cmp:id}, '', '#comparativo/' + id); }catch(e){ location.hash = 'comparativo/' + id; } }
+          if(push !== false){ try{ history.pushState({cmp:id}, '', '/#comparativo/' + id); }catch(e){ location.hash = 'comparativo/' + id; } }
         }
         function closeCompare(push){
           currentCompare = null;
@@ -1749,7 +1749,7 @@
           cmpPageEl.hidden = true; stickyCmpEl.classList.remove('show'); innerEl.hidden = false;
           document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos'; var _metaDesc=document.querySelector('meta[name="description"]'); if(_metaDesc)_metaDesc.setAttribute('content','ThiShop (thishop.com.br): Todas as novidades e lançamentos de mercado em um único lugar — Burger King × Angry Birds 3, Fini Marsh Mix Sonhos, chaveiros Baly, Monster Aloha POG, Starbucks × Hot Wheels e Cappuccino 3 Corações × Harry Potter.');
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+          if(push !== false){ try{ history.pushState({}, '', '/'); }catch(e){} }
         }
         document.getElementById('cmpBack').addEventListener('click', function(){ closeCompare(true); });
         document.querySelectorAll('[data-compare]').forEach(function(card){
@@ -1805,7 +1805,7 @@
           avisoEl.hidden = false;
           document.title = 'Como funciona / Aviso importante | ThiShop';
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({aviso:1}, '', '#aviso'); }catch(e){ location.hash = 'aviso'; } }
+          if(push !== false){ try{ history.pushState({aviso:1}, '', '/#aviso'); }catch(e){ location.hash = 'aviso'; } }
         }
         function closeAviso(push){
           if(!avisoEl) return;
@@ -1813,7 +1813,7 @@
           avisoEl.hidden = true; innerEl.hidden = false;
           document.title = 'ThiShop — thishop.com.br | Lançamentos, colecionáveis e achadinhos'; var _metaDesc=document.querySelector('meta[name="description"]'); if(_metaDesc)_metaDesc.setAttribute('content','ThiShop (thishop.com.br): Todas as novidades e lançamentos de mercado em um único lugar — Burger King × Angry Birds 3, Fini Marsh Mix Sonhos, chaveiros Baly, Monster Aloha POG, Starbucks × Hot Wheels e Cappuccino 3 Corações × Harry Potter.');
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({}, '', location.pathname + location.search); }catch(e){} }
+          if(push !== false){ try{ history.pushState({}, '', '/'); }catch(e){} }
         }
         document.querySelectorAll('[data-open-aviso]').forEach(function(a){
           a.addEventListener('click', function(e){ e.preventDefault(); e.stopPropagation(); openAviso(true); });
