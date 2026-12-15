@@ -1121,6 +1121,7 @@
               <div class="pp-actions">
                 <a class="btn insta" id="ppInsta" href="#" target="_blank" rel="noopener">Ver no Instagram</a>
                 <a class="btn ghost" href="#ofertas" id="ppOffersLink">Ver outras ofertas</a>
+                <button type="button" class="btn ghost" id="ppShare">🔗 Compartilhar</button>
               </div>
               <div class="disclaimer-box" id="ppDisclaimerBox" role="note">Este conteúdo é apenas uma indicação <a href="#aviso" data-open-aviso>Leia o aviso completo →</a></div>
               <ul class="pp-trust" id="ppTrust">
@@ -1609,6 +1610,13 @@
           a.addEventListener('click', function(e){ e.preventDefault(); openCategory(a.getAttribute('href').slice(11), true, a.classList.contains('veja-mais') ? window.scrollY : 0); });
         });
         document.getElementById('ppBack').addEventListener('click', function(){ closeProduct(true); });
+        document.getElementById('ppShare').addEventListener('click', function(){
+          if(!currentProd) return;
+          var url = 'https://thishop.com.br/p/' + currentProd + '.html';
+          var title = document.getElementById('ppTitle').textContent;
+          if(navigator.share){ navigator.share({ title: title, url: url }).catch(function(){}); }
+          else if(navigator.clipboard){ navigator.clipboard.writeText(url); this.textContent = '✓ Link copiado!'; var b=this; setTimeout(function(){ b.textContent='🔗 Compartilhar'; },2000); }
+        });
         document.getElementById('ppOffersLink').addEventListener('click', function(e){ e.preventDefault(); closeProduct(false); setTimeout(function(){ var el=document.getElementById('ofertas'); if(el) el.scrollIntoView(); },50); });
         window.addEventListener('popstate', function(){
           if(location.hash === '#aviso'){ openAviso(false); return; }
