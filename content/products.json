@@ -629,7 +629,7 @@
    "id": "fini-carnaval-azedinho",
    "order": -4,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Fini Carnaval Azedinho — Bloco, Desfile, Trio e Ritmo 35 g",
    "short": "Fini Carnaval Azedinho",
    "title": "Fini entra no clima de Carnaval com quatro pacotinhos azedinhos",
@@ -5563,6 +5563,103 @@
    "trustList": null,
    "disclaimerNote": null,
    "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null
+  },
+  {
+   "id": "mcdonalds-demon-slayer-japao",
+   "order": -12,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald's Japão × Demon Slayer — Kit de Figuras da Equipe",
+   "short": "McDonald's × Demon Slayer",
+   "title": "Tanjiro, Zenitsu e Inosuke viram funcionários do McDonald's no Japão",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "14 de dezembro de 2026",
+   "newsDate": "14 de dez. de 2026",
+   "postLabel": "",
+   "launch": "Sorteio no app de 17/12/2026 a 06/01/2027 (Japão)",
+   "stat": "Japão",
+   "img": "assets/mcdonalds-demon-slayer-japao-45.jpg",
+   "alt": "Arte do kit McDonald's Japão × Demon Slayer, com Tanjiro, Zenitsu e Inosuke de funcionários segurando Big Mac, fritas e refrigerante",
+   "thumbAlt": "Kit de figuras McDonald's × Demon Slayer no Japão",
+   "video": null,
+   "poster": null,
+   "caption": "Tanjiro com o Big Mac, Zenitsu com as fritas e Inosuke com o refrigerante: juntos, eles formam o combo.",
+   "price": null,
+   "priceNote": "Kit com as 3 figuras por ¥ 3.980 (impostos incluídos), só no Japão e só para quem ganhar o sorteio no app. Sem anúncio para o Brasil.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/mcdonalds-demon-slayer-japao",
+   "excerpt": "O McDonald's do Japão colocou Tanjiro, Zenitsu e Inosuke para trabalhar: os três viraram figuras de funcionários que, juntas, formam um combo Big Mac — e ainda abrem para guardar objetos.",
+   "lead": "Respiração do combo: ativar! O McDonald's do Japão anunciou uma colaboração com Demon Slayer (Kimetsu no Yaiba) que coloca Tanjiro, Zenitsu e Inosuke atrás do balcão, de uniforme de funcionário.",
+   "about": [
+    "O kit, chamado de Demon Slayer Crew Set, traz as três figuras em versão equipe do McDonald's, cada uma abraçada a um item do cardápio: Tanjiro segura um Big Mac, Zenitsu fica com as fritas e Inosuke — de máscara de javali, claro — segura o refrigerante. Alinhando os três, eles recriam um combo Big Mac completo.",
+    "E não é só enfeite: as três figuras abrem e funcionam como porta-objetos, para guardar miudezas dentro do lanche, das fritas e do copo. É o tipo de colecionável que mistura figura, utilidade e aquela vontade de deixar os três enfileirados na prateleira.",
+    "A venda é bem disputada, do jeito japonês: nada de chegar e comprar. As inscrições para o sorteio acontecem pelo aplicativo oficial do McDonald's do Japão, de 17 de dezembro de 2026 a 6 de janeiro de 2027, uma inscrição por pessoa para um kit. O resultado sai a partir de 14 de janeiro de 2027, e quem ganhar compra e retira o kit na loja indicada, de 18 a 24 de janeiro de 2027.",
+    "O kit com as três figuras custa ¥ 3.980, com impostos incluídos. Por enquanto, é exclusividade do Japão: não há anúncio da colaboração para o Brasil. E fica o aviso de que essa é só a primeira leva — o McDonald's japonês já adiantou que vem uma segunda fase da parceria, focada em sabor, com detalhes a serem revelados."
+   ],
+   "high": [
+    "Tanjiro com Big Mac, Zenitsu com fritas e Inosuke com refrigerante — juntos formam o combo",
+    "As 3 figuras abrem e viram porta-objetos",
+    "Kit por ¥ 3.980, só por sorteio no app do McDonald's do Japão",
+    "Inscrições de 17/12/2026 a 06/01/2027; compra dos ganhadores de 18 a 24/01/2027",
+    "Só no Japão, sem anúncio para o Brasil; segunda fase da collab a caminho"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Demon Slayer Crew Set — kit com 3 figuras (Tanjiro, Zenitsu e Inosuke)"
+    },
+    {
+     "label": "Preço",
+     "value": "¥ 3.980 o kit, impostos incluídos"
+    },
+    {
+     "label": "Como comprar",
+     "value": "Sorteio pelo app oficial do McDonald's do Japão"
+    },
+    {
+     "label": "Inscrições",
+     "value": "17 de dezembro de 2026 a 6 de janeiro de 2027"
+    },
+    {
+     "label": "Resultado",
+     "value": "A partir de 14 de janeiro de 2027"
+    },
+    {
+     "label": "Compra e retirada",
+     "value": "18 a 24 de janeiro de 2027, na loja indicada para o ganhador"
+    },
+    {
+     "label": "Onde",
+     "value": "McDonald's participantes no Japão; sem anúncio para o Brasil"
+    }
+   ],
+   "sources": [
+    {
+     "label": "MDPR — anúncio da colaboração no Japão",
+     "url": "https://mdpr.jp/news/detail/4893200"
+    }
+   ],
+   "images": [],
+   "cmpSub": null,
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
    "howHtml": null,
    "howNoteText": null,
    "noBuyHeadline": null
