@@ -1542,7 +1542,7 @@
           var avEl0 = document.getElementById('avisoPage'); if (avEl0) avEl0.hidden = true; currentAviso = false;
           innerEl.hidden = true; pageEl.hidden = false; stickyEl.classList.add('show'); document.getElementById('categoryPage').hidden = true;
           window.scrollTo(0,0);
-          if(push !== false){ try{ history.pushState({prod:id}, '', '#produto/' + id); }catch(e){ location.hash = 'produto/' + id; } }
+          try{ history[push === false ? 'replaceState' : 'pushState']({prod:id}, '', '/p/' + id + '.html'); }catch(e){}
         }
         function closeProduct(push){
           currentProd = null;
