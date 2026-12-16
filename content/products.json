@@ -444,7 +444,7 @@
       "id": "fini-palitinhos-mochilas",
       "order": -6,
       "inNews": true,
-      "inHighlights": false,
+      "inHighlights": true,
       "name": "Fini Palitinhos Azedinhos e Mochilas Azedinhas 80 g",
       "short": "Fini Palitinhos e Mochilas",
       "title": "Fini lança Palitinhos e Mochilas Azedinhas em novos formatos",
@@ -5766,6 +5766,97 @@
       "howHtml": null,
       "howNoteText": null,
       "noBuyHeadline": null
+    },
+    {
+      "id": "cia-beauty-bt21-fragrance",
+      "order": -14,
+      "inNews": true,
+      "inHighlights": false,
+      "name": "Cia Beauty × BT21: coleção de perfumes com cristais Swarovski",
+      "short": "BT21 Fragrance Collection",
+      "title": "Cia Beauty lança coleção de perfumes BT21 com cristais Swarovski",
+      "cat": "Colecionáveis",
+      "catLabel": "Colecionáveis",
+      "catClass": "col",
+      "newsCatClass": "lanc",
+      "catKey": "colecionaveis",
+      "newsCatKey": "lancamentos",
+      "categories": [
+        "lancamentos",
+        "colecionaveis"
+      ],
+      "date": "16 de dezembro de 2026",
+      "newsDate": "16 dez 2026",
+      "postLabel": "Lançamento",
+      "launch": "Pré-venda no site oficial da Cia Beauty",
+      "stat": "Kit com as 7 fragrâncias por R$ 319,90",
+      "img": "assets/cia-beauty-bt21-fragrance-45.jpg",
+      "alt": "Kit BT21 Fragrance Collection da Cia Beauty com os sete frascos nos pedestais coloridos",
+      "thumbAlt": "Perfumes BT21 da Cia Beauty com cristais Swarovski",
+      "caption": "A Cia Beauty lançou a BT21 Fragrance Collection em edição limitada com cristais Swarovski: sete deo-colônias, uma para cada personagem. O kit completo está em pré-venda por R$ 319,90.",
+      "price": "R$ 319,90",
+      "priceNote": "kit com as 7 fragrâncias, em pré-venda no site oficial",
+      "noBuy": true,
+      "isPromo": false,
+      "buyLabel": "",
+      "buyLink": "",
+      "instaLink": "",
+      "rowLink": "",
+      "excerpt": "Sete deo-colônias BT21 em edição limitada com cristais Swarovski, uma para cada personagem, em pré-venda por R$ 319,90 o kit.",
+      "lead": "Os UNISTARS ganharam um item de coleção daqueles: a Cia Beauty lançou a BT21 Fragrance Collection em edição limitada, com cristais Swarovski em cada frasco. São sete deo-colônias, uma para cada personagem, reunidas num kit só.",
+      "about": [
+        "Cada personagem ganhou uma fragrância própria, com família olfativa e notas pensadas para combinar com a personalidade dele. E o detalhe que transforma o frasco em item de coleção: cristais Swarovski aplicados, com embalagem exclusiva e acabamento premium.",
+        "O kit com as sete fragrâncias está em pré-venda no site oficial da Cia Beauty por R$ 319,90, em até 4x de R$ 79,98 sem juros. Por ser edição limitada, a própria marca avisa que é colecionável — quem quer garantir o kit completo não deve demorar muito."
+      ],
+      "high": [
+        "7 deo-colônias, uma para cada personagem BT21",
+        "Cristais Swarovski em cada frasco",
+        "Edição limitada e colecionável",
+        "Kit em pré-venda por R$ 319,90 (4x de R$ 79,98)"
+      ],
+      "specs": [
+        {
+          "label": "Chimmy — Floral Frutal",
+          "value": "Laranja, rosas e baunilha"
+        },
+        {
+          "label": "Koya — Aromático Fougère",
+          "value": "Bergamota, melão e sândalo"
+        },
+        {
+          "label": "Mang — Floral Amadeirado Musk",
+          "value": "Lavanda, gardênia e cedro"
+        },
+        {
+          "label": "RJ — Floral Frutal Gourmand",
+          "value": "Morango, pêssego e caramelo"
+        },
+        {
+          "label": "Tata — Gourmand Chypre",
+          "value": "Pêssego, mel, jasmim e caramelo"
+        },
+        {
+          "label": "Shooky — Oriental Especiado",
+          "value": "Açafrão, âmbar e fava tonka"
+        },
+        {
+          "label": "Cooky — Oriental Gourmand",
+          "value": "Algodão-doce, baunilha e chocolate"
+        },
+        {
+          "label": "Preço do kit",
+          "value": "R$ 319,90 em pré-venda no site oficial"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cia Beauty (página oficial do produto)",
+          "url": "https://ciabeauty.com.br/produtos/bt21-fragrance-collection-edicao-limitada-crystals-by-swarovski-fhrcg/"
+        }
+      ],
+      "images": [
+        "assets/cia-beauty-bt21-fragrance-2-45.jpg"
+      ]
     }
   ]
 }
