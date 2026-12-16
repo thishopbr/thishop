@@ -181,12 +181,12 @@
     },
     {
       "id": "minimark-pixar-cinemark",
-      "order": -9,
+      "order": -15,
       "inNews": true,
       "inHighlights": false,
-      "name": "Minimark Pixar Cinemark — 7 colecionáveis surpresa",
+      "name": "Minimark Pixar completo: os 7 colecionáveis da Cinemark revelados",
       "short": "Minimark Pixar Cinemark",
-      "title": "Agora só falta 1: Minimark Pixar já tem 6 colecionáveis revelados",
+      "title": "Minimark Pixar completo: Relâmpago McQueen é o 7º colecionável da Cinemark",
       "cat": "Colecionáveis",
       "catLabel": "Colecionáveis",
       "catClass": "col",
@@ -197,12 +197,12 @@
         "lancamentos",
         "colecionaveis"
       ],
-      "date": "13 de dezembro de 2026",
-      "newsDate": "13 de dez. de 2026",
+      "date": "16 de dezembro de 2026",
+      "newsDate": "16 dez 2026",
       "postLabel": "Post no Instagram: 14 de dezembro de 2026",
-      "launch": "Vendas a partir de 24 de dezembro de 2026",
-      "stat": "Instagram",
-      "img": "assets/minimark-pixar-cinemark-45.jpg",
+      "launch": "24 de dezembro de 2026 nas bombonieres da Cinemark",
+      "stat": "Vendas a partir de 24/12 · preço não divulgado",
+      "img": "assets/minimark-pixar-cinemark-45.jpg?v=3",
       "alt": "Arte do Minimark Pixar da Cinemark com os 6 colecionáveis revelados",
       "thumbAlt": "Minimark Pixar da Cinemark, 6 revelados",
       "video": null,
@@ -214,21 +214,19 @@
       "isPromo": false,
       "buyLabel": null,
       "buyLink": null,
-      "instaLink": "https://www.instagram.com/p/Dg71i99yQdk/",
+      "instaLink": "https://www.instagram.com/p/DhBKceMydH0/",
       "rowLink": "#produto/minimark-pixar-cinemark",
-      "excerpt": "A Cinemark revelou mais três Minimark Pixar: Mike Wazowski, de Monstros S.A., e Tristeza e Ansiedade, de Divertida Mente. Com Woody, Buzz Lightyear e Jessie, já são 6 dos 7 colecionáveis surpresa.",
-      "lead": "Falta só um! A Cinemark revelou mais três colecionáveis do Minimark Pixar e a coleção está quase completa.",
+      "excerpt": "A Cinemark revelou o último Minimark Pixar: Relâmpago McQueen fecha a coleção de 7. Vendas a partir de 24 de dezembro, preço ainda não divulgado.",
+      "lead": "Acabou o mistério! A Cinemark revelou o sétimo e último colecionável do Minimark Pixar: é o Relâmpago McQueen, de Carros. A coleção está completa, com sete personagens de quatro filmes da Pixar.",
       "about": [
-        "Depois de Woody, Buzz Lightyear e Jessie, de Toy Story, a Cinemark mostrou mais três personagens: Mike Wazowski, de Monstros S.A., e Tristeza e Ansiedade, de Divertida Mente. Já são 6 dos 7 colecionáveis exclusivos surpresa da base do copo.",
-        "Falta só um personagem para fechar a coleção — e o chute do Thiago é Carros, com o Relâmpago McQueen. Será?",
-        "As vendas começam em 24 de dezembro de 2026, nos cinemas Cinemark, em edição exclusiva e limitada. O preço ainda não foi divulgado. Quem coleciona Minimark sabe: os personagens mais procurados somem nos primeiros dias."
+        "Entram na coleção Woody, Jessie e Buzz Lightyear, de Toy Story; Mike Wazowski, de Monstros S.A.; Tristeza e Ansiedade, de Divertida Mente; e agora o Relâmpago McQueen, de Carros, fechando o time.",
+        "As vendas começam em 24 de dezembro de 2026 nas bombonieres da Cinemark, em edição limitada. O preço ainda não foi divulgado — assim que sair, atualizamos aqui."
       ],
       "high": [
-        "7 colecionáveis exclusivos surpresa da Pixar",
-        "6 já revelados: Woody, Buzz, Jessie, Mike Wazowski, Tristeza e Ansiedade",
-        "Falta só 1 personagem para fechar a coleção",
-        "Vendas a partir de 24 de dezembro de 2026",
-        "Edição exclusiva e limitada da Cinemark"
+        "7 colecionáveis revelados",
+        "Relâmpago McQueen fecha a coleção",
+        "Vendas a partir de 24/12/2026",
+        "Preço ainda não divulgado"
       ],
       "specs": [
         {
@@ -352,7 +350,7 @@
       "id": "monster-protein-energy",
       "order": -7,
       "inNews": true,
-      "inHighlights": false,
+      "inHighlights": true,
       "name": "Monster + Protein Energy — Chocolate e Vanilla",
       "short": "Monster + Protein Energy",
       "title": "Monster com proteína? Novo energético tem 30 g de proteína por lata",
