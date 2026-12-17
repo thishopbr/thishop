@@ -261,7 +261,7 @@
     {
       "id": "coca-cola-promo-pratos",
       "order": -8,
-      "inHighlights": false,
+      "inHighlights": true,
       "name": "Coca-Cola Promo Pratos — Prato de Sobremesa de Natal",
       "short": "Coca-Cola Promo Pratos",
       "title": "Promo Pratos da Coca-Cola troca compra por prato de sobremesa de Natal",
@@ -5855,6 +5855,87 @@
       "images": [
         "assets/cia-beauty-bt21-fragrance-2-45.jpg"
       ]
+    },
+    {
+      "id": "odara-neugebauer-alfajor-stikadinho",
+      "order": -16,
+      "inNews": true,
+      "inHighlights": false,
+      "name": "Odara × Neugebauer: o Stikadinho virou alfajor",
+      "short": "Alfajor de Stikadinho",
+      "title": "Odara e Neugebauer lançam alfajor de Stikadinho em edição limitada",
+      "cat": "Colecionáveis",
+      "catLabel": "Colecionáveis",
+      "catClass": "col",
+      "newsCatClass": "lanc",
+      "catKey": "colecionaveis",
+      "newsCatKey": "lancamentos",
+      "categories": [
+        "lancamentos",
+        "colecionaveis"
+      ],
+      "date": "17 de dezembro de 2026",
+      "newsDate": "17 dez 2026",
+      "postLabel": "Lançamento",
+      "launch": "Já no e-commerce e em supermercados do PR, SC e RS",
+      "stat": "Alfajor de 65 g em edição limitada",
+      "img": "assets/odara-neugebauer-alfajor-stikadinho-45.jpg",
+      "alt": "Alfajor Odara Stikadinho cortado ao meio mostrando recheio de morango e doce de leite",
+      "thumbAlt": "Alfajor de Stikadinho Odara × Neugebauer",
+      "caption": "A Odara e a Neugebauer transformaram o Stikadinho em alfajor: recheio duplo de morango e doce de leite com cobertura sabor chocolate meio amargo, em edição limitada de 65 g.",
+      "price": "",
+      "priceNote": null,
+      "noBuy": true,
+      "isPromo": false,
+      "buyLabel": "",
+      "buyLink": "",
+      "instaLink": "https://www.instagram.com/p/DhDRFEmywEc/",
+      "rowLink": "",
+      "excerpt": "Alfajor de 65 g em edição limitada, com recheio duplo sabor morango e doce de leite e cobertura sabor chocolate meio amargo.",
+      "lead": "O Stikadinho, um dos chocolates mais queridos da Neugebauer, ganhou uma nova forma: virou alfajor. A novidade é fruto da parceria com a Odara, marca conhecida pelos alfajores, e chega em edição limitada.",
+      "about": [
+        "A receita mantém a identidade do chocolate original: recheio duplo, com uma camada sabor morango e outra de doce de leite, tudo coberto com chocolate sabor meio amargo. Cada unidade tem 65 g.",
+        "O alfajor já está à venda no e-commerce e em supermercados do Paraná, Santa Catarina e Rio Grande do Sul. O preço não foi divulgado oficialmente e pode variar de loja para loja — e como é edição limitada, vale garantir enquanto dura."
+      ],
+      "high": [
+        "Recheio duplo: morango + doce de leite",
+        "Cobertura sabor chocolate meio amargo",
+        "65 g, edição limitada",
+        "Já no e-commerce e em mercados do PR, SC e RS"
+      ],
+      "specs": [
+        {
+          "label": "Produto",
+          "value": "Alfajor Odara Stikadinho"
+        },
+        {
+          "label": "Peso",
+          "value": "65 g"
+        },
+        {
+          "label": "Recheio",
+          "value": "Duplo, sabor morango e doce de leite"
+        },
+        {
+          "label": "Cobertura",
+          "value": "Sabor chocolate meio amargo"
+        },
+        {
+          "label": "Onde encontrar",
+          "value": "E-commerce e supermercados do PR, SC e RS"
+        },
+        {
+          "label": "Preço",
+          "value": "Não divulgado oficialmente"
+        }
+      ],
+      "sources": [
+        {
+          "label": "GKPB — Geek Publicitário",
+          "url": "https://www.instagram.com/p/DhBPbppjqLW/"
+        }
+      ],
+      "images": []
     }
   ]
 }
