@@ -6199,6 +6199,82 @@
      "alt": "Painel da Mondial Oven 12L com 10 funções"
     }
    ]
+  },
+  {
+   "id": "mcdonalds-coca-cola-copos-cor",
+   "order": -17,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald's × Coca-Cola: copos colecionáveis que mudam de cor",
+   "short": "Copos McDonald’s × Coca-Cola",
+   "title": "McDonald's × Coca-Cola: copo que muda de cor no compre e ganhe de Natal",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "17 de dezembro de 2026",
+   "newsDate": "17 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Já no e-commerce e em supermercados do PR, SC e RS",
+   "stat": "Alfajor de 65 g em edição limitada",
+   "img": "assets/mcdonalds-coca-cola-copos-cor-45.jpg",
+   "alt": "Copos colecionáveis McDonald's e Coca-Cola que mudam de cor",
+   "thumbAlt": "Copos McDonald's × Coca-Cola",
+   "caption": "Os copos mudam de cor em contato com a bebida gelada.",
+   "price": null,
+   "priceNote": "Sem custo adicional em compras acima de R$ 50 que incluam Coca-Cola, nas unidades participantes.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://s.shopee.com.br/9pgjLyAusl",
+   "instaLink": null,
+   "rowLink": "#produto/mcdonalds-coca-cola-copos-cor",
+   "excerpt": "Compre e ganhe de Natal: compras acima de R$ 50 com Coca-Cola ganham o copo que muda de cor com bebida gelada.",
+   "lead": "O McDonald’s se juntou à Coca-Cola numa ação de Natal daquelas que colecionador adora: copos colecionáveis que mudam de cor quando a bebida gelada encosta. E o melhor: é compre e ganhe.",
+   "about": [
+    "A mecânica é simples: em compras acima de R$ 50 que incluam Coca-Cola, o copo sai sem custo adicional, nas unidades participantes e enquanto durarem os estoques.",
+    "A ação começou em 5 de dezembro no Méqui 1000, na Avenida Paulista, em São Paulo, e chegou às demais unidades participantes em 12 de dezembro, por tempo limitado.",
+    "Cinco lojas ganharam decoração especial de Natal: Méqui 1000 (SP), Sorocaba Parque Campolim (SP), Ipanema (RJ), Leblon (RJ) e Gramado Vila Suíça (RS).",
+    "A lista completa das lojas participantes do copo não foi divulgada. Antes de ir, confirme na loja ou no aplicativo do Méqui se a unidade perto de você está na ação — e não deixe para depois, porque é enquanto durarem os estoques."
+   ],
+   "high": [
+    "Copo muda de cor com bebida gelada",
+    "Compre e ganhe em compras acima de R$ 50 com Coca-Cola",
+    "Desde 12 de dezembro nas unidades participantes",
+    "Enquanto durarem os estoques"
+   ],
+   "specs": [
+    {
+     "label": "Ação",
+     "value": "Compre e ganhe — copo colecionável que muda de cor"
+    },
+    {
+     "label": "Como ganhar",
+     "value": "Compras acima de R$ 50 incluindo Coca-Cola"
+    },
+    {
+     "label": "Início",
+     "value": "5/12 no Méqui 1000 (SP); 12/12 nas demais participantes"
+    },
+    {
+     "label": "Lojas decoradas",
+     "value": "Méqui 1000, Sorocaba Parque Campolim, Ipanema, Leblon e Gramado Vila Suíça"
+    },
+    {
+     "label": "Validade",
+     "value": "Tempo limitado, enquanto durarem os estoques"
+    }
+   ],
+   "sources": [
+    "GKPB (27/11/2026)"
+   ],
+   "images": []
   }
  ]
 }
