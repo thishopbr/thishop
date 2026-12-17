@@ -104,7 +104,7 @@
    "id": "starbucks-pave-frappuccino",
    "order": -10,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Starbucks Pavê Frappuccino",
    "short": "Starbucks Pavê Frappuccino",
    "title": "É pavê ou pacumê? Starbucks lança Pavê Frappuccino de Natal",
@@ -6274,6 +6274,82 @@
    ],
    "sources": [
     "GKPB (27/11/2026)"
+   ],
+   "images": []
+  },
+  {
+   "id": "localiza-marvel-garrafas",
+   "order": -18,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Localiza × Marvel: garrafas térmicas colecionáveis dos Vingadores",
+   "short": "Garrafas Localiza × Marvel",
+   "title": "Localiza × Marvel: 25 mil garrafas dos Vingadores no aluguel de carro",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "17 de dezembro de 2026",
+   "newsDate": "17 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Já no e-commerce e em supermercados do PR, SC e RS",
+   "stat": "Alfajor de 65 g em edição limitada",
+   "img": "assets/localiza-marvel-garrafas-45.jpg",
+   "alt": "Seis garrafas térmicas Localiza e Marvel dos Vingadores",
+   "thumbAlt": "Garrafas Localiza × Marvel",
+   "caption": "São 6 estampas colecionáveis, em parceria com a Go Case.",
+   "price": null,
+   "priceNote": "Brinde em locações de 3 diárias ou mais com Pacote Completo ou Premium, nas agências participantes.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/localiza-marvel-garrafas",
+   "excerpt": "Campanha de Vingadores: Doutor Destino tem 25 mil garrafas térmicas colecionáveis, em 6 estampas, para quem alugar carro.",
+   "lead": "A Localiza entrou no clima de Vingadores: Doutor Destino, que estreou em 16 de dezembro de 2026, com uma campanha feita para colecionador: são 25 mil garrafas térmicas colecionáveis, em 6 estampas, criadas com a Go Case, licenciada oficial da Marvel.",
+   "about": [
+    "Para ganhar a garrafa, é preciso alugar um carro por 3 diárias ou mais com o Pacote Completo ou o Pacote Premium de adicionais, em uma das 27 agências participantes, enquanto durar o estoque. O vídeo oficial da campanha mostra o compre e ganhe valendo até 30 de janeiro.",
+    "Entre as agências confirmadas estão os aeroportos de Guarulhos e Congonhas (SP), Santos Dumont e Galeão (RJ), Brasília (DF), Confins (MG), Salvador (BA), Recife (PE), Fortaleza (CE) e Florianópolis (SC).",
+    "A lista completa das 27 agências participantes não foi divulgada, então confirme na agência antes de fechar a locação. As agências participantes ficam decoradas no tema até 15 de janeiro de 2027, e a sede da Localiza, em Belo Horizonte, ganhou projeção a laser de 15 a 23 de dezembro."
+   ],
+   "high": [
+    "25 mil garrafas térmicas colecionáveis",
+    "6 estampas, com a Go Case licenciada oficial",
+    "Locação de 3 diárias ou mais com Pacote Completo ou Premium",
+    "27 agências participantes, enquanto durar o estoque"
+   ],
+   "specs": [
+    {
+     "label": "Campanha",
+     "value": "Localiza × Marvel — Vingadores: Doutor Destino"
+    },
+    {
+     "label": "Brinde",
+     "value": "Garrafa térmica colecionável (6 estampas, 25 mil unidades)"
+    },
+    {
+     "label": "Como conseguir",
+     "value": "Locação de 3+ diárias com Pacote Completo ou Premium"
+    },
+    {
+     "label": "Onde",
+     "value": "27 agências participantes (lista completa não divulgada)"
+    },
+    {
+     "label": "Validade",
+     "value": "Enquanto durar o estoque; vídeo oficial indica até 30 de janeiro"
+    }
+   ],
+   "sources": [
+    "Marcas Mais e Portal G (15–17/12/2026)",
+    "Vídeo oficial da campanha"
    ],
    "images": []
   }
