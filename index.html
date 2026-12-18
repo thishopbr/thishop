@@ -1486,8 +1486,10 @@
         var currentProd = null;
         var currentAviso = false;
         function esc(s){ return s; }
+        var gcCounted={}; function gcCountProduct(p){ if(!p||gcCounted[p.id])return; gcCounted[p.id]=1; var send=function(){ if(window.goatcounter&&window.goatcounter.count){ window.goatcounter.count({path:'/p/'+p.id,title:p.name||p.title||p.id}); } else { setTimeout(send,500); } }; send(); }
         function openProduct(id, push){
           var p = PRODUCTS[id]; if(!p) return;
+          gcCountProduct(p);
           currentProd = id;
           var ppImgEl = document.getElementById('ppImg');
           var ppVideoWrap = document.getElementById('ppVideoWrap');
