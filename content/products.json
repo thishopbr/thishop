@@ -4,7 +4,7 @@
    "id": "balde-era-do-gelo-mundo-de-lava",
    "order": -11,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Balde de Pipoca Iceberg — A Era do Gelo: Mundo de Lava",
    "short": "Balde Era do Gelo",
    "title": "Balde de pipoca iceberg de A Era do Gelo: Mundo de Lava chega em janeiro",
@@ -6352,6 +6352,92 @@
     "Vídeo oficial da campanha"
    ],
    "images": []
+  },
+  {
+   "id": "dani-fernandes-harry-potter",
+   "order": -19,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Dani Fernandes × Harry Potter: A Fragrância Premiada",
+   "short": "Dani Fernandes × Harry Potter",
+   "title": "Dani Fernandes × Harry Potter: kit com 57 itens para um ganhador",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "17 de dezembro de 2026",
+   "newsDate": "17 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Já no e-commerce e em supermercados do PR, SC e RS",
+   "stat": "Alfajor de 65 g em edição limitada",
+   "img": "assets/dani-fernandes-harry-potter-45.jpg",
+   "alt": "Kit Dani Fernandes e Harry Potter Campos de Hogwarts",
+   "thumbAlt": "Dani Fernandes × Harry Potter",
+   "caption": "A coleção Campos de Hogwarts completa faz parte do prêmio.",
+   "price": null,
+   "priceNote": "Participação gratuita com cadastro no site oficial até 16/02/2027.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Participar da promoção",
+   "buyLink": "https://hp.danifernandes.com.br/",
+   "instaLink": null,
+   "rowLink": "#produto/dani-fernandes-harry-potter",
+   "excerpt": "Campanha sorteia um kit com 57 itens oficiais de Harry Potter. Cadastro gratuito já rende um número da sorte.",
+   "lead": "A Dani Fernandes lançou a campanha A Fragrância Premiada, ligada à coleção Campos de Hogwarts, e o prêmio é daqueles de deixar fã de Harry Potter de olho: um kit com 57 itens oficiais, para um único ganhador.",
+   "about": [
+    "O kit inclui a coleção completa Campos de Hogwarts — aromatizador, vela e calendário do Advento — e ainda mala, mochila, pelúcia da Edwiges, fone, cadernos e caneta varinha, entre outros itens oficiais.",
+    "Participar é gratuito: basta se cadastrar no site oficial da campanha até 16 de fevereiro de 2027 e seguir o perfil @danifernandesaromas para ganhar um número da sorte.",
+    "Quem comprar produtos da linha Campos de Hogwarts no período ganha números extras: cada produto vale um número ao cadastrar a nota fiscal, com limite de 50 por CPF. A campanha vale para maiores de 18 anos, em todo o Brasil, de 16 de dezembro de 2026 a 16 de fevereiro de 2027.",
+    "O ganhador sai pela Loteria Federal de 17 de fevereiro de 2027, com apuração em 25 de fevereiro e resultado divulgado até 4 de março de 2027."
+   ],
+   "high": [
+    "Kit com 57 itens oficiais de Harry Potter",
+    "Um único ganhador",
+    "Cadastro gratuito rende 1 número da sorte",
+    "Cada produto Campos de Hogwarts vale 1 número extra"
+   ],
+   "specs": [
+    {
+     "label": "Campanha",
+     "value": "A Fragrância Premiada — Dani Fernandes × Harry Potter"
+    },
+    {
+     "label": "Prêmio",
+     "value": "Kit com 57 itens oficiais, incluindo a coleção Campos de Hogwarts completa"
+    },
+    {
+     "label": "Como participar",
+     "value": "Cadastro no site oficial + seguir @danifernandesaromas = 1 número grátis"
+    },
+    {
+     "label": "Números extras",
+     "value": "1 por produto Campos de Hogwarts comprado, limite 50 por CPF"
+    },
+    {
+     "label": "Período",
+     "value": "16/12/2026 a 16/02/2027, maiores de 18 anos, todo o Brasil"
+    },
+    {
+     "label": "Sorteio",
+     "value": "Loteria Federal de 17/02/2027; resultado até 04/03/2027"
+    }
+   ],
+   "sources": [
+    "Site oficial hp.danifernandes.com.br",
+    "Portal G (16/12/2026)"
+   ],
+   "images": [
+    {
+     "src": "assets/dani-fernandes-harry-potter-regras-45.jpg",
+     "alt": "Regras da campanha A Fragrância Premiada"
+    }
+   ]
   }
  ]
 }
