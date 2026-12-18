@@ -5569,7 +5569,7 @@
    "id": "mcdonalds-demon-slayer-japao",
    "order": -12,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "McDonald's Japão × Demon Slayer — Kit de Figuras da Equipe",
    "short": "McDonald's × Demon Slayer",
    "title": "Tanjiro, Zenitsu e Inosuke viram funcionários do McDonald's no Japão",
@@ -6438,6 +6438,77 @@
      "alt": "Regras da campanha A Fragrância Premiada"
     }
    ]
+  },
+  {
+   "id": "fenzza-vingadores-doutor-destino",
+   "order": -20,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Fenzza × Vingadores: Doutor Destino — linha masculina",
+   "short": "Fenzza Vingadores",
+   "title": "Fenzza lança linha masculina de Vingadores: Doutor Destino",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "18 de dezembro de 2026",
+   "newsDate": "18 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Filme estreou em 16/12/2026",
+   "stat": "5 itens na linha",
+   "img": "assets/fenzza-vingadores-doutor-destino-45.jpg",
+   "alt": "Linha masculina Fenzza Vingadores Doutor Destino",
+   "thumbAlt": "Fenzza Vingadores Doutor Destino",
+   "caption": "As embalagens trazem o Doutor Destino em destaque.",
+   "price": null,
+   "priceNote": "Preço e onde comprar ainda não divulgados.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/fenzza-vingadores-doutor-destino",
+   "excerpt": "Body splash, shampoo 2 em 1, sabonete facial, pós-barba e kit 3 em 1 com o Doutor Destino nas embalagens.",
+   "lead": "A Fenzza pegou carona na estreia de Vingadores: Doutor Destino, que chegou aos cinemas em 16 de dezembro de 2026, e anunciou uma linha de cuidados masculinos inspirada no filme, com o vilão estampado nas embalagens.",
+   "about": [
+    "A linha tem cinco itens: body splash de 200 ml, shampoo 2 em 1 de 200 ml, sabonete facial de 200 ml, loção pós-barba de 100 ml e um Kit 3 em 1 que junta body splash, shampoo e sabonete numa caixa só.",
+    "É a aposta da marca no público masculino que também é fã da Marvel: cuidado diário com visual colecionável, daqueles que a gente quer deixar expostos na prateleira do banheiro.",
+    "Por enquanto, a Fenzza não divulgou preço nem onde a linha será vendida. Assim que saírem os valores e os pontos de venda, a gente atualiza por aqui."
+   ],
+   "high": [
+    "Body splash, shampoo 2 em 1 e sabonete facial de 200 ml",
+    "Loção pós-barba de 100 ml",
+    "Kit 3 em 1 na caixa",
+    "Preço e onde comprar ainda não divulgados"
+   ],
+   "specs": [
+    {
+     "label": "Linha",
+     "value": "Cuidados masculinos Fenzza × Vingadores: Doutor Destino"
+    },
+    {
+     "label": "Itens",
+     "value": "Body splash 200 ml; shampoo 2 em 1 200 ml; sabonete facial 200 ml; loção pós-barba 100 ml; Kit 3 em 1"
+    },
+    {
+     "label": "Filme",
+     "value": "Vingadores: Doutor Destino, estreou em 16/12/2026"
+    },
+    {
+     "label": "Preço",
+     "value": "Ainda não divulgado"
+    }
+   ],
+   "sources": [
+    "GKPB (17/12/2026)"
+   ],
+   "images": []
   }
  ]
 }
