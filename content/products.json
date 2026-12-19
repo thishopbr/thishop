@@ -5666,7 +5666,7 @@
    "id": "samsung-bts-pins",
    "order": -13,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "ARMYS, CORRAM: Samsung vai dar 20 pacotes exclusivos de pins do BTS de graça!",
    "short": "Samsung × BTS Pins",
    "title": "Samsung vai dar 20 pacotes exclusivos de pins do BTS de graça em São Paulo",
@@ -6507,6 +6507,83 @@
    ],
    "sources": [
     "GKPB (17/12/2026)"
+   ],
+   "images": []
+  },
+  {
+   "id": "coca-cola-geloucos",
+   "order": -21,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Coca-Cola relança os Geloucos — por enquanto no México",
+   "short": "Geloucos Coca-Cola",
+   "title": "Geloucos de volta: Coca-Cola relança no México, Brasil ainda sem confirmação",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "19 de dezembro de 2026",
+   "newsDate": "19 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "México: a partir de 07/01/2027",
+   "stat": "10 modelos que brilham no escuro",
+   "img": "assets/coca-cola-geloucos-45.jpg",
+   "alt": "Os 10 Geloucos da Coca-Cola que brilham no escuro",
+   "thumbAlt": "Geloucos Coca-Cola",
+   "caption": "Os 10 modelos novos, que brilham no escuro.",
+   "price": null,
+   "priceNote": "Promoção no México; Brasil sem confirmação.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/DhIobrYSKDs/",
+   "rowLink": "#produto/coca-cola-geloucos",
+   "excerpt": "Vazou a promoção mexicana: 10 Geloucos que brilham no escuro a partir de 7 de janeiro. No Brasil, nada confirmado.",
+   "lead": "Quem viveu os anos 90 e 2000 lembra: os Geloucos da Coca-Cola estão de volta. Mas atenção — por enquanto, é no México. No Brasil, a Coca-Cola ainda não confirmou nada.",
+   "about": [
+    "Vazou o cartaz da promoção mexicana, nas lojas Modelorama: a partir de 7 de janeiro de 2027, comprando 2 Coca-Cola de 600 ml mais 5 pesos, você ganha 1 Gelouco. A promoção vai até 1º de abril de 2027 e é para maiores de 18 anos.",
+    "São 10 modelos que brilham no escuro: O Mundo, Cenoura, Copo, Slime, Alienígena, Hambúrguer, Taco, Pilão, Balde e Pizza. Pura nostalgia de quem colecionava e congelava os bichinhos.",
+    "Não é a primeira volta: em 2025, a Colômbia já tinha relançado os Geloucos na campanha \"Juntos lo hacemos posible\". Agora é a vez do México — e a gente fica na torcida por aqui.",
+    "Pro Brasil, reforçando: nada confirmado pela Coca-Cola Brasil até agora. Se anunciarem por aqui, a gente atualiza a matéria na hora."
+   ],
+   "high": [
+    "10 modelos que brilham no escuro",
+    "México: 2 Coca-Cola 600 ml + 5 pesos = 1 Gelouco",
+    "De 07/01 a 01/04/2027, maiores de 18 anos",
+    "Brasil: nada confirmado"
+   ],
+   "specs": [
+    {
+     "label": "Onde",
+     "value": "México (lojas Modelorama)"
+    },
+    {
+     "label": "Quando",
+     "value": "7 de janeiro a 1º de abril de 2027"
+    },
+    {
+     "label": "Como",
+     "value": "2 Coca-Cola de 600 ml + 5 pesos = 1 Gelouco"
+    },
+    {
+     "label": "Modelos",
+     "value": "10, que brilham no escuro"
+    },
+    {
+     "label": "Brasil",
+     "value": "Sem confirmação"
+    }
+   ],
+   "sources": [
+    "Cartaz da promoção mexicana (Modelorama)",
+    "GKPB (29/09/2025)"
    ],
    "images": []
   }
