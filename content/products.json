@@ -5769,7 +5769,7 @@
    "id": "cia-beauty-bt21-fragrance",
    "order": -14,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Cia Beauty × BT21: coleção de perfumes com cristais Swarovski",
    "short": "BT21 Fragrance Collection",
    "title": "Cia Beauty lança coleção de perfumes BT21 com cristais Swarovski",
@@ -6586,6 +6586,84 @@
     "GKPB (29/09/2025)"
    ],
    "images": []
+  },
+  {
+   "id": "garoto-marshmallow",
+   "order": -22,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Bombom Garoto Marshmallow — novo na caixa de bombons",
+   "short": "Garoto Marshmallow",
+   "title": "Garoto apresenta bombom Marshmallow na caixa de bombons",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "19 de dezembro de 2026",
+   "newsDate": "19 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Revelado em 17/12/2026",
+   "stat": "Embalagem individual azul",
+   "img": "assets/garoto-marshmallow-45.jpg",
+   "alt": "Bombom Garoto Marshmallow na mão",
+   "thumbAlt": "Garoto Marshmallow",
+   "caption": "Recheio cremoso de marshmallow coberto de chocolate.",
+   "price": null,
+   "priceNote": "Preço e data nas lojas ainda não divulgados.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/garoto-marshmallow",
+   "excerpt": "Novo bombom com recheio cremoso de marshmallow coberto de chocolate, em embalagem azul.",
+   "lead": "A caixa de bombons Garoto ganhou um integrante novo: o bombom Marshmallow, revelado no Instagram oficial da marca em 17 de dezembro.",
+   "about": [
+    "O novo bombom tem recheio cremoso de marshmallow coberto de chocolate, naquela combinação que mistura o macio do marshmallow com a casquinha de chocolate. A embalagem individual é azul, fácil de reconhecer dentro da caixa.",
+    "É o tipo de novidade que muda a disputa na hora de abrir a caixa: cada um tem seu favorito, e agora tem um concorrente novo na briga.",
+    "Por enquanto, a Garoto não divulgou preço nem a data em que a caixa com o novo bombom chega às lojas. Assim que saírem essas informações, a gente atualiza por aqui."
+   ],
+   "high": [
+    "Recheio cremoso de marshmallow",
+    "Coberto de chocolate",
+    "Embalagem individual azul",
+    "Preço e data nas lojas não divulgados"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Bombom Marshmallow, caixa de bombons Garoto"
+    },
+    {
+     "label": "Recheio",
+     "value": "Marshmallow cremoso, coberto de chocolate"
+    },
+    {
+     "label": "Revelado",
+     "value": "17/12/2026, Instagram oficial da Garoto"
+    },
+    {
+     "label": "Preço",
+     "value": "Ainda não divulgado"
+    }
+   ],
+   "sources": [
+    "Garoto, Instagram oficial (17/12/2026)",
+    "GKPB (18/12/2026)"
+   ],
+   "images": [
+    {
+     "src": "assets/garoto-marshmallow-corte-45.jpg",
+     "alt": "Bombom Garoto Marshmallow cortado",
+     "cap": "O recheio de marshmallow por dentro."
+    }
+   ]
   }
  ]
 }
