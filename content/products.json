@@ -183,7 +183,7 @@
    "id": "minimark-pixar-cinemark",
    "order": -15,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Minimark Pixar completo: os 7 colecionáveis da Cinemark revelados",
    "short": "Minimark Pixar Cinemark",
    "title": "Minimark Pixar completo: Relâmpago McQueen é o 7º colecionável da Cinemark",
@@ -6664,6 +6664,77 @@
      "cap": "O recheio de marshmallow por dentro."
     }
    ]
+  },
+  {
+   "id": "fanta-uva-zero",
+   "order": -23,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Fanta Uva Zero Açúcar chega a todo o Brasil",
+   "short": "Fanta Uva Zero",
+   "title": "Fanta Uva Zero Açúcar é lançada no Brasil e completa o trio zero",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "20 de dezembro de 2026",
+   "newsDate": "20 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Lançada em 18/12/2026",
+   "stat": "4% de suco de uva",
+   "img": "assets/fanta-uva-zero-45.jpg",
+   "alt": "Lata e garrafa de Fanta Uva Zero Açúcar",
+   "thumbAlt": "Fanta Uva Zero",
+   "caption": "Lata de 350 ml e PET de 2 litros.",
+   "price": null,
+   "priceNote": "Preço sugerido não divulgado.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/fanta-uva-zero",
+   "excerpt": "A Coca-Cola Brasil lançou a Fanta Uva Zero Açúcar em todo o país, completando o trio zero com Laranja e Guaraná.",
+   "lead": "A Fanta Uva ganhou versão Zero Açúcar no Brasil. A Coca-Cola Brasil lançou o sabor em todo o país na sexta-feira, 18 de dezembro de 2026, completando o trio zero ao lado da Laranja e do Guaraná.",
+   "about": [
+    "A novidade chega em lata de 350 ml e garrafa PET de 2 litros, com 4% de suco de uva. O preço sugerido não foi divulgado.",
+    "Pra quem tem memória boa: a Fanta Uva sem açúcar já existiu no Brasil em 2009 e depois sumiu das prateleiras. Agora ela volta de vez, e em escala nacional — em outubro, já tinha aparecido em Goiás e Tocantins.",
+    "Pra divulgar, a companhia promete o maior sampling da sua história: milhões de doses grátis dos três sabores zero entre novembro de 2026 e março de 2027, em cinemas, universidades, eventos, delivery e varejo. A comunicação da campanha vai até o fim de abril de 2027."
+   ],
+   "high": [
+    "Lata 350 ml e PET 2 litros",
+    "4% de suco de uva",
+    "Completa o trio zero: Uva, Laranja e Guaraná",
+    "Preço sugerido não divulgado"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Fanta Uva Zero Açúcar"
+    },
+    {
+     "label": "Embalagens",
+     "value": "Lata 350 ml e PET 2 litros"
+    },
+    {
+     "label": "Lançamento",
+     "value": "18/12/2026, todo o Brasil"
+    },
+    {
+     "label": "Preço",
+     "value": "Não divulgado"
+    }
+   ],
+   "sources": [
+    "GKPB, Portal G e Live Marketing (18/12/2026)"
+   ],
+   "images": []
   }
  ]
 }
