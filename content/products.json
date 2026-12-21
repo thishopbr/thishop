@@ -5860,7 +5860,7 @@
    "id": "odara-neugebauer-alfajor-stikadinho",
    "order": -16,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Odara × Neugebauer: o Stikadinho virou alfajor",
    "short": "Alfajor de Stikadinho",
    "title": "Odara e Neugebauer lançam alfajor de Stikadinho em edição limitada",
@@ -6733,6 +6733,76 @@
    ],
    "sources": [
     "GKPB, Portal G e Live Marketing (18/12/2026)"
+   ],
+   "images": []
+  },
+  {
+   "id": "coca-cola-ursinhos-natal-coreia",
+   "order": -24,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Coca-Cola lança ursinhos de Natal na Coreia",
+   "short": "Ursinhos Coca-Cola",
+   "title": "Ursinhos de Natal da Coca-Cola viram fotos de perfil na Coreia",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "21 de dezembro de 2026",
+   "newsDate": "21 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Postado em 17/12/2026",
+   "stat": "7 ursinhos fantasiados",
+   "img": "assets/coca-cola-ursinhos-natal-coreia-45.jpg",
+   "alt": "Os 7 ursinhos de Natal da Coca-Cola Coreia",
+   "thumbAlt": "Ursinhos Coca-Cola",
+   "caption": "Os 7 ursinhos polares fantasiados de Natal.",
+   "price": null,
+   "priceNote": "Foto de perfil pra baixar, não é pelúcia à venda.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/DhN2g9BhYyZ/",
+   "rowLink": "#produto/coca-cola-ursinhos-natal-coreia",
+   "excerpt": "O perfil oficial da Coca-Cola da Coreia soltou 7 ursinhos polares fantasiados como fotos de perfil de Natal pra baixar.",
+   "lead": "O urso polar da Coca-Cola entrou no clima de Natal na Coreia. O perfil oficial da marca por lá, o @cocacola_korea, postou em 17 de dezembro de 2026 uma coleção de ursinhos fantasiados pra usar como foto de perfil no celular.",
+   "about": [
+    "São 7 ursinhos: Papai Noel, boneco de neve, árvore de Natal acesa, rena, presente, bola da árvore e até peru assado. Um mais fofo que o outro.",
+    "Importante: não é pelúcia pra comprar. É só imagem, foto de perfil de Natal pra baixar e usar no celular.",
+    "Por enquanto, é só na Coreia — nada confirmado pro Brasil. Mas nada impede a gente de admirar (e torcer pra Coca-Cola Brasil copiar a ideia)."
+   ],
+   "high": [
+    "7 ursinhos polares fantasiados",
+    "Foto de perfil pra baixar, não é pelúcia",
+    "Só na Coreia por enquanto"
+   ],
+   "specs": [
+    {
+     "label": "Onde",
+     "value": "Coreia, perfil @cocacola_korea"
+    },
+    {
+     "label": "O que é",
+     "value": "Fotos de perfil de Natal pra baixar"
+    },
+    {
+     "label": "Modelos",
+     "value": "7 ursinhos fantasiados"
+    },
+    {
+     "label": "Brasil",
+     "value": "Sem confirmação"
+    }
+   ],
+   "sources": [
+    "Coca-Cola Coreia, Instagram oficial (17/12/2026)"
    ],
    "images": []
   }
