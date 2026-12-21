@@ -6903,18 +6903,18 @@
    "thumbAlt": "Growth Whey Speculoos",
    "caption": "Pacote de 400 g, 22 g de proteína por dose.",
    "price": null,
-   "priceNote": "Edição limitada de Natal.",
+   "priceNote": "R$ 69,95 no site oficial da Growth",
    "noBuy": true,
    "isPromo": false,
    "buyLabel": null,
    "buyLink": null,
-   "instaLink": null,
+   "instaLink": "https://www.instagram.com/p/DhN_T4fSJV-/",
    "rowLink": "#produto/growth-whey-speculoos",
    "excerpt": "A Growth lançou o Whey Gourmet sabor Speculoos, o biscoito caramelizado com especiarias, em edição limitada de Natal.",
    "lead": "A Growth entrou no clima de Natal: lançou o Whey Protein Gourmet sabor Speculoos, aquele biscoito caramelizado com canela e especiarias que é a cara das festas de fim de ano.",
    "about": [
     "O pacote tem 400 g e entrega 22 g de proteína por dose, na linha Gourmet da marca, focada em sabor.",
-    "É edição limitada de Natal, então quem curte whey com gosto de sobremesa precisa ficar de olho antes que acabe."
+    "O pacote tem 400 g e entrega 22 g de proteína por dose, na linha Gourmet da marca, focada em sabor. O sabor Speculoos mistura açúcar mascavo com canela, gengibre, noz-moscada, cravo e cardamomo. No site oficial da Growth, ele está por R$ 69,95."
    ],
    "high": [
     "Sabor Speculoos, biscoito caramelizado com especiarias",
@@ -6937,6 +6937,10 @@
     {
      "label": "Proteína",
      "value": "22 g por dose"
+    },
+    {
+     "label": "Preço",
+     "value": "R$ 69,95 no site oficial da Growth"
     }
    ],
    "sources": [
