@@ -1017,7 +1017,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>1. Vá a um restaurante <b>Giraffas</b>.<br />2. Peça o <b>Combo GiraKids</b> — a partir de <b>R$ 39,90</b> — para garantir a sua pelúcia, ou leve o <b>brinde avulso</b> por <b>R$ 29,90</b>.<br />3. Escolha o seu personagem entre os 7 da coleção.</p><p style=\"font-size:13px\">São 7 pelúcias para colecionar, todas com gancho para usar como chaveiro.</p>",
    "howNoteText": "Promoção nos restaurantes Giraffas — também à venda na Shopee",
-   "noBuyHeadline": null
+   "noBuyHeadline": null,
+   "inHighlights": true
   },
   {
    "id": "bananinha-paraibuna-rochinha",
@@ -2031,7 +2032,8 @@
    "howTitleText": null,
    "howHtml": null,
    "howNoteText": null,
-   "noBuyHeadline": null
+   "noBuyHeadline": null,
+   "inHighlights": true
   },
   {
    "id": "philco-pac12000qf5",
@@ -3171,7 +3173,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>A Baly ainda não divulgou <b>preço nem forma de venda</b> dos chaveiros. Por enquanto, a marca abriu um <b>cadastro de reserva</b> no site oficial, para medir o interesse do público.</p><p>São 9 personagens colecionáveis, de 10 a 12 cm de altura e cerca de 50 g cada.</p>",
    "howNoteText": "A Baly abriu um cadastro de reserva no site oficial para medir o interesse do público.",
-   "noBuyHeadline": "Preço e venda ainda não divulgados"
+   "noBuyHeadline": "Preço e venda ainda não divulgados",
+   "inHighlights": true
   },
   {
    "id": "monster-aloha-pog",
@@ -3976,7 +3979,8 @@
    "howTitleText": "Como conseguir",
    "howHtml": "<p>A caneca está circulando no Brasil em <b>posts de achadinhos</b> como presente de fim de ano para fãs da série. O <b>preço no Brasil não foi confirmado</b> em fonte confiável.</p><p>É uma caneca de cerâmica com cerca de 325 ml, moldada como uma pilha de cinco livros.</p>",
    "howNoteText": "Circulando no Brasil em posts de achadinhos. Preço não confirmado.",
-   "noBuyHeadline": "Preço no Brasil não confirmado"
+   "noBuyHeadline": "Preço no Brasil não confirmado",
+   "inHighlights": true
   },
   {
    "id": "kinder-ovo-pokemon",
@@ -6204,7 +6208,7 @@
    "id": "mcdonalds-coca-cola-copos-cor",
    "order": -17,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "McDonald's × Coca-Cola: copos colecionáveis que mudam de cor",
    "short": "Copos McDonald’s × Coca-Cola",
    "title": "McDonald's × Coca-Cola: copo que muda de cor no compre e ganhe de Natal",
@@ -6281,7 +6285,7 @@
    "id": "localiza-marvel-garrafas",
    "order": -18,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Localiza × Marvel: garrafas térmicas colecionáveis dos Vingadores",
    "short": "Garrafas Localiza × Marvel",
    "title": "Localiza × Marvel: 25 mil garrafas dos Vingadores no aluguel de carro",
@@ -6803,6 +6807,140 @@
    ],
    "sources": [
     "Coca-Cola Coreia, Instagram oficial (17/12/2026)"
+   ],
+   "images": []
+  },
+  {
+   "id": "milkybar-nesquik-banana",
+   "order": -25,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Nestlé Milkybar Nesquik Banana",
+   "short": "Milkybar Nesquik Banana",
+   "title": "Nesquik de banana vira barra Milkybar lá fora",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "21 de dezembro de 2026",
+   "newsDate": "21 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Lançamento internacional",
+   "stat": "Barra de 170 g",
+   "img": "assets/milkybar-nesquik-banana-45.jpg",
+   "alt": "Barras Milkybar Nesquik banana",
+   "thumbAlt": "Milkybar Nesquik Banana",
+   "caption": "Barra de 170 g inspirada no Nesquik de banana.",
+   "price": null,
+   "priceNote": "Lançamento de fora; Brasil sem confirmação.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/milkybar-nesquik-banana",
+   "excerpt": "A Nestlé colocou o sabor do Nesquik de banana dentro da Milkybar, a barra de chocolate branco conhecida aqui como Galak.",
+   "lead": "O Nesquik de banana virou barra. A Nestlé pegou aquele sabor de infância e colocou dentro da Milkybar, a barra de chocolate branco que aqui a gente conhece como Galak.",
+   "about": [
+    "A barra tem 170 g e vem com o selo de novidade na embalagem amarela, com o Nesquik banana em destaque.",
+    "É lançamento de fora e, por enquanto, não há confirmação de chegada ao Brasil. A gente posta torcendo pra chegar aqui — se confirmar, atualizamos a matéria."
+   ],
+   "high": [
+    "Barra de 170 g",
+    "Sabor Nesquik banana",
+    "Brasil sem confirmação"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Milkybar inspirada em Nesquik banana"
+    },
+    {
+     "label": "Peso",
+     "value": "170 g"
+    },
+    {
+     "label": "Brasil",
+     "value": "Sem confirmação"
+    }
+   ],
+   "sources": [
+    "Embalagem do produto"
+   ],
+   "images": []
+  },
+  {
+   "id": "growth-whey-speculoos",
+   "order": -26,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Growth Whey Gourmet sabor Speculoos — edição limitada de Natal",
+   "short": "Whey Speculoos",
+   "title": "Growth lança Whey Gourmet Speculoos em edição limitada de Natal",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "21 de dezembro de 2026",
+   "newsDate": "21 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Edição limitada de Natal",
+   "stat": "22 g de proteína por dose",
+   "img": "assets/growth-whey-speculoos-45.jpg",
+   "alt": "Whey Gourmet Growth sabor Speculoos 400 g",
+   "thumbAlt": "Growth Whey Speculoos",
+   "caption": "Pacote de 400 g, 22 g de proteína por dose.",
+   "price": null,
+   "priceNote": "Edição limitada de Natal.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/growth-whey-speculoos",
+   "excerpt": "A Growth lançou o Whey Gourmet sabor Speculoos, o biscoito caramelizado com especiarias, em edição limitada de Natal.",
+   "lead": "A Growth entrou no clima de Natal: lançou o Whey Protein Gourmet sabor Speculoos, aquele biscoito caramelizado com canela e especiarias que é a cara das festas de fim de ano.",
+   "about": [
+    "O pacote tem 400 g e entrega 22 g de proteína por dose, na linha Gourmet da marca, focada em sabor.",
+    "É edição limitada de Natal, então quem curte whey com gosto de sobremesa precisa ficar de olho antes que acabe."
+   ],
+   "high": [
+    "Sabor Speculoos, biscoito caramelizado com especiarias",
+    "400 g, 22 g de proteína por dose",
+    "Edição limitada de Natal"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Whey Protein Gourmet Growth"
+    },
+    {
+     "label": "Sabor",
+     "value": "Speculoos"
+    },
+    {
+     "label": "Peso",
+     "value": "400 g"
+    },
+    {
+     "label": "Proteína",
+     "value": "22 g por dose"
+    }
+   ],
+   "sources": [
+    "Embalagem do produto"
    ],
    "images": []
   }
