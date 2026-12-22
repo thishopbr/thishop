@@ -6516,7 +6516,7 @@
    "id": "coca-cola-geloucos",
    "order": -21,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Coca-Cola relança os Geloucos — por enquanto no México",
    "short": "Geloucos Coca-Cola",
    "title": "Geloucos de volta: Coca-Cola relança no México, Brasil ainda sem confirmação",
@@ -7082,6 +7082,87 @@
     "UOL Economia"
    ],
    "images": []
+  },
+  {
+   "id": "fini-trio-azedinho",
+   "order": -29,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Fini lança trio azedinho com novos Tubes de morango com tangerina e abacaxi com coco",
+   "short": "Fini trio azedinho",
+   "title": "Fini lança Tubes Azedinhos de morango com tangerina e abacaxi com coco",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "22 de dezembro de 2026",
+   "newsDate": "22 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Já nas lojas",
+   "stat": "2 sabores novos de 70g",
+   "img": "assets/fini-trio-azedinho-45.jpg",
+   "alt": "Trio azedinho da Fini",
+   "thumbAlt": "Fini azedinho",
+   "caption": "Dois Tubes novos de 70g com textura macia e cobertura azedinha.",
+   "price": null,
+   "priceNote": "Já no e-commerce da Fini e nos principais pontos de venda.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/fini-trio-azedinho",
+   "excerpt": "A Fini lançou dois Tubes Azedinhos novos: morango com tangerina e abacaxi com coco, de 70g, com textura macia e cobertura azedinha.",
+   "lead": "O verão da Fini ficou azedinho: chegaram dois Tubes novos pra quem ama aquele azedinho que faz careta.",
+   "about": [
+    "Os lançamentos são os Tubes Azedinhos de morango com tangerina e de abacaxi com coco, em pacotes de 70g. Eles vêm com nova textura macia e a cobertura azedinha que é a marca da linha.",
+    "Pra completar o trio da foto entra o Desenrola & Estika de manga com maracujá, de 80g, que já estava nas prateleiras.",
+    "Os novos já estão no e-commerce oficial da Fini e nos principais pontos de venda do país."
+   ],
+   "high": [
+    "Morango com tangerina, 70g",
+    "Abacaxi com coco, 70g",
+    "Textura macia e cobertura azedinha"
+   ],
+   "specs": [
+    {
+     "label": "Novos",
+     "value": "Tubes Azedinhos morango com tangerina e abacaxi com coco, 70g"
+    },
+    {
+     "label": "Trio",
+     "value": "Desenrola & Estika manga com maracujá, 80g"
+    },
+    {
+     "label": "Onde",
+     "value": "E-commerce da Fini e principais pontos de venda"
+    }
+   ],
+   "sources": [
+    "Meio & Negócio"
+   ],
+   "images": [
+    {
+     "src": "assets/fini-tubes-morango-tangerina-45.jpg",
+     "alt": "Fini Tubes morango com tangerina",
+     "cap": "Morango com tangerina."
+    },
+    {
+     "src": "assets/fini-tubes-abacaxi-coco-45.jpg",
+     "alt": "Fini Tubes abacaxi com coco",
+     "cap": "Abacaxi com coco."
+    },
+    {
+     "src": "assets/fini-desenrola-manga-maracuja-45.jpg",
+     "alt": "Fini Desenrola manga com maracujá",
+     "cap": "Manga com maracujá."
+    }
+   ]
   }
  ]
 }
