@@ -7098,7 +7098,8 @@
    "catKey": "lancamentos",
    "newsCatKey": "lancamentos",
    "categories": [
-    "lancamentos"
+    "lancamentos",
+    "achadinhos"
    ],
    "date": "22 de dezembro de 2026",
    "newsDate": "22 dez 2026",
@@ -7111,10 +7112,10 @@
    "caption": "Dois Tubes novos de 70g com textura macia e cobertura azedinha.",
    "price": null,
    "priceNote": "Já no e-commerce da Fini e nos principais pontos de venda.",
-   "noBuy": true,
+   "noBuy": false,
    "isPromo": false,
-   "buyLabel": null,
-   "buyLink": null,
+   "buyLabel": "Comprar",
+   "buyLink": "https://s.shopee.com.br/AAJhrnPHVG",
    "instaLink": null,
    "rowLink": "#produto/fini-trio-azedinho",
    "excerpt": "A Fini lançou dois Tubes Azedinhos novos: morango com tangerina e abacaxi com coco, de 70g, com textura macia e cobertura azedinha.",
