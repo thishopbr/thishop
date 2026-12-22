@@ -6361,7 +6361,7 @@
    "id": "dani-fernandes-harry-potter",
    "order": -19,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Dani Fernandes × Harry Potter: A Fragrância Premiada",
    "short": "Dani Fernandes × Harry Potter",
    "title": "Dani Fernandes × Harry Potter: kit com 57 itens para um ganhador",
@@ -6447,7 +6447,7 @@
    "id": "fenzza-vingadores-doutor-destino",
    "order": -20,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Fenzza × Vingadores: Doutor Destino — linha masculina",
    "short": "Fenzza Vingadores",
    "title": "Fenzza lança linha masculina de Vingadores: Doutor Destino",
@@ -6945,6 +6945,148 @@
    ],
    "sources": [
     "Embalagem do produto"
+   ],
+   "images": []
+  },
+  {
+   "id": "mcdonalds-pokemon",
+   "order": -27,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald’s traz coleção de Pokémon para o Brasil em janeiro",
+   "short": "McDonald’s Pokémon",
+   "title": "McLanche Feliz de Pokémon chega ao Brasil em janeiro com 15 caixinhas",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "22 de dezembro de 2026",
+   "newsDate": "22 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Janeiro de 2027 no Brasil",
+   "stat": "15 caixinhas + cartas",
+   "img": "assets/mcdonalds-pokemon-45.jpg",
+   "alt": "Caixinhas Pokémon do McLanche Feliz",
+   "thumbAlt": "McDonald’s Pokémon",
+   "caption": "15 mini caixinhas, cada uma com a carinha de um Pokémon.",
+   "price": null,
+   "priceNote": "Chega em janeiro de 2027.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/mcdonalds-pokemon",
+   "excerpt": "A coleção dos 30 anos de Pokémon chega ao McLanche Feliz no Brasil em janeiro: 15 mini caixinhas e 2 cartas em cada brinquedo.",
+   "lead": "O McLanche Feliz vai virar Pokébola em janeiro: a coleção dos 30 anos de Pokémon chega ao Brasil!",
+   "about": [
+    "São 15 mini caixinhas colecionáveis, cada uma com a carinha de um Pokémon: Pikachu, Eevee, Umbreon, Bulbasaur, Charmander, Squirtle e mais.",
+    "Cada brinquedo vem com 2 cartas do jogo, de uma coleção de 15, com 7 holográficas pra caçar. A caixa do lanche também entra na brincadeira, com artes dos personagens.",
+    "A coleção chega em janeiro de 2027. Assim que o McDonald’s divulgar a data certinha e os preços, a gente atualiza por aqui."
+   ],
+   "high": [
+    "15 mini caixinhas colecionáveis",
+    "2 cartas em cada brinquedo, 7 holográficas",
+    "Janeiro de 2027 no Brasil"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Pokémon 30 anos, McLanche Feliz"
+    },
+    {
+     "label": "Brinquedos",
+     "value": "15 mini caixinhas"
+    },
+    {
+     "label": "Cartas",
+     "value": "2 por brinquedo, coleção de 15 com 7 holográficas"
+    },
+    {
+     "label": "Quando",
+     "value": "Janeiro de 2027"
+    }
+   ],
+   "sources": [
+    "McDonald’s Brasil"
+   ],
+   "images": [
+    {
+     "src": "assets/mcdonalds-pokemon-cartas-45.jpg",
+     "alt": "Cartas da coleção Pokémon do McDonald’s",
+     "cap": "As 15 cartas da coleção."
+    }
+   ]
+  },
+  {
+   "id": "mcdonalds-parcelado",
+   "order": -28,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald’s anuncia pagamento parcelado em até 3x sem juros",
+   "short": "McDonald’s parcelado",
+   "title": "McDonald’s testa parcelamento em até 3x sem juros a partir de R$ 85",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "22 de dezembro de 2026",
+   "newsDate": "22 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Projeto-piloto",
+   "stat": "3x sem juros a partir de R$ 85",
+   "img": "assets/mcdonalds-parcelado-45.jpg",
+   "alt": "McDonald’s parcelado em até 3x",
+   "thumbAlt": "McDonald’s parcelado",
+   "caption": "Compras a partir de R$ 85 em até 3x sem juros, em teste.",
+   "price": null,
+   "priceNote": "Projeto-piloto em unidades selecionadas.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/mcdonalds-parcelado",
+   "excerpt": "O McDonald’s está testando parcelar compras a partir de R$ 85 em até 3x sem juros no cartão, em restaurantes selecionados.",
+   "lead": "Agora dá pra parcelar o Méqui: a rede está testando pagamento em até 3x sem juros.",
+   "about": [
+    "Funciona assim: em compras a partir de R$ 85, o cliente pode dividir o valor em até 3 vezes sem juros no cartão de crédito.",
+    "Mas atenção: por enquanto é um projeto-piloto, válido só em restaurantes selecionados. A rede não divulgou quais unidades participam do teste, então não é em todo o Brasil.",
+    "A novidade viralizou nas redes e a gente atualiza por aqui se o parcelamento chegar a mais restaurantes."
+   ],
+   "high": [
+    "A partir de R$ 85",
+    "Até 3x sem juros no cartão",
+    "Teste em unidades selecionadas"
+   ],
+   "specs": [
+    {
+     "label": "Valor mínimo",
+     "value": "R$ 85"
+    },
+    {
+     "label": "Parcelas",
+     "value": "Até 3x sem juros"
+    },
+    {
+     "label": "Onde",
+     "value": "Restaurantes selecionados (piloto)"
+    }
+   ],
+   "sources": [
+    "UOL Economia"
    ],
    "images": []
   }
