@@ -6740,7 +6740,7 @@
    "id": "coca-cola-ursinhos-natal-coreia",
    "order": -24,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Coca-Cola lança ursinhos de Natal na Coreia",
    "short": "Ursinhos Coca-Cola",
    "title": "Ursinhos de Natal da Coca-Cola viram fotos de perfil na Coreia",
@@ -7324,6 +7324,71 @@
    "sources": [
     "GKPB",
     "Site oficial Dolce Gusto"
+   ],
+   "images": []
+  },
+  {
+   "id": "baly-ioios-vai-e-volta",
+   "order": -32,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Baly lança ioiôs colecionáveis na campanha Vai e Volta",
+   "short": "Baly ioiôs",
+   "title": "Compre e troque: ioiôs da Baly em 5 cores mais 2 raros",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "23 de dezembro de 2026",
+   "newsDate": "23 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Até 28/02/2027",
+   "stat": "5 cores + 2 raros",
+   "img": "assets/baly-ioios-45.jpg",
+   "alt": "Ioiôs colecionáveis Baly",
+   "thumbAlt": "Baly ioiôs",
+   "caption": "5 cores mais 2 raros, juntando pontos.",
+   "price": null,
+   "priceNote": "Primeiro ioiô com 30 pontos, até 28/02/2027.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/baly-ioios-vai-e-volta",
+   "excerpt": "A Baly lançou a campanha Vai e Volta: junte pontos com notas fiscais e troque por ioiôs colecionáveis em 5 cores, mais 2 raros.",
+   "lead": "O ioiô voltou: a Baly lançou a campanha Vai e Volta, com ioiôs colecionáveis pra trocar por pontos!",
+   "about": [
+    "São 5 cores de ioiôs, mais 2 modelos raros pra caçar. Você junta pontos cadastrando as notas fiscais em promobaly.com.br e troca pelos ioiôs.",
+    "O primeiro ioiô sai com 30 pontos. A campanha vale pra todo o Brasil e vai até 28 de fevereiro de 2027."
+   ],
+   "high": [
+    "5 cores + 2 raros",
+    "Primeiro com 30 pontos",
+    "Até 28/02/2027, todo o Brasil"
+   ],
+   "specs": [
+    {
+     "label": "Campanha",
+     "value": "Vai e Volta, compre e troque"
+    },
+    {
+     "label": "Pontos",
+     "value": "Nota fiscal em promobaly.com.br, primeiro ioiô com 30 pontos"
+    },
+    {
+     "label": "Até",
+     "value": "28/02/2027"
+    }
+   ],
+   "sources": [
+    "promobaly.com.br"
    ],
    "images": []
   }
