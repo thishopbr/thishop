@@ -6670,7 +6670,7 @@
    "id": "fanta-uva-zero",
    "order": -23,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Fanta Uva Zero Açúcar chega a todo o Brasil",
    "short": "Fanta Uva Zero",
    "title": "Fanta Uva Zero Açúcar é lançada no Brasil e completa o trio zero",
@@ -7261,6 +7261,71 @@
      "cap": ""
     }
    ]
+  },
+  {
+   "id": "dolce-gusto-mini-me-pistache",
+   "order": -31,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Dolce Gusto transforma pistache em cor de cafeteira",
+   "short": "Dolce Gusto Pistache",
+   "title": "Mini Me 2.0 Pistache já está à venda no site oficial da Dolce Gusto",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "23 de dezembro de 2026",
+   "newsDate": "23 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Já à venda",
+   "stat": "R$ 419,90 no site oficial",
+   "img": "assets/dolce-gusto-pistache-45.jpg",
+   "alt": "Dolce Gusto Mini Me 2.0 Pistache",
+   "thumbAlt": "Dolce Gusto Pistache",
+   "caption": "A Mini Me 2.0 ganhou versão pistache.",
+   "price": null,
+   "priceNote": "R$ 419,90 no site oficial (de R$ 609,90).",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/dolce-gusto-mini-me-pistache",
+   "excerpt": "A Dolce Gusto lançou a Mini Me 2.0 na cor pistache, já à venda exclusivamente no site oficial por R$ 419,90.",
+   "lead": "O pistache virou até cor de cafeteira: a Dolce Gusto lançou a Mini Me 2.0 Pistache!",
+   "about": [
+    "A máquina já está à venda exclusivamente no site oficial da Dolce Gusto, por R$ 419,90 (de R$ 609,90), nas versões 110v e 220v.",
+    "Ela prepara mais de 50 bebidas quentes e frias e acompanha o clima da cápsula Moça Pistacchio Latte, pra quem entrou de vez na onda do pistache."
+   ],
+   "high": [
+    "R$ 419,90 no site oficial",
+    "110v e 220v",
+    "Mais de 50 bebidas quentes e frias"
+   ],
+   "specs": [
+    {
+     "label": "Modelo",
+     "value": "Mini Me 2.0 Pistache"
+    },
+    {
+     "label": "Preço",
+     "value": "R$ 419,90 (de R$ 609,90)"
+    },
+    {
+     "label": "Onde",
+     "value": "Exclusivo no site oficial Dolce Gusto"
+    }
+   ],
+   "sources": [
+    "GKPB",
+    "Site oficial Dolce Gusto"
+   ],
+   "images": []
   }
  ]
 }
