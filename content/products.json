@@ -6593,7 +6593,7 @@
    "id": "garoto-marshmallow",
    "order": -22,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Bombom Garoto Marshmallow — novo na caixa de bombons",
    "short": "Garoto Marshmallow",
    "title": "Garoto apresenta bombom Marshmallow na caixa de bombons",
@@ -7162,6 +7162,103 @@
      "src": "assets/fini-desenrola-manga-maracuja-45.jpg",
      "alt": "Fini Desenrola manga com maracujá",
      "cap": "Manga com maracujá."
+    }
+   ]
+  },
+  {
+   "id": "starbucks-bearista-ovelha-2027",
+   "order": -30,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Starbucks lança Bearista de ovelha para 2027",
+   "short": "Bearista ovelha 2027",
+   "title": "Bearista de ovelha da Starbucks chega ao Japão para o Ano Novo Lunar de 2027",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "23 de dezembro de 2026",
+   "newsDate": "23 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Japão, dezembro de 2026",
+   "stat": "Ano da Ovelha 2027",
+   "img": "assets/starbucks-bearista-ovelha-1-45.jpg",
+   "alt": "Bearista de ovelha da Starbucks",
+   "thumbAlt": "Bearista ovelha",
+   "caption": "Ursinho de vidro vestido de ovelhinha, com miniatura de chaveiro.",
+   "price": null,
+   "priceNote": "Japão: online 23/12, lojas 26/12. Brasil sem confirmação.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/starbucks-bearista-ovelha-2027",
+   "excerpt": "Depois do sucesso do copo Bearista no Brasil, a Starbucks lançou a versão de ovelhinha para o Ano Novo Lunar de 2027, no Japão.",
+   "lead": "Depois do sucesso que o copo Bearista fez aqui no Brasil, olha a próxima versão: o ursinho vestido de ovelhinha!",
+   "about": [
+    "É a coleção do Ano da Ovelha de 2027, do Ano Novo Lunar: o copo de vidro em formato de ursinho vem com roupinha de pelúcia, capuz de ovelha e até uma miniatura em chaveiro.",
+    "No Japão, a venda começou online no dia 23 de dezembro e chega às lojas no dia 26.",
+    "Pro Brasil, por enquanto nada confirmado. A gente torce pra chegar aqui também, depois da febre da versão de Natal."
+   ],
+   "high": [
+    "Roupinha de pelúcia de ovelha",
+    "Miniatura em chaveiro",
+    "Japão: 23/12 online, 26/12 nas lojas"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Ano Novo Lunar, Ano da Ovelha 2027"
+    },
+    {
+     "label": "Onde",
+     "value": "Japão (Brasil sem confirmação)"
+    },
+    {
+     "label": "Quando",
+     "value": "Online 23/12/2026, lojas 26/12/2026"
+    }
+   ],
+   "sources": [
+    "Starbucks Japão"
+   ],
+   "images": [
+    {
+     "src": "assets/starbucks-bearista-ovelha-2-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
+    },
+    {
+     "src": "assets/starbucks-bearista-ovelha-3-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
+    },
+    {
+     "src": "assets/starbucks-bearista-ovelha-4-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
+    },
+    {
+     "src": "assets/starbucks-bearista-ovelha-5-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
+    },
+    {
+     "src": "assets/starbucks-bearista-ovelha-6-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
+    },
+    {
+     "src": "assets/starbucks-bearista-ovelha-7-45.jpg",
+     "alt": "Bearista de ovelha",
+     "cap": ""
     }
    ]
   }
