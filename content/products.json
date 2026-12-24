@@ -6810,7 +6810,7 @@
    "id": "milkybar-nesquik-banana",
    "order": -25,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Nestlé Milkybar Nesquik Banana",
    "short": "Milkybar Nesquik Banana",
    "title": "Nesquik de banana vira barra Milkybar lá fora",
@@ -7389,6 +7389,71 @@
    ],
    "sources": [
     "promobaly.com.br"
+   ],
+   "images": []
+  },
+  {
+   "id": "ploc-ping-pong-volta",
+   "order": -33,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Ploc e Ping Pong vão voltar às prateleiras em 2027",
+   "short": "Ploc e Ping Pong",
+   "title": "Chicletes Ploc e Ping Pong serão relançados com figurinhas colecionáveis",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "24 de dezembro de 2026",
+   "newsDate": "24 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Primeiro semestre de 2027",
+   "stat": "Figurinhas de volta",
+   "img": "assets/ploc-ping-pong-45.jpg",
+   "alt": "Chicletes Ploc e Ping Pong",
+   "thumbAlt": "Ploc e Ping Pong",
+   "caption": "Relançamento previsto pro primeiro semestre de 2027.",
+   "price": null,
+   "priceNote": "Relançamento em 2027.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/ploc-ping-pong-volta",
+   "excerpt": "A ASC Brands assumiu as marcas Ploc e Ping Pong e prevê relançar os chicletes no primeiro semestre de 2027, com figurinhas colecionáveis.",
+   "lead": "Nostalgia pura: os chicletes Ploc e Ping Pong vão voltar!",
+   "about": [
+    "A empresa brasileira ASC Brands fechou acordo com a Mondelez pra assumir as duas marcas e prevê o relançamento no primeiro semestre de 2027.",
+    "A ideia é manter os logos originais e trazer de volta as figurinhas colecionáveis que todo mundo juntava.",
+    "Os chicletes tinham saído das prateleiras em 2015. O Ping Pong foi lançado em 1945 e o Ploc em 1968 — duas gerações de bolhas e figurinhas."
+   ],
+   "high": [
+    "Relançamento no 1º semestre de 2027",
+    "Logos originais",
+    "Figurinhas colecionáveis de volta"
+   ],
+   "specs": [
+    {
+     "label": "Marcas",
+     "value": "Ploc (1968) e Ping Pong (1945)"
+    },
+    {
+     "label": "Quem assume",
+     "value": "ASC Brands, acordo com a Mondelez"
+    },
+    {
+     "label": "Quando",
+     "value": "Primeiro semestre de 2027"
+    }
+   ],
+   "sources": [
+    "ASC Brands / Mondelez"
    ],
    "images": []
   }
