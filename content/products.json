@@ -6874,7 +6874,7 @@
    "id": "growth-whey-speculoos",
    "order": -26,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Growth Whey Gourmet sabor Speculoos — edição limitada de Natal",
    "short": "Whey Speculoos",
    "title": "Growth lança Whey Gourmet Speculoos em edição limitada de Natal",
@@ -7454,6 +7454,72 @@
    ],
    "sources": [
     "ASC Brands / Mondelez"
+   ],
+   "images": []
+  },
+  {
+   "id": "buzz-lightyear-rosa-valentines",
+   "order": -34,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Buzz Lightyear rosa aparece para o Valentine’s Day",
+   "short": "Buzz rosa",
+   "title": "Buzz Lightyear ganha traje rosa e vermelho em edição de Valentine’s Day",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "24 de dezembro de 2026",
+   "newsDate": "24 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Coming soon (Reino Unido)",
+   "stat": "Edição Valentine’s Day",
+   "img": "assets/buzz-lightyear-rosa-45.jpg",
+   "alt": "Buzz Lightyear rosa",
+   "thumbAlt": "Buzz rosa",
+   "caption": "Traje rosa e vermelho, com Jessie numa asa e XO na outra.",
+   "price": null,
+   "priceNote": "Coming soon na Disney Store UK, sem preço nem data.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/buzz-lightyear-rosa-valentines",
+   "excerpt": "A Disney preparou um Buzz Lightyear de traje rosa e vermelho para o Valentine’s Day, listado como coming soon na Disney Store do Reino Unido.",
+   "lead": "Ao infinito e além... de rosa! O Buzz Lightyear ganhou uma edição de Valentine’s Day.",
+   "about": [
+    "O traje clássico verde e roxo deu lugar ao rosa e vermelho. Numa asa está escrito Jessie e na outra, XO — o casal mais fofo de Toy Story em clima de Dia dos Namorados gringo.",
+    "Ele apareceu na Disney Store do Reino Unido como coming soon, ainda sem preço nem data de lançamento.",
+    "Pro Brasil, nada confirmado por enquanto. A gente torce pra chegar aqui."
+   ],
+   "high": [
+    "Traje rosa e vermelho",
+    "Jessie numa asa, XO na outra",
+    "Sem preço nem data ainda"
+   ],
+   "specs": [
+    {
+     "label": "Edição",
+     "value": "Valentine’s Day, Disney"
+    },
+    {
+     "label": "Onde",
+     "value": "Disney Store Reino Unido, coming soon"
+    },
+    {
+     "label": "Brasil",
+     "value": "Não confirmado"
+    }
+   ],
+   "sources": [
+    "Disney Store UK"
    ],
    "images": []
   }
