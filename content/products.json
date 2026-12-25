@@ -6946,7 +6946,7 @@
    "id": "mcdonalds-pokemon",
    "order": -27,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "McDonald’s traz coleção de Pokémon para o Brasil em janeiro",
    "short": "McDonald’s Pokémon",
    "title": "McLanche Feliz de Pokémon chega ao Brasil em janeiro com 15 caixinhas",
@@ -7522,6 +7522,78 @@
     "Disney Store UK"
    ],
    "images": []
+  },
+  {
+   "id": "kinder-joy-harry-potter-quadribol",
+   "order": -35,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Kinder Joy Harry Potter Quadribol Funko",
+   "short": "Kinder Joy HP Quadribol",
+   "title": "Kinder Joy Harry Potter Quadribol tem 13 miniaturas Funko, com Harry dourado raro",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis",
+    "achadinhos"
+   ],
+   "date": "25 de dezembro de 2026",
+   "newsDate": "25 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Coleção Quidditch Funko",
+   "stat": "13 miniaturas",
+   "img": "assets/kinder-joy-hp-quadribol-45.jpg",
+   "alt": "Kinder Joy Harry Potter Quadribol",
+   "thumbAlt": "Kinder Joy HP",
+   "caption": "Coleção Quidditch Kinder Joy × Funko POP!.",
+   "price": null,
+   "priceNote": "",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://s.shopee.com.br/7KzbANWzo6",
+   "instaLink": "https://www.instagram.com/p/DhYB8sYlPsG/",
+   "rowLink": "#produto/kinder-joy-harry-potter-quadribol",
+   "excerpt": "A coleção Quidditch do Kinder Joy × Funko POP! tem 13 miniaturas, incluindo o raro Harry dourado.",
+   "lead": "O Quadribol chegou ao Kinder Joy em versão Funko POP!.",
+   "about": [
+    "A coleção Quidditch foi lançada na Europa em 2024 e agora está chegando na Índia, com 13 miniaturas e acessórios temáticos.",
+    "O item mais cobiçado é o raro Harry dourado, que lá vale chance de viagem pra Londres.",
+    "No Brasil só vieram versões reduzidas, com 8 ou 9 itens. A coleção completa nunca chegou aqui."
+   ],
+   "high": [
+    "13 miniaturas Funko",
+    "Harry dourado raro",
+    "Acessórios de Quadribol"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Quidditch, Kinder Joy × Funko POP!"
+    },
+    {
+     "label": "Lançamento",
+     "value": "Europa 2024, agora na Índia"
+    },
+    {
+     "label": "Brasil",
+     "value": "Só versões reduzidas, 8 ou 9 itens"
+    }
+   ],
+   "sources": [
+    "Kinder Joy"
+   ],
+   "images": [
+    "assets/kinder-joy-hp-quadribol-2-45.jpg",
+    "assets/kinder-joy-hp-quadribol-3-45.jpg",
+    "assets/kinder-joy-hp-quadribol-4-45.jpg"
+   ],
+   "inAchadinhos": true
   }
  ]
 }
