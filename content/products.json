@@ -7022,7 +7022,7 @@
    "id": "mcdonalds-parcelado",
    "order": -28,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "McDonald’s anuncia pagamento parcelado em até 3x sem juros",
    "short": "McDonald’s parcelado",
    "title": "McDonald’s testa parcelamento em até 3x sem juros a partir de R$ 85",
@@ -7594,6 +7594,75 @@
     "assets/kinder-joy-hp-quadribol-4-45.jpg"
    ],
    "inAchadinhos": true
+  },
+  {
+   "id": "popeyes-dc-liga-da-justica",
+   "order": -36,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Popeyes DC Liga da Justiça Turquia",
+   "short": "Popeyes DC",
+   "title": "Popeyes da Turquia lança coleção DC Liga da Justiça no menu kids",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "25 de dezembro de 2026",
+   "newsDate": "25 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Dezembro 2026, Turquia",
+   "stat": "6 figuras",
+   "img": "assets/popeyes-dc-liga-justica-45.jpg",
+   "alt": "Popeyes DC Liga da Justiça",
+   "thumbAlt": "Popeyes DC",
+   "caption": "6 figuras DC no menu kids do Popeyes Turquia.",
+   "price": null,
+   "priceNote": "",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/popeyes-dc-liga-da-justica",
+   "excerpt": "O Popeyes da Turquia lançou a coleção DC Liga da Justiça no menu kids, com 6 figuras grandes de base colorida.",
+   "lead": "A Liga da Justiça invadiu o menu kids do Popeyes... na Turquia.",
+   "about": [
+    "São 6 figuras grandes com base colorida: Superman, Supergirl, Mulher-Maravilha, Aquaman, Lanterna Verde e Ciborgue. A coleção chegou em dezembro de 2026.",
+    "Ano passado já tinha rolado a coleção do Batman por lá, com Coringa, Arlequina, Mulher-Gato, Batgirl e Charada.",
+    "Pro Brasil, nada confirmado por enquanto. A gente torce pra chegar aqui."
+   ],
+   "high": [
+    "Superman, Supergirl e Mulher-Maravilha",
+    "Aquaman, Lanterna Verde e Ciborgue",
+    "Figuras grandes com base colorida"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "DC Liga da Justiça, menu kids"
+    },
+    {
+     "label": "Onde",
+     "value": "Popeyes Turquia, dezembro 2026"
+    },
+    {
+     "label": "Brasil",
+     "value": "Não confirmado"
+    }
+   ],
+   "sources": [
+    "Popeyes Turquia"
+   ],
+   "images": [
+    "assets/popeyes-dc-batman-2025-45.jpg"
+   ],
+   "inAchadinhos": false
   }
  ]
 }
