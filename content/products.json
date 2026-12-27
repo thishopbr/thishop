@@ -7794,6 +7794,294 @@
    ],
    "images": [],
    "inAchadinhos": false
+  },
+  {
+   "id": "climatizador-mondial-cl03",
+   "order": 21,
+   "name": "Climatizador Mondial Fresh Air CL-03 3L",
+   "short": "Mondial Fresh Air CL-03",
+   "title": "Climatizador Mondial Fresh Air CL-03 3L",
+   "cat": "Achadinhos",
+   "catLabel": "Achadinhos",
+   "catClass": "ach",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": null,
+   "launch": "Tanque 3 L",
+   "stat": "80 W",
+   "img": "assets/climatizador-mondial-cl03-45.jpg",
+   "alt": "Climatizador Mondial Fresh Air CL-03 3L",
+   "thumbAlt": "Mondial Fresh Air CL-03",
+   "video": null,
+   "poster": null,
+   "caption": "Climatizador Mondial Fresh Air CL-03, tanque 3 L.",
+   "price": "R$ 333,52 no Pix",
+   "priceNote": "Preço conferido em 27 de dezembro de 2026.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://meli.la/1yALqGF",
+   "instaLink": null,
+   "rowLink": "#produto/climatizador-mondial-cl03",
+   "excerpt": "Climatizador Mondial Fresh Air CL-03 3L, tanque de 3 L e potência de 80 W.",
+   "lead": "Climatizador Mondial Fresh Air CL-03 pra refrescar sem ar-condicionado.",
+   "about": [
+    "O Climatizador Mondial Fresh Air CL-03 3L tem tanque de 3 L e potência de 80 W. Confira a voltagem no anúncio antes de fechar."
+   ],
+   "high": [
+    "Tanque 3 L",
+    "80 W",
+    "Confira voltagem no anúncio"
+   ],
+   "specs": [
+    {
+     "label": "Tanque",
+     "value": "3 L"
+    },
+    {
+     "label": "Potência",
+     "value": "80 W"
+    },
+    {
+     "label": "Voltagem",
+     "value": "Confira voltagem no anúncio"
+    }
+   ],
+   "sources": [],
+   "cmpSub": "Tanque 3 L · 80 W · dez. de 2026",
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null,
+   "inNews": false,
+   "inHighlights": false,
+   "categories": [
+    "achadinhos"
+   ],
+   "inAchadinhos": true,
+   "images": []
+  },
+  {
+   "id": "climatizador-midea-acm52",
+   "order": 22,
+   "name": "Climatizador Midea ACM52 5L 280W",
+   "short": "Midea ACM52",
+   "title": "Climatizador Midea ACM52 5L 280W",
+   "cat": "Achadinhos",
+   "catLabel": "Achadinhos",
+   "catClass": "ach",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": null,
+   "launch": "Tanque 5 L",
+   "stat": "280 W",
+   "img": "assets/climatizador-midea-acm52-45.jpg",
+   "alt": "Climatizador Midea ACM52 5L 280W",
+   "thumbAlt": "Midea ACM52",
+   "video": null,
+   "poster": null,
+   "caption": "Climatizador Midea ACM52, tanque 5 L.",
+   "price": "R$ 492,92 no Pix",
+   "priceNote": "Preço conferido em 27 de dezembro de 2026.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://meli.la/1tMyDLN",
+   "instaLink": null,
+   "rowLink": "#produto/climatizador-midea-acm52",
+   "excerpt": "Climatizador Midea ACM52 5L 280W, tanque de 5 L e potência de 280 W.",
+   "lead": "Climatizador Midea ACM52 pra refrescar sem ar-condicionado.",
+   "about": [
+    "O Climatizador Midea ACM52 5L 280W tem tanque de 5 L e potência de 280 W. Confira a voltagem no anúncio antes de fechar."
+   ],
+   "high": [
+    "Tanque 5 L",
+    "280 W",
+    "220 V"
+   ],
+   "specs": [
+    {
+     "label": "Tanque",
+     "value": "5 L"
+    },
+    {
+     "label": "Potência",
+     "value": "280 W"
+    },
+    {
+     "label": "Voltagem",
+     "value": "220 V"
+    }
+   ],
+   "sources": [],
+   "cmpSub": "Tanque 5 L · 280 W · dez. de 2026",
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null,
+   "inNews": false,
+   "inHighlights": false,
+   "categories": [
+    "achadinhos"
+   ],
+   "inAchadinhos": true,
+   "images": []
+  },
+  {
+   "id": "climatizador-philco-pcl06a",
+   "order": 23,
+   "name": "Climatizador Philco PCL06A 6L 4 em 1",
+   "short": "Philco PCL06A",
+   "title": "Climatizador Philco PCL06A 6L 4 em 1",
+   "cat": "Achadinhos",
+   "catLabel": "Achadinhos",
+   "catClass": "ach",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": null,
+   "launch": "Tanque 6 L",
+   "stat": "80 W",
+   "img": "assets/climatizador-philco-pcl06a-45.jpg",
+   "alt": "Climatizador Philco PCL06A 6L 4 em 1",
+   "thumbAlt": "Philco PCL06A",
+   "video": null,
+   "poster": null,
+   "caption": "Climatizador Philco PCL06A, tanque 6 L.",
+   "price": "R$ 529,90",
+   "priceNote": "Preço conferido em 27 de dezembro de 2026.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://meli.la/175pDis",
+   "instaLink": null,
+   "rowLink": "#produto/climatizador-philco-pcl06a",
+   "excerpt": "Climatizador Philco PCL06A 6L 4 em 1, tanque de 6 L e potência de 80 W.",
+   "lead": "Climatizador Philco PCL06A pra refrescar sem ar-condicionado.",
+   "about": [
+    "O Climatizador Philco PCL06A 6L 4 em 1 tem tanque de 6 L e potência de 80 W. Confira a voltagem no anúncio antes de fechar."
+   ],
+   "high": [
+    "Tanque 6 L",
+    "80 W",
+    "220 V"
+   ],
+   "specs": [
+    {
+     "label": "Tanque",
+     "value": "6 L"
+    },
+    {
+     "label": "Potência",
+     "value": "80 W"
+    },
+    {
+     "label": "Voltagem",
+     "value": "220 V"
+    }
+   ],
+   "sources": [],
+   "cmpSub": "Tanque 6 L · 80 W · dez. de 2026",
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null,
+   "inNews": false,
+   "inHighlights": false,
+   "categories": [
+    "achadinhos"
+   ],
+   "inAchadinhos": true,
+   "images": []
+  },
+  {
+   "id": "climatizador-britania-bcl05a",
+   "order": 24,
+   "name": "Climatizador Britânia BCL05A 5L 4 em 1",
+   "short": "Britânia BCL05A",
+   "title": "Climatizador Britânia BCL05A 5L 4 em 1",
+   "cat": "Achadinhos",
+   "catLabel": "Achadinhos",
+   "catClass": "ach",
+   "newsCatClass": "bas",
+   "catKey": "achadinhos",
+   "newsCatKey": "achadinhos",
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": null,
+   "launch": "Tanque 5 L",
+   "stat": "80 W",
+   "img": "assets/climatizador-britania-bcl05a-45.jpg",
+   "alt": "Climatizador Britânia BCL05A 5L 4 em 1",
+   "thumbAlt": "Britânia BCL05A",
+   "video": null,
+   "poster": null,
+   "caption": "Climatizador Britânia BCL05A, tanque 5 L.",
+   "price": "R$ 608,39 no Pix",
+   "priceNote": "Preço conferido em 27 de dezembro de 2026.",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://meli.la/2jnazxr",
+   "instaLink": null,
+   "rowLink": "#produto/climatizador-britania-bcl05a",
+   "excerpt": "Climatizador Britânia BCL05A 5L 4 em 1, tanque de 5 L e potência de 80 W.",
+   "lead": "Climatizador Britânia BCL05A pra refrescar sem ar-condicionado.",
+   "about": [
+    "O Climatizador Britânia BCL05A 5L 4 em 1 tem tanque de 5 L e potência de 80 W. Confira a voltagem no anúncio antes de fechar."
+   ],
+   "high": [
+    "Tanque 5 L",
+    "80 W",
+    "110 V"
+   ],
+   "specs": [
+    {
+     "label": "Tanque",
+     "value": "5 L"
+    },
+    {
+     "label": "Potência",
+     "value": "80 W"
+    },
+    {
+     "label": "Voltagem",
+     "value": "110 V"
+    }
+   ],
+   "sources": [],
+   "cmpSub": "Tanque 5 L · 80 W · dez. de 2026",
+   "stickyText": null,
+   "trustList": null,
+   "disclaimerNote": null,
+   "howTitleText": null,
+   "howHtml": null,
+   "howNoteText": null,
+   "noBuyHeadline": null,
+   "inNews": false,
+   "inHighlights": false,
+   "categories": [
+    "achadinhos"
+   ],
+   "inAchadinhos": true,
+   "images": []
   }
  ]
 }
