@@ -7169,7 +7169,7 @@
    "id": "starbucks-bearista-ovelha-2027",
    "order": -30,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Starbucks lança Bearista de ovelha para 2027",
    "short": "Bearista ovelha 2027",
    "title": "Bearista de ovelha da Starbucks chega ao Japão para o Ano Novo Lunar de 2027",
@@ -7729,6 +7729,71 @@
    ],
    "images": [],
    "inAchadinhos": true
+  },
+  {
+   "id": "kopenhagen-lingua-de-gato-lajotinha-beber",
+   "order": -38,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Kopenhagen Língua de Gato e Lajotinha pronto pra beber",
+   "short": "Kopenhagen pronto pra beber",
+   "title": "Kopenhagen lança Língua de Gato e Lajotinha pronto pra beber de 260ml",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lan",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "260ml, pronto pra beber",
+   "stat": "2 sabores",
+   "img": "assets/kopenhagen-lingua-de-gato-lajotinha-45.jpg",
+   "alt": "Kopenhagen Língua de Gato e Lajotinha",
+   "thumbAlt": "Kopenhagen beber",
+   "caption": "Bebidas 260ml Língua de Gato e Lajotinha.",
+   "price": null,
+   "priceNote": "",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/kopenhagen-lingua-de-gato-lajotinha-beber",
+   "excerpt": "A Kopenhagen transformou Língua de Gato e Lajotinha em bebidas prontas pra beber de 260ml.",
+   "lead": "Os chocolates mais famosos da Kopenhagen viraram bebida.",
+   "about": [
+    "São bebidas prontas pra beber de 260ml nos sabores Língua de Gato e Lajotinha, inspiradas nos chocolates da marca.",
+    "A novidade foi anunciada em 21 de maio, mas só agora começou a aparecer pra comprar."
+   ],
+   "high": [
+    "Língua de Gato 260ml",
+    "Lajotinha 260ml",
+    "Pronto pra beber"
+   ],
+   "specs": [
+    {
+     "label": "Sabores",
+     "value": "Língua de Gato e Lajotinha"
+    },
+    {
+     "label": "Tamanho",
+     "value": "260ml"
+    },
+    {
+     "label": "Anúncio",
+     "value": "21 de maio, aparecendo agora"
+    }
+   ],
+   "sources": [
+    "Kopenhagen"
+   ],
+   "images": [],
+   "inAchadinhos": false
   }
  ]
 }
