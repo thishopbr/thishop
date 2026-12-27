@@ -7087,7 +7087,7 @@
    "id": "fini-trio-azedinho",
    "order": -29,
    "inNews": true,
-   "inHighlights": false,
+   "inHighlights": true,
    "name": "Fini lança trio azedinho com novos Tubes de morango com tangerina e abacaxi com coco",
    "short": "Fini trio azedinho",
    "title": "Fini lança Tubes Azedinhos de morango com tangerina e abacaxi com coco",
@@ -7663,6 +7663,72 @@
     "assets/popeyes-dc-batman-2025-45.jpg"
    ],
    "inAchadinhos": false
+  },
+  {
+   "id": "guimaraes-pe-de-moca",
+   "order": -37,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Guimarães Pé de Moça com Leite Moça",
+   "short": "Pé de Moça Guimarães",
+   "title": "Guimarães amplia linha Pé de Moça com Leite Moça, Nesquik e Chocolate",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lan",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "achadinhos"
+   ],
+   "date": "27 de dezembro de 2026",
+   "newsDate": "27 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Linha ampliada",
+   "stat": "3 sabores",
+   "img": "assets/guimaraes-pe-de-moca-45.jpg",
+   "alt": "Guimarães Pé de Moça",
+   "thumbAlt": "Pé de Moça",
+   "caption": "Pé de Moça Guimarães com Leite Moça Nestlé.",
+   "price": null,
+   "priceNote": "",
+   "noBuy": false,
+   "isPromo": false,
+   "buyLabel": "Comprar",
+   "buyLink": "https://s.shopee.com.br/5VY0DziTWB",
+   "instaLink": null,
+   "rowLink": "#produto/guimaraes-pe-de-moca",
+   "excerpt": "A Guimarães ampliou a linha Pé de Moça feita com Leite Moça Nestlé, com Original, morango com Nesquik e Chocolate.",
+   "lead": "Pé de moça com Leite Moça de verdade, e agora em três sabores.",
+   "about": [
+    "A Guimarães ampliou a linha Pé de Moça, feita com Leite Moça Nestlé.",
+    "O Original vem com 500g, 20 unidades de 25g. O de morango, feito com Nesquik, e o de Chocolate vêm com 440g, 20 unidades de 22g."
+   ],
+   "high": [
+    "Original 500g",
+    "Morango com Nesquik 440g",
+    "Chocolate 440g"
+   ],
+   "specs": [
+    {
+     "label": "Original",
+     "value": "500g, 20 un. de 25g"
+    },
+    {
+     "label": "Morango Nesquik",
+     "value": "440g, 20 un. de 22g"
+    },
+    {
+     "label": "Chocolate",
+     "value": "440g, 20 un. de 22g"
+    }
+   ],
+   "sources": [
+    "Guimarães"
+   ],
+   "images": [],
+   "inAchadinhos": true
   }
  ]
 }
