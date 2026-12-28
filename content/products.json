@@ -8082,6 +8082,84 @@
    ],
    "inAchadinhos": true,
    "images": []
+  },
+  {
+   "id": "shell-marvel-racers",
+   "order": -39,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Carrinhos Marvel Racers da Shell",
+   "short": "Shell Marvel Racers",
+   "title": "Postos Shell lançam carrinhos colecionáveis da Marvel com controle pelo celular",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "28 de dezembro de 2026",
+   "newsDate": "28 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Portugal, até 31 de dezembro",
+   "stat": "Instagram",
+   "img": "assets/shell-marvel-racers-45.jpg",
+   "alt": "Carrinhos Marvel Racers da Shell em um posto",
+   "thumbAlt": "Carrinhos Marvel Racers da Shell",
+   "caption": "Os carrinhos Marvel Racers da Shell.",
+   "price": null,
+   "priceNote": "Em Portugal: 10 euros + 4 selos por carrinho. Brasil não confirmado.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dhd5bSjj9hD/",
+   "rowLink": "#produto/shell-marvel-racers",
+   "excerpt": "Sete heróis Marvel viraram carrinhos de controle remoto nos postos Shell de Portugal.",
+   "lead": "Os heróis da Marvel chegaram aos postos Shell em forma de carrinhos colecionáveis!",
+   "about": [
+    "A coleção Marvel Racers, dos postos Shell de Portugal e outros países, tem 7 carrinhos: Thor, Homem de Ferro, Capitão América, Homem-Aranha, Hulk, Pantera Negra e Doutor Destino.",
+    "O controle é pelo celular, no aplicativo Shell Racing, via Bluetooth. Em Portugal, cada carrinho sai por 10 euros + 4 selos de abastecimento, e a bateria do controle é vendida separada.",
+    "A campanha vai até 31 de dezembro. Para o Brasil, ainda não há confirmação — torcendo pra chegar aqui!"
+   ],
+   "high": [
+    "7 carrinhos: Thor, Homem de Ferro, Capitão América, Homem-Aranha, Hulk, Pantera Negra e Doutor Destino",
+    "Controle pelo celular no app Shell Racing",
+    "Portugal: 10 euros + 4 selos por carrinho",
+    "Campanha até 31 de dezembro",
+    "Brasil ainda não confirmado"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Marvel Racers"
+    },
+    {
+     "label": "Onde",
+     "value": "Postos Shell de Portugal e outros países"
+    },
+    {
+     "label": "Controle",
+     "value": "Celular, app Shell Racing, Bluetooth"
+    },
+    {
+     "label": "Preço em Portugal",
+     "value": "10 euros + 4 selos por carrinho"
+    },
+    {
+     "label": "Brasil",
+     "value": "Não confirmado"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/shell-marvel-racers-2-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null
   }
  ]
 }
