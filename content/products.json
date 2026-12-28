@@ -8160,6 +8160,80 @@
    ],
    "inAchadinhos": false,
    "cmpSub": null
+  },
+  {
+   "id": "mcdonalds-happy-doggy",
+   "order": -40,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McDonald’s Happy Doggy pra cachorro",
+   "short": "McDonald’s Happy Doggy",
+   "title": "McDonald’s vai lançar uma coleção pra cachorro no Brasil",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "28 de dezembro de 2026",
+   "newsDate": "28 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Brasil: primeira semana de janeiro",
+   "stat": "Novidade",
+   "img": "assets/mcdonalds-happy-doggy-45.jpg",
+   "alt": "Brinquedos Happy Doggy do McDonald’s pra cachorro",
+   "thumbAlt": "McDonald’s Happy Doggy",
+   "caption": "A coleção Happy Doggy do McDonald’s.",
+   "price": null,
+   "priceNote": "Preço no Brasil ainda não divulgado.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/mcdonalds-happy-doggy",
+   "excerpt": "Brinquedos pra cachorro inspirados no cardápio do McDonald’s devem chegar ao Brasil em janeiro.",
+   "lead": "Agora o McLanche é pro cachorro! O McDonald’s vai lançar no Brasil a coleção Happy Doggy.",
+   "about": [
+    "A Happy Doggy é uma coleção de brinquedos pra cachorro lançada há um ano lá fora. No McDonald’s da França, eram quatro modelos: Fly’Bun, um disco voador em formato de pão; Sundae’Ball, bola de sundae; Chauss’Pom, pantufa de tortinha; e Fun’Fries, caixinha de McFritas.",
+    "Lá fora, cada brinquedo saía por 3,50 euros na compra de um combo grande, exclusivo pelo app.",
+    "No Brasil, a coleção deve chegar na primeira semana de janeiro, junto com a coleção do Pokémon — mas em ofertas diferentes. O preço por aqui ainda não foi divulgado."
+   ],
+   "high": [
+    "4 brinquedos pra cachorro: Fly’Bun, Sundae’Ball, Chauss’Pom e Fun’Fries",
+    "Lançada há um ano no McDonald’s da França",
+    "Brasil: primeira semana de janeiro, junto com Pokémon, em ofertas diferentes",
+    "Preço no Brasil ainda não divulgado"
+   ],
+   "specs": [
+    {
+     "label": "Coleção",
+     "value": "Happy Doggy"
+    },
+    {
+     "label": "Modelos",
+     "value": "Fly’Bun, Sundae’Ball, Chauss’Pom e Fun’Fries"
+    },
+    {
+     "label": "Brasil",
+     "value": "Primeira semana de janeiro"
+    },
+    {
+     "label": "Preço no Brasil",
+     "value": "Ainda não divulgado"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/mcdonalds-happy-doggy-2-45.jpg",
+    "assets/mcdonalds-happy-doggy-3-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null
   }
  ]
 }
