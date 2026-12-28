@@ -8233,7 +8233,18 @@
     "assets/mcdonalds-happy-doggy-3-45.jpg"
    ],
    "inAchadinhos": false,
-   "cmpSub": null
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>A coleção deve chegar ao Brasil na <b>primeira semana de janeiro</b>, junto com a coleção do Pokémon, em ofertas diferentes.</p><p>O <b>preço no Brasil ainda não foi divulgado</b>.</p>",
+   "howNoteText": "Preço ainda não divulgado.",
+   "trustList": [
+    "4 brinquedos pra cachorro",
+    "Brasil: primeira semana de janeiro",
+    "Preço ainda não divulgado"
+   ],
+   "disclaimerNote": "Preço no Brasil ainda não divulgado.",
+   "noBuyHeadline": "Chega ao Brasil na primeira semana de janeiro",
+   "stickyText": "Brasil: primeira semana de janeiro"
   }
  ]
 }
