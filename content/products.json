@@ -8330,6 +8330,90 @@
    "disclaimerNote": "Preço ainda não divulgado.",
    "noBuyHeadline": "Lançado em 28 de dezembro de 2026",
    "stickyText": "Lançado em 28 de dezembro de 2026"
+  },
+  {
+   "id": "icee-brasil",
+   "order": -42,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "ICEE chegando ao Brasil",
+   "short": "ICEE no Brasil",
+   "title": "ICEE, a famosa raspadinha dos cinemas americanos, vai chegar ao Brasil",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lanc",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "29 de dezembro de 2026",
+   "newsDate": "29 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Chegando ao Brasil",
+   "stat": "Novidade",
+   "img": "assets/icee-brasil-45.jpg",
+   "alt": "ICEE Blue Raspberry",
+   "thumbAlt": "ICEE no Brasil",
+   "caption": "A ICEE chegando ao Brasil.",
+   "price": null,
+   "priceNote": "Preço, onde vender e data ainda não divulgados.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/icee-brasil",
+   "excerpt": "A bebida congelada dos cinemas americanos anunciou chegada ao Brasil, começando pelo sabor Blue.",
+   "lead": "A ICEE, famosa raspadinha gaseificada dos cinemas americanos, vai chegar ao Brasil!",
+   "about": [
+    "O primeiro sabor por aqui será o Blue ICEE, de framboesa azul — o mais vendido nos Estados Unidos.",
+    "O Instagram oficial é @icee.brasil, com escritório em Alphaville, em Barueri (SP).",
+    "Ainda não divulgaram onde vai vender, o preço nem a data de início das vendas. Assim que sair, a gente atualiza aqui."
+   ],
+   "high": [
+    "Primeiro sabor: Blue ICEE, framboesa azul",
+    "O mais vendido nos Estados Unidos",
+    "@icee.brasil",
+    "Onde vender, preço e data ainda não divulgados"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "ICEE Blue Raspberry"
+    },
+    {
+     "label": "Sabor",
+     "value": "Framboesa azul"
+    },
+    {
+     "label": "Onde vender",
+     "value": "Ainda não divulgado"
+    },
+    {
+     "label": "Preço e data",
+     "value": "Ainda não divulgados"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/icee-brasil-2-45.jpg",
+    "assets/icee-brasil-3-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>A ICEE anunciou a chegada ao Brasil, começando pelo sabor <b>Blue</b>.</p><p><b>Onde vender, preço e data ainda não foram divulgados.</b></p>",
+   "howNoteText": "Ainda não divulgado.",
+   "trustList": [
+    "Sabor Blue",
+    "@icee.brasil",
+    "Preço e data não divulgados"
+   ],
+   "disclaimerNote": "Preço e data ainda não divulgados.",
+   "noBuyHeadline": "Chegando ao Brasil",
+   "stickyText": "Chegando ao Brasil"
   }
  ]
 }
