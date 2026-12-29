@@ -8245,6 +8245,91 @@
    "disclaimerNote": "Preço no Brasil ainda não divulgado.",
    "noBuyHeadline": "Chega ao Brasil na primeira semana de janeiro",
    "stickyText": "Brasil: primeira semana de janeiro"
+  },
+  {
+   "id": "cacau-show-copo-snoopy",
+   "order": -41,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Copo Surpresa Snoopy Cacau Show",
+   "short": "Copo Surpresa Snoopy",
+   "title": "Cacau Show lança Copo Surpresa do Snoopy com chaveiro de pelúcia",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "28 de dezembro de 2026",
+   "newsDate": "28 dez 2026",
+   "postLabel": "Lançamento",
+   "launch": "Lançado em 28 de dezembro de 2026",
+   "stat": "Novidade",
+   "img": "assets/cacau-show-copo-snoopy-45.jpg",
+   "alt": "Copo Surpresa do Snoopy da Cacau Show",
+   "thumbAlt": "Copo Surpresa Snoopy",
+   "caption": "O Copo Surpresa do Snoopy da Cacau Show.",
+   "price": null,
+   "priceNote": "Preço ainda não divulgado nos posts oficiais.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/cacau-show-copo-snoopy",
+   "excerpt": "Copo com pipoca gourmet de chocolate e chaveiro de pelúcia surpresa da turma do Snoopy.",
+   "lead": "A Cacau Show lançou hoje o Copo Surpresa do Snoopy!",
+   "about": [
+    "O copo vem com pipoca gourmet de chocolate e, embaixo, um chaveiro de pelúcia surpresa da turma do Snoopy.",
+    "São 12 chaveiros colecionáveis, sendo 1 raro. Qual será que vem no seu?",
+    "O preço ainda não foi divulgado nos posts oficiais. Assim que sair, a gente atualiza aqui."
+   ],
+   "high": [
+    "Copo com pipoca gourmet de chocolate",
+    "Chaveiro de pelúcia surpresa embaixo",
+    "12 chaveiros colecionáveis, 1 raro",
+    "Preço ainda não divulgado"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Copo Surpresa Snoopy"
+    },
+    {
+     "label": "Lançamento",
+     "value": "28 de dezembro de 2026"
+    },
+    {
+     "label": "Chaveiros",
+     "value": "12 colecionáveis, 1 raro"
+    },
+    {
+     "label": "Preço",
+     "value": "Ainda não divulgado"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/cacau-show-copo-snoopy-2-45.jpg",
+    "assets/cacau-show-copo-snoopy-3-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>Lançado em <b>28 de dezembro de 2026</b> pela Cacau Show.</p><p>O <b>preço ainda não foi divulgado</b> nos posts oficiais.</p>",
+   "howNoteText": "Preço ainda não divulgado.",
+   "trustList": [
+    "Pipoca gourmet de chocolate",
+    "12 chaveiros, 1 raro",
+    "Preço não divulgado"
+   ],
+   "disclaimerNote": "Preço ainda não divulgado.",
+   "noBuyHeadline": "Lançado em 28 de dezembro de 2026",
+   "stickyText": "Lançado em 28 de dezembro de 2026"
   }
  ]
 }
