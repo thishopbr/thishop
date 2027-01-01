@@ -8414,6 +8414,90 @@
    "disclaimerNote": "Preço e data ainda não divulgados.",
    "noBuyHeadline": "Chegando ao Brasil",
    "stickyText": "Chegando ao Brasil"
+  },
+  {
+   "id": "copos-sonic-4",
+   "order": -43,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Copos colecionáveis Sonic 4",
+   "short": "Copos Sonic 4",
+   "title": "Vazaram os copos de Sonic 4 com Sonic, Shadow e Amy",
+   "cat": "Colecionáveis",
+   "catLabel": "Colecionáveis",
+   "catClass": "col",
+   "newsCatClass": "lanc",
+   "catKey": "colecionaveis",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos",
+    "colecionaveis"
+   ],
+   "date": "1 de janeiro de 2027",
+   "newsDate": "1 jan 2027",
+   "postLabel": "Lançamento",
+   "launch": "Filme: 18 de março de 2027",
+   "stat": "Vazamento",
+   "img": "assets/copos-sonic-4-45.jpg",
+   "alt": "Copos de Sonic 4: Amy, Sonic e Shadow",
+   "thumbAlt": "Copos Sonic 4",
+   "caption": "Os copos de Sonic 4 vazados.",
+   "price": null,
+   "priceNote": "Sem anúncio oficial, preço nem confirmação pro Brasil.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/Dhp9mERSAj2/",
+   "rowLink": "#produto/copos-sonic-4",
+   "excerpt": "Três copos colecionáveis de Sonic 4 vazaram: Sonic, Shadow e Amy Rose.",
+   "lead": "Vazaram os copos colecionáveis de Sonic 4!",
+   "about": [
+    "São três modelos: Sonic, Shadow e Amy Rose. O vazamento apareceu em 31 de dezembro num grupo de fãs.",
+    "Ainda não tem anúncio oficial de cinema, preço nem confirmação pro Brasil.",
+    "O filme Sonic 4 estreia em 18 de março de 2027 por aqui, então os copos devem aparecer perto disso."
+   ],
+   "high": [
+    "3 modelos: Sonic, Shadow e Amy Rose",
+    "Vazamento, sem anúncio oficial",
+    "Brasil ainda não confirmado",
+    "Filme estreia 18 de março de 2027"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Copos colecionáveis Sonic 4"
+    },
+    {
+     "label": "Modelos",
+     "value": "Sonic, Shadow e Amy Rose"
+    },
+    {
+     "label": "Status",
+     "value": "Vazamento, sem anúncio oficial"
+    },
+    {
+     "label": "Filme",
+     "value": "18 de março de 2027 no Brasil"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/copos-sonic-4-2-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>Por enquanto é <b>vazamento</b>: sem anúncio oficial de cinema, preço nem confirmação pro Brasil.</p><p>O filme estreia em <b>18 de março de 2027</b>.</p>",
+   "howNoteText": "Sem confirmação pro Brasil.",
+   "trustList": [
+    "3 modelos",
+    "Vazamento",
+    "Filme em março de 2027"
+   ],
+   "disclaimerNote": "Vazamento, sem anúncio oficial.",
+   "noBuyHeadline": "Vazamento, sem anúncio oficial",
+   "stickyText": "Filme: 18 de março de 2027"
   }
  ]
 }
