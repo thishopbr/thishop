@@ -1504,7 +1504,7 @@
             if (ppVideoWrap) ppVideoWrap.hidden = true;
             if (ppVideo) { try { ppVideo.pause(); } catch(e){} }
           }
-          document.getElementById('ppCaption').textContent = p.caption;var galSec=document.getElementById('ppGallerySection');if(!galSec){galSec=document.createElement('div');galSec.className='pp-section';galSec.id='ppGallerySection';galSec.innerHTML='<h2>Mais fotos</h2><div class="pp-gallery" id="ppGallery"></div>';var ab=document.getElementById('ppAbout');ab.parentNode.parentNode.insertBefore(galSec,ab.parentNode);}var gal=document.getElementById('ppGallery');if(p.images&&p.images.length){gal.innerHTML=p.images.map(function(im){return '<figure><img src="'+im.src+'" alt="'+im.alt+'" loading="lazy"><figcaption>'+im.cap+'</figcaption></figure>';}).join('');galSec.hidden=false;}else{gal.innerHTML='';galSec.hidden=true;}
+          document.getElementById('ppCaption').textContent = p.caption;var galSec=document.getElementById('ppGallerySection');if(!galSec){galSec=document.createElement('div');galSec.className='pp-section';galSec.id='ppGallerySection';galSec.innerHTML='<h2>Mais fotos</h2><div class="pp-gallery" id="ppGallery"></div>';var ab=document.getElementById('ppAbout');ab.parentNode.parentNode.insertBefore(galSec,ab.parentNode);}var gal=document.getElementById('ppGallery');if(p.images&&p.images.length){gal.innerHTML=p.images.map(function(im){return '<figure><img src="/'+im.src.replace(/^\//,'')+'" alt="'+im.alt+'" loading="lazy"><figcaption>'+im.cap+'</figcaption></figure>';}).join('');galSec.hidden=false;}else{gal.innerHTML='';galSec.hidden=true;}
           
           
           document.getElementById('ppTitle').textContent = p.name;
