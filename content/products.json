@@ -5857,7 +5857,11 @@
     }
    ],
    "images": [
-    "assets/cia-beauty-bt21-fragrance-2-45.jpg"
+    {
+     "src": "assets/cia-beauty-bt21-fragrance-2-45.jpg",
+     "alt": "Cia Beauty × BT21: coleção de perfumes com cristais Swarovski",
+     "cap": ""
+    }
    ]
   },
   {
@@ -7589,9 +7593,21 @@
     "Kinder Joy"
    ],
    "images": [
-    "assets/kinder-joy-hp-quadribol-2-45.jpg",
-    "assets/kinder-joy-hp-quadribol-3-45.jpg",
-    "assets/kinder-joy-hp-quadribol-4-45.jpg"
+    {
+     "src": "assets/kinder-joy-hp-quadribol-2-45.jpg",
+     "alt": "Kinder Joy Harry Potter Quadribol Funko",
+     "cap": ""
+    },
+    {
+     "src": "assets/kinder-joy-hp-quadribol-3-45.jpg",
+     "alt": "Kinder Joy Harry Potter Quadribol Funko",
+     "cap": ""
+    },
+    {
+     "src": "assets/kinder-joy-hp-quadribol-4-45.jpg",
+     "alt": "Kinder Joy Harry Potter Quadribol Funko",
+     "cap": ""
+    }
    ],
    "inAchadinhos": true
   },
@@ -7660,7 +7676,11 @@
     "Popeyes Turquia"
    ],
    "images": [
-    "assets/popeyes-dc-batman-2025-45.jpg"
+    {
+     "src": "assets/popeyes-dc-batman-2025-45.jpg",
+     "alt": "Popeyes DC Liga da Justiça Turquia",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false
   },
@@ -8156,7 +8176,11 @@
    ],
    "sources": [],
    "images": [
-    "assets/shell-marvel-racers-2-45.jpg"
+    {
+     "src": "assets/shell-marvel-racers-2-45.jpg",
+     "alt": "Carrinhos Marvel Racers da Shell",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null
@@ -8229,8 +8253,16 @@
    ],
    "sources": [],
    "images": [
-    "assets/mcdonalds-happy-doggy-2-45.jpg",
-    "assets/mcdonalds-happy-doggy-3-45.jpg"
+    {
+     "src": "assets/mcdonalds-happy-doggy-2-45.jpg",
+     "alt": "McDonald’s Happy Doggy pra cachorro",
+     "cap": ""
+    },
+    {
+     "src": "assets/mcdonalds-happy-doggy-3-45.jpg",
+     "alt": "McDonald’s Happy Doggy pra cachorro",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null,
@@ -8314,8 +8346,16 @@
    ],
    "sources": [],
    "images": [
-    "assets/cacau-show-copo-snoopy-2-45.jpg",
-    "assets/cacau-show-copo-snoopy-3-45.jpg"
+    {
+     "src": "assets/cacau-show-copo-snoopy-2-45.jpg",
+     "alt": "Copo Surpresa Snoopy Cacau Show",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-show-copo-snoopy-3-45.jpg",
+     "alt": "Copo Surpresa Snoopy Cacau Show",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null,
@@ -8398,8 +8438,16 @@
    ],
    "sources": [],
    "images": [
-    "assets/icee-brasil-2-45.jpg",
-    "assets/icee-brasil-3-45.jpg"
+    {
+     "src": "assets/icee-brasil-2-45.jpg",
+     "alt": "ICEE chegando ao Brasil",
+     "cap": ""
+    },
+    {
+     "src": "assets/icee-brasil-3-45.jpg",
+     "alt": "ICEE chegando ao Brasil",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null,
@@ -8483,7 +8531,11 @@
    ],
    "sources": [],
    "images": [
-    "assets/copos-sonic-4-2-45.jpg"
+    {
+     "src": "assets/copos-sonic-4-2-45.jpg",
+     "alt": "Copos colecionáveis Sonic 4",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null,
@@ -8566,18 +8618,66 @@
    ],
    "sources": [],
    "images": [
-    "assets/cacau-pascoa-2027-ovos-2-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-3-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-4-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-5-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-6-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-7-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-8-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-9-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-10-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-11-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-12-45.jpg",
-    "assets/cacau-pascoa-2027-ovos-13-45.jpg"
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-2-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-3-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-4-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-5-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-6-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-7-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-8-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-9-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-10-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-11-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-12-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    },
+    {
+     "src": "assets/cacau-pascoa-2027-ovos-13-45.jpg",
+     "alt": "Páscoa 2027 Cacau Show: ovos",
+     "cap": ""
+    }
    ],
    "inAchadinhos": false,
    "cmpSub": null,
