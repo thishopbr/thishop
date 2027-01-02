@@ -8692,6 +8692,93 @@
    "disclaimerNote": "Vazamento, valores podem mudar.",
    "noBuyHeadline": "Vazamento, data não divulgada",
    "stickyText": "Páscoa 2027"
+  },
+  {
+   "id": "mcflurry-trento-bites-maracuja",
+   "order": -45,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "McFlurry Trento Bites Mousse de Maracujá",
+   "short": "McFlurry Trento Maracujá",
+   "title": "McDonald’s lança McFlurry Trento Bites sabor mousse de maracujá",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lan",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "2 de janeiro de 2027",
+   "newsDate": "2 jan 2027",
+   "postLabel": "Lançamento",
+   "launch": "5 de janeiro de 2027",
+   "stat": "Lançamento",
+   "img": "assets/mcflurry-trento-maracuja-45.jpg",
+   "alt": "McFlurry Trento Bites Mousse de Maracujá",
+   "thumbAlt": "McFlurry Trento Maracujá",
+   "caption": "McFlurry Trento Bites Mousse de Maracujá.",
+   "price": null,
+   "priceNote": "R$ 16,90 de referência, pode variar.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": null,
+   "rowLink": "#produto/mcflurry-trento-bites-maracuja",
+   "excerpt": "Linha de verão de maracujá chega 5 de janeiro ao McDonald’s.",
+   "lead": "O McDonald’s vai lançar o McFlurry Trento Bites sabor mousse de maracujá!",
+   "about": [
+    "A linha de verão de maracujá chega em 5 de janeiro de 2027 em todos os restaurantes e canais, com campanha até 28 de fevereiro.",
+    "Além do McFlurry, tem McColosso Maracujá e McShake Maracujá.",
+    "Preços de referência: McFlurry R$ 16,90, McColosso R$ 6,90 e McShake R$ 18,90. Podem variar por restaurante."
+   ],
+   "high": [
+    "Chega 5 de janeiro de 2027",
+    "Campanha até 28 de fevereiro",
+    "McFlurry R$ 16,90 de referência",
+    "Também McColosso e McShake maracujá"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "McFlurry Trento Bites Mousse de Maracujá"
+    },
+    {
+     "label": "Lançamento",
+     "value": "5 de janeiro de 2027"
+    },
+    {
+     "label": "Campanha",
+     "value": "Até 28 de fevereiro"
+    },
+    {
+     "label": "Preço",
+     "value": "R$ 16,90 de referência"
+    }
+   ],
+   "sources": [],
+   "images": [
+    {
+     "src": "assets/mcflurry-trento-maracuja-2-45.jpg",
+     "alt": "McFlurry Trento Bites Mousse de Maracujá",
+     "cap": ""
+    }
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>A partir de <b>5 de janeiro de 2027</b> nos restaurantes e canais do McDonald’s.</p><p>Preço de referência <b>R$ 16,90</b>, pode variar.</p>",
+   "howNoteText": "Chega 5 de janeiro.",
+   "trustList": [
+    "5 de janeiro",
+    "Até 28 de fevereiro",
+    "R$ 16,90 referência"
+   ],
+   "disclaimerNote": "Preço de referência, pode variar.",
+   "noBuyHeadline": "Chega 5 de janeiro",
+   "stickyText": "5 de janeiro de 2027"
   }
  ]
 }
