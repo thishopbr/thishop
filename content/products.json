@@ -8498,6 +8498,100 @@
    "disclaimerNote": "Vazamento, sem anúncio oficial.",
    "noBuyHeadline": "Vazamento, sem anúncio oficial",
    "stickyText": "Filme: 18 de março de 2027"
+  },
+  {
+   "id": "cacau-show-pascoa-2027-ovos",
+   "order": -44,
+   "inNews": true,
+   "inHighlights": false,
+   "name": "Páscoa 2027 Cacau Show: ovos",
+   "short": "Páscoa 2027 Cacau Show",
+   "title": "Vazaram os ovos de Páscoa 2027 da Cacau Show",
+   "cat": "Lançamentos",
+   "catLabel": "Lançamentos",
+   "catClass": "lan",
+   "newsCatClass": "lanc",
+   "catKey": "lancamentos",
+   "newsCatKey": "lancamentos",
+   "categories": [
+    "lancamentos"
+   ],
+   "date": "2 de janeiro de 2027",
+   "newsDate": "2 jan 2027",
+   "postLabel": "Lançamento",
+   "launch": "Páscoa 2027",
+   "stat": "Vazamento",
+   "img": "assets/cacau-pascoa-2027-ovos-45.jpg",
+   "alt": "Páscoa 2027 Cacau Show ovos Dreams",
+   "thumbAlt": "Páscoa 2027 Cacau Show",
+   "caption": "Ovos de Páscoa 2027 da Cacau Show.",
+   "price": null,
+   "priceNote": "Vazamento: valores podem mudar, data nas lojas não divulgada.",
+   "noBuy": true,
+   "isPromo": false,
+   "buyLabel": null,
+   "buyLink": null,
+   "instaLink": "https://www.instagram.com/p/DhspiNPFIQ3/",
+   "rowLink": "#produto/cacau-show-pascoa-2027-ovos",
+   "excerpt": "Dreams, laCreme, Bendito Cacao e ovo de 2kg no catálogo vazado.",
+   "lead": "Vazaram mais lançamentos de Páscoa 2027 da Cacau Show!",
+   "about": [
+    "Agora é a parte dos ovos de chocolate: tem Dreams Brigadeiro, Pistache, Mil-folhas, Duo e Fatias, laCreme de vários tamanhos, Bendito Cacao e até ovo de 2kg.",
+    "Nas páginas do catálogo aparecem ainda Dreams Cappuccino com Avelã, Cereja Marrasquino, Doce de Leite e Avelã, laCreme Zero sem lactose, Língua de Gato, Pane Pasquale Doce de Leite e a linha Cacau Magia.",
+    "Como é vazamento, os valores podem mudar até o lançamento e a data de chegada às lojas ainda não foi divulgada."
+   ],
+   "high": [
+    "Dreams Brigadeiro, Pistache e Mil-folhas",
+    "laCreme de vários tamanhos",
+    "Bendito Cacao e ovo de 2kg",
+    "Vazamento: valores podem mudar"
+   ],
+   "specs": [
+    {
+     "label": "Produto",
+     "value": "Ovos Páscoa 2027 Cacau Show"
+    },
+    {
+     "label": "Linhas",
+     "value": "Dreams, laCreme, Bendito Cacao, Cacau Magia"
+    },
+    {
+     "label": "Status",
+     "value": "Vazamento de catálogo"
+    },
+    {
+     "label": "Lojas",
+     "value": "Data não divulgada"
+    }
+   ],
+   "sources": [],
+   "images": [
+    "assets/cacau-pascoa-2027-ovos-2-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-3-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-4-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-5-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-6-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-7-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-8-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-9-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-10-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-11-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-12-45.jpg",
+    "assets/cacau-pascoa-2027-ovos-13-45.jpg"
+   ],
+   "inAchadinhos": false,
+   "cmpSub": null,
+   "howTitleText": "Como conseguir",
+   "howHtml": "<p>Por enquanto é <b>vazamento</b>: os valores podem mudar até o lançamento.</p><p>A data de chegada às lojas ainda não foi divulgada.</p>",
+   "howNoteText": "Vazamento, valores podem mudar.",
+   "trustList": [
+    "Dreams e laCreme",
+    "Ovo de 2kg",
+    "Data não divulgada"
+   ],
+   "disclaimerNote": "Vazamento, valores podem mudar.",
+   "noBuyHeadline": "Vazamento, data não divulgada",
+   "stickyText": "Páscoa 2027"
   }
  ]
 }
